@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: RegionPredetectionSection - Dynamsoft Barcode Reader Parameters
-description: The RegionPredetectionSection identifies regions of interest (ROIs) for subsequent processing.
+description: The RegionPredetectionSection identifies regions of interest (ROIs) for subsequent barcode localization processing.
 keywords: RegionPredetectionSection
 ---
 

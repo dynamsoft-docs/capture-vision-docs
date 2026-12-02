@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: BarcodeFormatIds - Dynamsoft Barcode Reader Parameters
+title: BarcodeFormatIds in BarcodeReaderTaskSetting - Dynamsoft Barcode Reader Parameters
 description: The parameter BarcodeFormatIds defines the barcode formats to read in a task.
 keywords: Barcode format IDs
 ---

@@ -45,10 +45,10 @@ The `ImageSourceName` parameter references an `ImageSource` object defining the 
 
 `OutputOriginalImage`, `ImageROIProcessingNameArray`, and `SemanticProcessingNameArray` control the captured output, organized as a `CapturedResult` interface in DCV. `CapturedResult` represents a set of all captured result items on an image. Each type of result item represents the output of different task types. The following figure lists the relationship between DCV output parameters and output results.
 
-![Relationship between DCV parameters and output result item types](assets/dcv-parameters-result-relationship.png)
+![Relationship between DCV parameters and output result item types](assets/dcv-parameters-result-relationship.svg)
 
 **Parameter and result relationships:**
-- `ImageROIProcessingNameArray` produces `BarcodeResultItem`, `TextLineResultItem`, `DetectedQuadResultItem`, and `NormalizedImageResultItem`
+- `ImageROIProcessingNameArray` produces `BarcodeResultItem`, `TextLineResultItem`, `DetectedQuadResultItem`, `DeskewedImageResultItem` and `EnhancedImageResultItem`
 - `SemanticProcessingNameArray` produces `ParsedResultItem`
 - `ImageROIProcessingNameArray` references one or more `TargetROIDef` objects
 - `SemanticProcessingNameArray` references one or more `SemanticProcessing` objects

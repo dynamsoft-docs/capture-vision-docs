@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1198" height="640" viewBox="0 0 1198 640" role="img" aria-labelledby="title description">
+  <title id="title">Relationship between DCV parameters and output result item types</title>
+  <desc id="description">CaptureVisionTemplate output parameters and their related result item types, including DeskewedImageResultItem and EnhancedImageResultItem.</desc>
+  <style>
+    text { fill: #34383d; font-family: Arial, sans-serif; font-size: 14px; }
+    .line { fill: none; stroke: #30343a; stroke-width: 2; }
+    .dashed { stroke-dasharray: 8 6; }
+    .parameter { fill: #fff; stroke: #30343a; stroke-width: 2; }
+    .result { fill: #fff; stroke: #30343a; stroke-width: 2; }
+  </style>
+  <rect x="6" y="8" width="1185" height="626" fill="#fff" stroke="#30343a" stroke-width="2"/>
+  <path class="line" d="M6 49H1191M6 79H1191M570 49V634"/>
+  <text x="598" y="35" text-anchor="middle" font-size="17">Relationship between DCV parameters and output result item types</text>
+  <text x="285" y="68" text-anchor="middle">DCV parameters</text>
+  <text x="880" y="68" text-anchor="middle">Output result item type</text>
+
+  <path class="line" d="M108 128V579M108 128H248M108 385H248M108 579H248"/>
+  <rect x="17" y="358" width="181" height="54" fill="#fff" stroke="#30343a" stroke-width="2"/>
+  <text x="107.5" y="381" text-anchor="middle">CaptureVisionTemplate</text>
+  <text x="107.5" y="398" text-anchor="middle">Object</text>
+
+  <path d="M262 121l10 7-10 7-10-7zM262 378l10 7-10 7-10-7zM262 572l10 7-10 7-10-7z" fill="#30343a"/>
+  <rect class="parameter" x="285" y="101" width="227" height="54" rx="21"/>
+  <rect class="parameter" x="285" y="358" width="227" height="54" rx="21"/>
+  <rect class="parameter" x="285" y="552" width="227" height="54" rx="21"/>
+  <text x="398.5" y="133" text-anchor="middle">OutputRawImage</text>
+  <text x="398.5" y="390" text-anchor="middle">ImageROIProcessingNameArray</text>
+  <text x="398.5" y="584" text-anchor="middle">SemanticProcessingNameArray</text>
+
+  <path class="line dashed" d="M512 128H702M512 385H607V203M607 203V503M607 203H702M607 278H702M607 353H702M607 428H702M607 503H702M512 579H702"/>
+
+  <path class="line" d="M920 128H1078M920 203H1078M920 278H1078M920 353H1078M920 428H1078M920 503H1078M920 579H1078M1078 128V579M1078 318H988"/>
+  <path d="M932 121l10 7-10 7-10-7zM932 196l10 7-10 7-10-7zM932 271l10 7-10 7-10-7zM932 346l10 7-10 7-10-7zM932 421l10 7-10 7-10-7zM932 496l10 7-10 7-10-7zM932 572l10 7-10 7-10-7z" fill="#30343a"/>
+
+  <path class="result" d="M714 101H908L920 128 908 155H714L702 128Z"/>
+  <path class="result" d="M714 176H908L920 203 908 230H714L702 203Z"/>
+  <path class="result" d="M714 251H908L920 278 908 305H714L702 278Z"/>
+  <path class="result" d="M714 326H908L920 353 908 380H714L702 353Z"/>
+  <path class="result" d="M714 401H908L920 428 908 455H714L702 428Z"/>
+  <path class="result" d="M714 476H908L920 503 908 530H714L702 503Z"/>
+  <path class="result" d="M714 551H908L920 578 908 605H714L702 578Z"/>
+  <text x="811" y="133" text-anchor="middle">RawImageResultItem</text>
+  <text x="811" y="208" text-anchor="middle">BarcodeResultItem</text>
+  <text x="811" y="283" text-anchor="middle">TextLineResultItem</text>
+  <text x="811" y="358" text-anchor="middle">DeskewedImageResultItem</text>
+  <text x="811" y="433" text-anchor="middle">EnhancedImageResultItem</text>
+  <text x="811" y="508" text-anchor="middle">DetectedQuadResultItem</text>
+  <text x="811" y="583" text-anchor="middle">ParsedResultItem</text>
+
+  <rect x="988" y="291" width="179" height="54" rx="3" fill="#fff" stroke="#30343a" stroke-width="2"/>
+  <text x="1077.5" y="323" text-anchor="middle">CapturedResult</text>
+</svg>

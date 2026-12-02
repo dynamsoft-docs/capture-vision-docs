@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: RegionPredetectionSection - Dynamsoft Label Recognizer Parameters
-description: "Learn about Section Regions Predetection in Dynamsoft Capture Vision and how it supports document capture, barcode scanning, or recognition workflows."
+description: The RegionPredetectionSection identifies regions of interest (ROIs) for subsequent text localization processing.
 keywords: RegionPredetectionSection
 ---
 
