@@ -32,8 +32,9 @@ The `ImageParameter` object configures parameters for image processing stages in
                 {
                     "Stage": "SST_SCALE_IMAGE",
                     "ImageScaleSettings": {
-                        "ScaledDownThreshold": 2300,
-                        "ScaledUpThreshold": 500
+                        "ScaleType": "ST_SCALE_DOWN",
+                        "ReferenceEdge": "RE_SHORTER_EDGE",
+                        "EdgeLengthThreshold": 2300
                     }
                 }
             ]
