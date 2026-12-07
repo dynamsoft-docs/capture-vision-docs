@@ -27,12 +27,15 @@ The `TargetROIDef` object specifies one or more recognition tasks to be performe
                 "ReferenceObjectFilter": {
                     "ReferenceTargetROIDefNameArray": ["roi_root"],
                     "ReferenceTaskSettingNameArray": ["dbr_root"],
-                    "ReferenceResultType": "RRT_ORIGINAL_IMAGE"
                 },
                 "Offset": {
+                    "ReferenceObjectOriginIndex": 0,
+                    "ReferenceObjectType": "ROT_WHOLE_IMAGE",
                     "MeasuredByPercentage": 1,
-                    "FirstPoint": [0, 0],
-                    "SecondPoint": [100, 100]
+                    "FirstPoint": [20, 20],
+                    "SecondPoint": [80, 20],
+                    "ThirdPoint": [80, 80],
+                    "FourthPoint": [20, 8 ]
                 }
             }
         }
