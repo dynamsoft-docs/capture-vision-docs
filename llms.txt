@@ -3,12 +3,12 @@ layout: null
 sitemap: false
 ---
 
-# Core Concepts & Parameter Layer - Parameter & Architecture Reference (v11.x)
+# Core Concepts & Parameter Layer - Parameter & Architecture Reference (v3.x)
 
 > Root Documentation: https://www.dynamsoft.com/barcode-reader/docs/llms.txt
 > This Layer URL: https://www.dynamsoft.com/capture-vision/docs/core/
 
-This documentation covers Dynamsoft Barcode Reader SDK v11.x. It provides SDK-wide foundational documentation and the authoritative source for all JSON parameter definitions.
+This documentation covers Dynamsoft Capture Vision SDK v3.x. It provides SDK-wide foundational documentation and the authoritative source for all JSON parameter definitions.
 
 This sub-site covers product introduction, SDK architecture, license activation, and 150+ individual parameter references used across all Workflow and Feature layer editions. For barcode-specific how-to guides, feature tutorials, performance tuning, and FAQ, see the companion Barcode Knowledge Base.
 
