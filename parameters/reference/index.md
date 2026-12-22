@@ -6,6 +6,8 @@ keywords: Parameter, Parameter Template, Parameter Template File
 needAutoGenerateSidebar: true
 noTitleIndex: true
 needGenerateH3Content: true
+redirect_from:
+  - /parameters/
 ---
 
 # Overview of DCV parameters
