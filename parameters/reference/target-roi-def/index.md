@@ -148,10 +148,10 @@ Defines the offset of the target region from the reference object. If no referen
 | [`ReferenceXAxis`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/reference-x-axis.html) | Object | Optional | The x-axis of the coordinate system to use when configuring offset parameters based on the reference objects. |
 | [`ReferenceYAxis`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/reference-y-axis.html) | Object | Optional | The y-axis of the coordinate system to use when configuring offset parameters based on the reference objects. |
 | [`MeasuredByPercentage`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#measuredbypercentage) | Integer | Optional | Whether to use percentage to measure the points' coordinates (0 or 1). |
-| [`FirstPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#firstpoint) | Integer Array | Required | The first point of the target region, defining the offset from the origin. |
-| [`SecondPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#secondpoint) | Integer Array | Required | The second point of the target region, defining the offset from the origin. |
-| [`ThirdPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#thirdpoint) | Integer Array | Required | The third point of the target region, defining the offset from the origin. |
-| [`FourthPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#fourthpoint) | Integer Array | Required | The fourth point of the target region, defining the offset from the origin. |
+| [`FirstPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#firstpoint) | Integer Array | Optional | The first point of the target region, defining the offset from the origin. |
+| [`SecondPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#secondpoint) | Integer Array | Optional | The second point of the target region, defining the offset from the origin. |
+| [`ThirdPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#thirdpoint) | Integer Array | Optional | The third point of the target region, defining the offset from the origin. |
+| [`FourthPoint`]({{ site.dcvb_parameters_reference }}target-roi-def/location/offset/offset-parameter-details.html#fourthpoint) | Integer Array | Optional | The fourth point of the target region, defining the offset from the origin. |
 
 ## Usage Examples
 

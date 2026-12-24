@@ -48,7 +48,7 @@ Specifies the top-left vertex of the ROI with two possible expression forms:
 | FirstPoint Parameter Details |
 | :------------------- |
 | **Type**<br>*int[2]* or *int[4]* |
-| **Default Value**<br>null |
+| **Default Value**<br>[0, 0], measured by percentage |
 
 ## SecondPoint
 
@@ -57,10 +57,10 @@ Specifies the top-right vertex of the ROI with two possible expression forms:
 * `[X, Y]`: Represents the coordinates on the x and y axes. The expression in percentage for x and y is determined by parameter `MeasuredByPercentage`.
 * `[X, Y, MeasuredXByPercentage, MeasuredYByPercentage]`: Includes independent control over whether the values for x and y are expressed in percentage. `MeasuredXByPercentage` determines if the x-value is in percentage, and `MeasuredYByPercentage` controls the y-value.
 
-| FirstPoint Parameter Details |
+| SecondPoint Parameter Details |
 | :------------------- |
 | **Type**<br>*int[2]* or *int[4]* |
-| **Default Value**<br>null |
+| **Default Value**<br>[100, 0], measured by percentage |
 
 ## ThirdPoint
 
@@ -69,10 +69,10 @@ Specifies the bottom-right vertex of the ROI with two possible expression forms:
 * `[X, Y]`: Represents the coordinates on the x and y axes. The expression in percentage for x and y is determined by parameter `MeasuredByPercentage`.
 * `[X, Y, MeasuredXByPercentage, MeasuredYByPercentage]`: Includes independent control over whether the values for x and y are expressed in percentage. `MeasuredXByPercentage` determines if the x-value is in percentage, and `MeasuredYByPercentage` controls the y-value.
 
-| FirstPoint Parameter Details |
+| ThirdPoint Parameter Details |
 | :------------------- |
 | **Type**<br>*int[2]* or *int[4]* |
-| **Default Value**<br>null |
+| **Default Value**<br>[100, 100], measured by percentage |
 
 ## FourthPoint
 
@@ -81,7 +81,7 @@ Specifies the bottom-left vertex of the ROI with two possible expression forms:
 * `[X, Y]`: Represents the coordinates on the x and y axes. The expression in percentage for x and y is determined by parameter `MeasuredByPercentage`.
 * `[X, Y, MeasuredXByPercentage, MeasuredYByPercentage]`: Includes independent control over whether the values for x and y are expressed in percentage. `MeasuredXByPercentage` determines if the x-value is in percentage, and `MeasuredYByPercentage` controls the y-value.
 
-| FirstPoint Parameter Details |
+| FourthPoint Parameter Details |
 | :------------------- |
 | **Type**<br>*int[2]* or *int[4]* |
-| **Default Value**<br>null |
+| **Default Value**<br>[0, 100], measured by percentage |

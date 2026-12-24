@@ -5,7 +5,7 @@ description: Reference for the ReferenceXAxis parameter in the Dynamsoft Capture
 keywords: Location
 needGenerateH3Content: true
 ---
-## ReferenceXAxis
+# ReferenceXAxis
 
 Defines the x-axis of the coordinate system to use when configuring offset parameters based on the reference objects. It includes the following child parameters:
 
@@ -67,7 +67,7 @@ Defines the x-axis of the coordinate system to use when configuring offset param
         </td>
     </tr>
     <tr>
-        <td><b>Value Range</b><br>[0, 180]
+        <td><b>Value Range</b><br>[3, 179]
         </td>
     </tr>
     <tr>
