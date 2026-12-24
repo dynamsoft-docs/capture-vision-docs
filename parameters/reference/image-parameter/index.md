@@ -76,6 +76,17 @@ ImageParameter
 | [`BaseImageParameterName`](base-image-parameter-name.md) | The name of another ImageParameter to inherit from. |
 | [`ApplicableStages`](applicable-stages.md) | The stages that this ImageParameter applies to. |
 
+## Defaults of a Custom ImageParameter Object
+
+The defaults of a functional product apply only when a section does not name an `ImageParameter` object. An `ImageParameter` object that you define does not take them over. A parameter that it omits has the same default in every type of task, for example:
+
+- [`IfEraseTextZone`](if-erase-text-zone.md): 0
+- [`TextDetectionMode`](text-detection-mode.md): `TTDM_LINE` with the direction `UNKNOWN` and the sensitivity 3
+- [`ShortlineDetectionMode`](shortline-detection-mode.md) and [`LineAssemblyMode`](line-assembly-mode.md): the sensitivity 3
+- [`TextureRemovalStrength`](stage-remove-texture-from-grayscale.md): 2
+
+If you define an `ImageParameter` object, set each parameter explicitly whose default for your type of task differs from these values.
+
 ## Nested Parameter Quick Links
 
 ### Actual Nested Parameters in the Tree

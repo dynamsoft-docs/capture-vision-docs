@@ -90,9 +90,6 @@ If the `GrayscaleTransformationModes` is not configured in your template file, t
     "GrayscaleTransformationModes": [
         {
             "Mode": "GTM_ORIGINAL"
-        },
-        {
-            "Mode": "GTM_INVERTED" 
         }
     ]
 }

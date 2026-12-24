@@ -54,7 +54,7 @@ Specifies the name of an [ImageParameter]({{ site.dcvb_parameters_reference }}im
 | :------------- |
 | **Type**<br>*string* |
 | **Range**<br>Must be the name of an [ImageParameter]({{ site.dcvb_parameters_reference }}image-parameter/index.html) object defined under `ImageParameterOptions` |
-| **Default Value**<br>`""` |
+| **Default Value**<br>The built-in `ImageParameter` object `ip_dlrDefault`. An empty string is not valid. |
 
 ### StageArray
 

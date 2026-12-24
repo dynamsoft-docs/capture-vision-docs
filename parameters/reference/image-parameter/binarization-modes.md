@@ -251,6 +251,8 @@ If the `BinarizationModes` is not configured in your template file, the followin
 
 #### For Stage SST_BINARIZE_IMAGE
 
+In the built-in `ImageParameter` object of document normalizer tasks (`ip_ddnDefault`), the value of `EnableFillBinaryVacancy` is 0.
+
 ```json
 {
     "BinarizationModes" : 

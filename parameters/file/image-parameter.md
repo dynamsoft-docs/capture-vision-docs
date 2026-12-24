@@ -50,6 +50,15 @@ The `ImageParameter` object is designed to configure and organize parameters for
 
 Each functional product has default `ImageParameter` settings. You can either use the defaults or define custom `ImageParameter` objects for specific sections.
 
+The defaults of a functional product apply only when a section does not name an `ImageParameter` object. An `ImageParameter` object that you define does not take them over. A parameter that it omits has the same default in every type of task, for example:
+
+- [`IfEraseTextZone`]({{ site.dcvb_parameters_reference }}image-parameter/if-erase-text-zone.html): 0
+- [`TextDetectionMode`]({{ site.dcvb_parameters_reference }}image-parameter/text-detection-mode.html): `TTDM_LINE` with the direction `UNKNOWN` and the sensitivity 3
+- [`ShortlineDetectionMode`]({{ site.dcvb_parameters_reference }}image-parameter/shortline-detection-mode.html) and [`LineAssemblyMode`]({{ site.dcvb_parameters_reference }}image-parameter/line-assembly-mode.html): the sensitivity 3
+- [`TextureRemovalStrength`]({{ site.dcvb_parameters_reference }}image-parameter/stage-remove-texture-from-grayscale.html): 2
+
+If you define an `ImageParameter` object, set each parameter explicitly whose default for your type of task differs from these values.
+
 ### Defining ImageParameter Objects
 
 `ImageParameter` objects are configured under `ImageParameterOptions`, each with a unique name:

@@ -161,8 +161,6 @@ Parameter `ColourConversionModes` consists of a group of colour conversion mode 
 
 ### Default Setting
 
-#### For Barcode Decoding & Label Recognizing
-
 If the `ColourConversionModes` is not configured in your template file, the following settings will be used as the default settings.
 
 ```json
@@ -180,9 +178,9 @@ If the `ColourConversionModes` is not configured in your template file, the foll
 }
 ```
 
-#### For Document Detection
+### Setting for Document Detection
 
-In document detection tasks, various ColourConversionModes will be tried as much as possible to gather sufficient information for subsequent line detection and assembly.
+The preset templates for document detection set the following modes, to gather sufficient information for subsequent line detection and assembly. To use them in your own template, set them explicitly.
 
 ```json
 {

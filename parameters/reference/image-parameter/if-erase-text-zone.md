@@ -49,7 +49,7 @@ ImageParameterOptions[i]
 
 ### Default Setting
 
-If the `IfEraseTextZone` is not configured in your template file, the following settings will be used as the default settings.
+If a section does not name an `ImageParameter` object, the following settings will be used as the default settings. In an `ImageParameter` object that you define, the default value is 0 for all types of tasks.
 
 #### For Barcode Decoding
 
