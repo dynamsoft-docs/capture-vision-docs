@@ -20,30 +20,28 @@ The `TextLineSpecification` object defines configurations for specified text lin
         {
             "Name": "tls_default",
             "BaseTextLineSpecificationName": "",
-            "ApplicableTextLineNumbers": [0],
+            "ApplicableTextLineNumbers": "1",
             "CharacterModelName": "",
             "TextLineRecModelName": "",
-            "CharHeightRange": [5, 1000],
-            "CharacterNormalizationModes": [],
-            "BinarizationModes": [],
-            "GrayscaleEnhancementModes": [],
+            "CharHeightRange": [5, 1000, 1],
             "StringLengthRange": [3, 200],
             "StringRegExPattern": "",
             "OutputResults": 1,
             "ConcatResults": 0,
             "ConcatSeparator": "",
-            "ConcatStringLengthRange": [0, 0],
+            "ConcatStringLengthRange": [3, 200],
             "ConcatStringRegExPattern": "",
             "ExpectedGroupsCount": 1,
             "SubGroups": [],
             "ReferenceGroupName": "",
             "TextLinesCount": 1,
-            "Position": { "Left": -1, "Top": -1, "Right": -1, "Bottom": -1 },
+            "FirstPoint": [0, 0],
+            "SecondPoint": [100, 0],
+            "ThirdPoint": [100, 100],
+            "FourthPoint": [0, 100],
             "ConfusableCharactersCorrection": {
-                "ConfusionSet": "",
-                "FontName": "",
-                "Height": 0,
-                "Width": 0
+                "ConfusableCharacters": [["0", "o", "O"], ["l", "1", "I"], ["5", "s", "S"]],
+                "FontNameArray": null
             }
         }
     ]
@@ -76,7 +74,10 @@ TextLineSpecification
 ├── SubGroups
 ├── ReferenceGroupName
 ├── TextLinesCount
-├── Position
+├── FirstPoint
+├── SecondPoint
+├── ThirdPoint
+├── FourthPoint
 └── ConfusableCharactersCorrection
 ```
 
@@ -104,7 +105,7 @@ TextLineSpecification
 | [`SubGroups`](sub-groups.md) | The sub-group definitions. |
 | [`ReferenceGroupName`](reference-group-name.md) | The name of the reference group. |
 | [`TextLinesCount`](text-lines-count.md) | The expected number of text lines. |
-| [`Position`](position.md) | The position of the text line. |
+| [`FirstPoint` to `FourthPoint`](position.md) | The area of the text line. |
 | [`ConfusableCharactersCorrection`](confusable-characters-correction.md) | The settings for confusable characters correction. |
 
 
@@ -130,7 +131,7 @@ For model configuration details, see [CaptureVisionModel]({{ site.dcvb_parameter
 
 `ApplicableTextLineNumbers` defines which text lines use the current `TextLineSpecification` settings.
 
-- If `ApplicableTextLineNumbers` is null, all text lines use default settings.
+- If `ApplicableTextLineNumbers` is empty, the specification applies to all text lines.
 - If only some line numbers are specified, unspecified lines still use default settings.
 
 You can further constrain target lines by area using `FirstPoint`, `SecondPoint`, `ThirdPoint`, and `FourthPoint`.
@@ -147,7 +148,7 @@ You can use the following parameters to process the above image:
 
 ```json
 {
-    "ApplicableTextLineNumbers": [7, 8],
+    "ApplicableTextLineNumbers": "7,8",
     "FirstPoint": [0, 60],
     "SecondPoint": [70, 60],
     "ThirdPoint": [70, 100],
@@ -176,7 +177,8 @@ Based on an existing `TextLineSpecification` object, you can set `BaseTextLineSp
         {
             "Name": "LS_0",
             "CharacterModelName": "NumberLetterCharRecognition",
-            "ApplicableTextLineNumbers": [1, 2, 3],
+            "ApplicableTextLineNumbers": "1-3",
+            "TextLinesCount": 3,
             "BinarizationModes": [
                 {
                     "Mode": "BM_LOCAL_BLOCK",
@@ -193,19 +195,20 @@ Based on an existing `TextLineSpecification` object, you can set `BaseTextLineSp
             ],
             "StringLengthRange": [44, 44],
             "StringRegExPattern": "Dynamsoft",
-            "CharHeightRange": [800, 1000]
+            "CharHeightRange": [800, 1000, 1]
         },
         {
             "Name": "LS_1",
             "BaseTextLineSpecificationName": "LS_0",
-            "ApplicableTextLineNumbers": [4, 5, 6, 7],
-            "CharHeightRange": [600, 800]
+            "ApplicableTextLineNumbers": "4-7",
+            "TextLinesCount": 4,
+            "CharHeightRange": [600, 800, 1]
         }
     ]
 }
 ```
 
-In this example, `LS_1` reuses the core settings from `LS_0` and overrides only line targeting and character-height range.
+In this example, `LS_1` reuses the core settings from `LS_0` and overrides only line targeting, line count, and character-height range.
 
 ### Result Composition and Output
 

@@ -34,7 +34,7 @@ TextLineSpecificationOptions[i]
 ```
 
 > [!NOTE]
-> - This snippet shows only the `Position` parameter.
+> - This snippet shows only the four point parameters.
 > - To use it, embed this parameter within a [TextLineSpecification]({{ site.dcvb_parameters_reference }}text-line-specification/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)

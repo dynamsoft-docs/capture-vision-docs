@@ -94,7 +94,7 @@ Select one of the `TextLineRecModel` models for the text line(s) by specifying t
 
 Parameter `ApplicableTextLineNumbers` defines which text lines shall apply the settings of this `TextLineSpecification` object.
 
-- If `ApplicableTextLineNumbers` is null, all the text lines will use the default settings.
+- If `ApplicableTextLineNumbers` is empty, the specification applies to all text lines.
 - If `ApplicableTextLineNumbers` is not applied to all the text lines, the remaining text lines will use the default settings.
 
 You can also specify the location of the targeting text lines with 4 point coordinates. The targeting text line is filtered based on the combination of `ApplicableTextLineNumbers` and area definition. For example:
@@ -135,6 +135,7 @@ Based on an existing `TextLineSpecification` object, you can use `BaseTextLineSp
     "Name":"LS_0",
     "CharacterModelName" : "NumberLetterCharRecognition",
     "ApplicableTextLineNumbers":"1-3",
+    "TextLinesCount": 3,
     "BinarizationModes" : [
         {
             "Mode": "BM_LOCAL_BLOCK",
@@ -157,6 +158,7 @@ Based on an existing `TextLineSpecification` object, you can use `BaseTextLineSp
     "Name":"LS_1",    
     "BaseTextLineSpecificationName" : "LS_0", // Use the same settings with LS_0 but add some changes.
     "ApplicableTextLineNumbers":"4-7",
+    "TextLinesCount": 4,
     "CharHeightRange" : [ 600, 800, 1 ]
 }
 ```
