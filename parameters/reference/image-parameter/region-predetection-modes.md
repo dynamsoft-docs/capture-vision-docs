@@ -349,7 +349,7 @@ The default settings of RegionPredetectionModes is:
             "SpatialIndexBlockSize" : 5,
             "WidthRange" : "[]"
         }
-    ],
+    ]
 }
 ```
 

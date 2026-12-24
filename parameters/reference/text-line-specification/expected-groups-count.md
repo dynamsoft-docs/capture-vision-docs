@@ -23,7 +23,7 @@ TextLineSpecificationOptions[i]
 
 ```json
 {
-    "ExpectedGroupsCount": 1,
+    "ExpectedGroupsCount": 1
 }
 ```
 

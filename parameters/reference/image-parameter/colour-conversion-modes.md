@@ -234,7 +234,7 @@ In document detection tasks, various ColourConversionModes will be tried as much
             "BlueChannelWeight" : -1,
             "GreenChannelWeight" : -1,
             "Mode" : "CICM_GENERAL",
-            "RedChannelWeight" : -1,
+            "RedChannelWeight" : -1
         },
         {
             "Mode" : "CICM_EDGE_ENHANCEMENT"

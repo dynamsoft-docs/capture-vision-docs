@@ -52,7 +52,7 @@ if (errorCode != ErrorCode::EC_OK && errorCode != ErrorCode::EC_LICENSE_WARNING)
 else
 {
     CCaptureVisionRouter *cvRouter = new CCaptureVisionRouter;
-    // add further process
+    // add further processing
 }
 ```
 >
@@ -70,14 +70,14 @@ LicenseManager.initLicense("--Enter Your License Key Here--", MainActivity.this,
 ```objc
 [DynamsoftLicenseManager initLicense:@"--Enter Your License Key Here--" verificationDelegate: self];
 - (void)licenseVerificationCallback:(BOOL)isSuccess error:(NSError *)error{
-   // Add your code to execute when license verification call back is handled.
+   // Add your code to execute when license verification callback is handled.
 }
 ```
 >
 ```swift
 DynamsoftLicenseManager.initLicense("--Enter Your License Key Here--", verificationDelegate: self)
 func licenseVerificationCallback(_ isSuccess: Bool, error: Error?) {
-   // Add your code to execute when license verification call back is handled.
+   // Add your code to execute when license verification callback is handled.
 }
 ```
 >
@@ -92,7 +92,7 @@ if (errorCode != (int)EnumErrorCode.EC_OK && errorCode != (int)EnumErrorCode.EC_
 else
 {
     CaptureVisionRouter cvr = new CaptureVisionRouter();
-    // add code for further process
+    // add code for further processing
 }
 ```
 >
@@ -102,7 +102,7 @@ if error_code != EnumErrorCode.EC_OK.value and error_code != EnumErrorCode.EC_LI
     print("License initialization error: " + error_msg)
 else:
     cvr_instance = CaptureVisionRouter()
-    # add code for further process
+    # add code for further processing
 ```
 >
 ```java
@@ -115,5 +115,5 @@ try {
     System.out.println("License initialization failed: ErrorCode: " + e.getErrorCode() + ", ErrorString: " + e.getErrorString());
     return;
 }
-// add further process
+// add further processing
 ```

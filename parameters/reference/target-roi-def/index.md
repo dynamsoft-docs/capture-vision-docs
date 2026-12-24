@@ -26,7 +26,7 @@ The `TargetROIDef` object specifies one or more recognition tasks to be performe
             "Location": {
                 "ReferenceObjectFilter": {
                     "ReferenceTargetROIDefNameArray": ["roi_root"],
-                    "ReferenceTaskSettingNameArray": ["dbr_root"],
+                    "ReferenceTaskSettingNameArray": ["dbr_root"]
                 },
                 "Offset": {
                     "ReferenceObjectOriginIndex": 0,
@@ -35,7 +35,7 @@ The `TargetROIDef` object specifies one or more recognition tasks to be performe
                     "FirstPoint": [20, 20],
                     "SecondPoint": [80, 20],
                     "ThirdPoint": [80, 80],
-                    "FourthPoint": [20, 8 ]
+                    "FourthPoint": [20, 80]
                 }
             }
         }

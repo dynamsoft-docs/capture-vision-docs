@@ -31,7 +31,7 @@ SemanticProcessingOptions[i]
         {
             "BarcodeFormatIds": ["BF_CODE39"], 
             "BarcodeTextRegExPattern": ".*b.*b.*b.*", 
-            "RegionState": "default", 
+            "RegionState": "default"
         },
         "FrameFilteringCondition": 
         {
@@ -39,12 +39,12 @@ SemanticProcessingOptions[i]
             "AspectRatioRange": [1, 10000],
             "WidthRange": [1, 0x7fffffff],
             "HeightRange": [1, 0x7fffffff],
-            "RegionState": "default",
+            "RegionState": "default"
         },
         "TextLineFilteringCondition":
         {
             "LineNumbers": "1,3-5",
-            "LineStringRegExPattern": "Sodium[(\w| )]*",
+            "LineStringRegExPattern": "Sodium[(\\w| )]*",
             "RegionState": "default", 
         }
     }

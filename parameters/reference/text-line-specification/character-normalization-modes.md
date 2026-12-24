@@ -28,7 +28,7 @@ TextLineSpecificationOptions[i]
         {
             "Mode": "CNM_MORPH",
             "MorphOperation": "Close",
-            "MorphArgument": "3",
+            "MorphArgument": "3"
         },
         {
             "Mode": "CNM_SKIP"

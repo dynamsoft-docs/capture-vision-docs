@@ -188,11 +188,11 @@ Based on the previous example, regular expression filtering conditions can be ad
 {
     "TargetROIDefOptions": [
         {
-            "Name": "roi_dbr1",
+            "Name": "dbr_roi1",
             "TaskSettingNameArray": ["dbr_task"],
             "Location": {
                 "ReferenceObjectFilter": {
-                    "ReferenceTargetROIDefNameArray": ["roi_dlr"],
+                    "ReferenceTargetROIDefNameArray": ["dlr_roi"],
                     "TextLineFilteringCondition": {
                         "LineStringRegExPattern": "^P/N"
                     }
@@ -201,11 +201,11 @@ Based on the previous example, regular expression filtering conditions can be ad
             }
         },
         {
-            "Name": "roi_dbr2",
+            "Name": "dbr_roi2",
             "TaskSettingNameArray": ["dbr_task"],
             "Location": {
                 "ReferenceObjectFilter": {
-                    "ReferenceTargetROIDefNameArray": ["roi_dlr"],
+                    "ReferenceTargetROIDefNameArray": ["dlr_roi"],
                     "TextLineFilteringCondition": {
                         "LineStringRegExPattern": "^L/N"
                     }
