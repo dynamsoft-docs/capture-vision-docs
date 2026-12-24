@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title:  Dynamsoft Capture Vision Parameters
+title: TextLineFilteringCondition – Capture Vision TargetROIDef Params
 description: Reference for the TextLineFilteringCondition parameter in Dynamsoft Capture Vision, which filters reference objects to those recognized text lines matching specified line numbers and/or a text content regular expression pattern.
 keywords: Location
 needGenerateH3Content: true

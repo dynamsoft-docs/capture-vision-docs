@@ -56,8 +56,6 @@ Parameter `LocalizationModes` consists of a group of localization mode objects. 
 
 The mode arguments of the localization mode object are shown as follows:
 
-### Mode Arguments
-
 <table style = "text-align:left">
     <thead>
         <tr>
