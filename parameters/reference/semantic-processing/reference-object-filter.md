@@ -29,7 +29,7 @@ SemanticProcessingOptions[i]
         "AtomicResultTypeArray" : ["ART_TEXT_LINE","ART_BARCODE","ART_FRAME","ART_TABLE_CELL"],
         "BarcodeFilteringCondition": 
         {
-            "BarcodeFormatIds": ["BF_CODE39"], 
+            "BarcodeFormatIds": ["BF_CODE_39"], 
             "BarcodeTextRegExPattern": ".*b.*b.*b.*", 
             "RegionState": "default"
         },

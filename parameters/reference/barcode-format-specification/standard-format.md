@@ -23,7 +23,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ```json
 {
-    "StandardFormat": "BF_CODE128"
+    "StandardFormat": "BF_CODE_128"
 }
 ```
 

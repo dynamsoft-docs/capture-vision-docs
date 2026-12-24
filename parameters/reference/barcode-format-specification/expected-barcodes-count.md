@@ -28,7 +28,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ```json
 {
-    "ExpectedBarcodesCount": 0
+    "ExpectedBarcodesCount": 1
 }
 ```
 

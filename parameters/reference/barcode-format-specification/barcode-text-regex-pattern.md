@@ -23,7 +23,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ```json
 {
-    "BarcodeTextRegExPattern": " ^([*].+[*]|[+].+[+])$"
+    "BarcodeTextRegExPattern": "^([*].+[*]|[+].+[+])$"
 }
 ```
 
