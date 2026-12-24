@@ -42,3 +42,4 @@ TextLineSpecificationOptions[i]
 | **Type**<br>*int* |
 | **Range**<br>[0, 0x7fffffff] |
 | **Default Value**<br>0. It represents the total number of text lines in the group. |
+| **Remarks**<br>If both `TextLinesCount` and [`ApplicableTextLineNumbers`](applicable-text-line-numbers.md) are set, `TextLinesCount` must be 0 or the number of lines in `ApplicableTextLineNumbers`. |
