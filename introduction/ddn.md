@@ -13,7 +13,7 @@ Dynamsoft Document Normalizer (DDN) is an SDK designed to detect quadrilaterals 
 DDN powers your software development in the following aspects:
 
 - Robust quadrilateral detection for different structures such as document/table boundaries.
-- Various document normalization features such as border cropping/deskewing/perspective correction/output in multiple colour modes/contrast and brightness adjustment, etc.
+- Various document normalization features such as border cropping/deskewing/perspective correction/output in multiple color modes/contrast and brightness adjustment, etc.
 - Scenario-oriented customizability such as image processing modes
 
 With DDN, you can efficiently embed the functionality of quadrilateral detection and document normalization in your mobile, desktop and server applications. DDN also provides various image processing features, allowing you to customize DDN and meet your business needs.
@@ -50,13 +50,13 @@ It is usually used to straighten scanned documents. Deskewing is the process of 
 
 It is usually used to correct perspective distortion introduced by the camera's perspective relation to the target.
 
-- Output in multiple colour modes
+- Output in multiple color modes
 
-Change the colour space of the output normalized image. DDN supports outputting colour, grayscale and binary images.
+Change the color space of the output normalized image. DDN supports outputting color, grayscale and binary images.
 
 <div align="center">
    <p><img src="assets/ddn/color-mode-image.jpg" alt="Original image" width="100%" /></p>
-   <p>Figure 4 – Original image and output colour/grayscale/binary image</p>
+   <p>Figure 4 – Original image and output color/grayscale/binary image</p>
 </div>
 
 - Brightness and Contrast adjustment
@@ -102,16 +102,16 @@ In retail, DDN can help detect the price label boundaries in images. Additionall
 
 ## Mobile Document Capture with DCE
 
-In real life, document capture is often done through mobile devices. In order to simplify the integration cost of camera control, camera preview, interactive editing functions, and more, we recommend that you use `Dynamsoft Camera Enhancer(DCE)` with DDN to complete mobile document capture. The DCE SDK provides three primary classes:
+In real life, document capture is often done through mobile devices. In order to simplify the integration cost of camera control, camera preview, interactive editing functions, and more, we recommend that you use `Dynamsoft Camera Enhancer (DCE)` with DDN to complete mobile document capture. The DCE SDK provides three primary classes:
 
 - **CameraEnhancer**: It provides basic camera control functions as well as advanced features such as video buffering, frame filtering and fast mode for fast camera module integration.
 
-- **DCECameraView**: It is designed to display the camera preview, overlay, scan region, etc.
+- **CameraView**: It is designed to display the camera preview, overlay, scan region, etc.
 
-- **DCEImageEditorView**: It supports previewing still images, displaying graphic items (rectangles, quads, text, etc.) and interactively adjusting the vertices of graphic items.
+- **ImageEditorView**: It supports previewing still images, displaying graphic items (rectangles, quads, text, etc.) and interactively adjusting the vertices of graphic items.
 
 <div align="center">
    <p><img src="assets/ddn/dce-ddn-view.gif" alt="DCE CameraView and ImageEditorView" width="25%" /></p>
-   <p>Figure 8 – DCECameraView and DCEImageEditorView</p>
+   <p>Figure 8 – CameraView and ImageEditorView</p>
 </div>
 
