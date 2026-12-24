@@ -12,7 +12,7 @@ noTitleIndex: true
 
 ## Overview
 
-Dynamsoft Code Parser supports data from the normal QR codes or Secure QR codes on eAadhaar, Aadhaar Letter and Aadhaar PVC Card and specifies code types:
+Dynamsoft Code Parser supports data from the normal QR codes or Secure QR codes on eAadhaar, Aadhaar Letter and Aadhaar PVC Card and specifies the following code type:
 
 * AADHAAR
 

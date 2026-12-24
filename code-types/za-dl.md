@@ -14,6 +14,7 @@ noTitleIndex: true
 
 The fields parsed from the South African driver's license are currently limited to some personal information, while the full information will be parsed in a future release.
 
+Dynamsoft Code Parser specifies the following code type:
 
 * SOUTH_AFRICA_DL
 
@@ -28,7 +29,7 @@ The exposed fields for code type `SOUTH_AFRICA_DL` are defined as below:
 | idNumberType | ID number type |
 | idIssuedCountry | ID Country of Issue |
 | surname | Surname |
-| gender | Gender of the licence holder |
+| gender | Gender of the license holder |
 | initials | Initials |
 | birthDate | Date of birth |
 | driverRestrictionCodes | Driver restriction codes |
@@ -40,15 +41,15 @@ The exposed fields for code type `SOUTH_AFRICA_DL` are defined as below:
 | professionalDrivingPermitExpiryDate | PrDP permit expiry date |
 | professionalDrivingPermitCodes | PrDP Code |
 | vehicleLicense | Vehicle Licenses |
-| vehicleCode_1 | First category of vehicle the licence holder is entitled to drive |
+| vehicleCode_1 | First category of vehicle the license holder is entitled to drive |
 | vehicleRestriction_1 | Vehicle Restriction |
 | licenseCodeIssuedDate_1 | License code issue date |
-| vehicleCode_2 | Second category of vehicle the licence holder is entitled to drive |
+| vehicleCode_2 | Second category of vehicle the license holder is entitled to drive |
 | vehicleRestriction_2 | Second Vehicle Restriction |
 | licenseCodeIssuedDate_2 | Second license code issue date |
-| vehicleCode_3 | Third category of vehicle the licence holder is entitled to drive |
+| vehicleCode_3 | Third category of vehicle the license holder is entitled to drive |
 | vehicleRestriction_3 | Third Vehicle Restriction |
 | licenseCodeIssuedDate_3 | Third license code issue date |
-| vehicleCode_4 | Fourth category of vehicle the licence holder is entitled to drive |
+| vehicleCode_4 | Fourth category of vehicle the license holder is entitled to drive |
 | vehicleRestriction_4 | Fourth Vehicle Restriction |
 | licenseCodeIssuedDate_4 | Fourth license code issue date |

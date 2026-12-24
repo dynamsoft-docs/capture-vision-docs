@@ -41,7 +41,7 @@ The exposed fields for each code type are defined as below:
 | checkDigitForDocumentNumber| Check digit to verify the data of field `documentNumber` |
 | documentNumber| The document number given by the issuing State or organization, to uniquely identify the document from all other MROTDs issued by the State or organization |
 | checkDigitForLongDocumentNumber| Check digit to verify the data of field longDocumentNumber |
-| longDocumentNumber| if the document number has more than 9 character |
+| longDocumentNumber| The document number, if it has more than 9 characters |
 | optionalData1| Optional data elements in line 1 |
 | line2| The second line of the Machine Readable Zone data |
 | dateOfBirth | Date of birth |

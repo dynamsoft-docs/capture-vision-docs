@@ -62,7 +62,7 @@ The exposed fields for each code type are defined as below:
 | birthDate | Date of Birth |
 | sex | Sex |
 | issuedDate | Date on which the document was issued |
-| issueTimestamp | Issue Timestamp used by some jurisdictions to validate the document against their data base |
+| issueTimestamp | Issue Timestamp used by some jurisdictions to validate the document against their database |
 | numberOfDuplicates | Number of duplicate cards issued for a license or ID if any |
 | medicalIndicator | Medical Indicator/Codes |
 | organDonorIndicator | Indicator that the cardholder is an organ donor |
@@ -102,9 +102,9 @@ The exposed fields for each code type are defined as below:
 | cardRevisionDate | Card Revision Date |
 | hazmatEndorsementExpirationDate | Date on which the hazardous material endorsement granted by the document is no longer valid |
 | limitedDurationDocumentIndicator | Limited Duration Document Indicator |
-| familyNameTruncation | Family name truncation. A code that indicates whether a field has been truncated (T), has not been truncated (N), or –unknown whether truncated (U) |
-| firstNameTruncation | First name truncation. A code that indicates whether a field has been truncated (T), has not been truncated (N), or –unknown whether truncated (U) |
-| middleNameTruncation | Middle name truncation. A code that indicates whether a field has been truncated (T), has not been truncated (N), or –unknown whether truncated (U) |
+| familyNameTruncation | Family name truncation. A code that indicates whether a field has been truncated (T), has not been truncated (N), or unknown whether truncated (U) |
+| firstNameTruncation | First name truncation. A code that indicates whether a field has been truncated (T), has not been truncated (N), or unknown whether truncated (U) |
+| middleNameTruncation | Middle name truncation. A code that indicates whether a field has been truncated (T), has not been truncated (N), or unknown whether truncated (U) |
 | under18Until | Date on which the cardholder turns 18 years old |
 | under19Until | Date on which the cardholder turns 19 years old |
 | under21Until | Date on which the cardholder turns 21 years old |
