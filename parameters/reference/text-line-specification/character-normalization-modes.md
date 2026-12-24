@@ -139,6 +139,16 @@ Parameter `CharacterNormalizationModes` consists of a group of character normali
 
 ### Default Setting
 
+```json
+{
+    "CharacterNormalizationModes": [
+        {
+            "Mode": "CNM_AUTO"
+        }
+    ]
+}
+```
+
 ## Candidate Mode Introductions
 
 ### CNM_MORPH
