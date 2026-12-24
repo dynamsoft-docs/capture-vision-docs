@@ -55,7 +55,7 @@ The **Dynamsoft Camera Enhancer (DCE)** is available on **web and mobile platfor
 
 ### Directory Fetcher
 
-The **Directory Fetcher** is available on **mobile, desktop, and server platforms**. It allows users to simulate a directory containing images as an image source.
+The **Directory Fetcher** is available on **mobile, desktop, and server platforms**. It allows users to use a directory of images as an image source.
 
 ## Custom Implementation
 

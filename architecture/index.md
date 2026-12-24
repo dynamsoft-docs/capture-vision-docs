@@ -29,7 +29,7 @@ The diagram below illustrates the architecture of Dynamsoft Capture Vision (DCV)
 
 ---------------
 
-As shown in the **Diagram**, all functional products are ***passive*** in the architecture. In other words, they either execute a task when instructed or process the results of another task: both of which are handled by the ***active*** component of the architecture, known as the **Capture Vision Router (CVR)**.
+As shown in the **Diagram**, all functional products are ***passive*** in the architecture. In other words, they either execute a task when instructed or process the results of another task, both of which are handled by the ***active*** component of the architecture, known as the **Capture Vision Router (CVR)**.
 
 ## Capture Vision Router
 

@@ -31,7 +31,7 @@ DCV enables you to develop highly customizable applications for barcode reading,
 
 ### Dynamsoft Barcode Reader
 
-The barcode decoding feature of DCV is powered by Dynamsoft Barcode Reader (DBR). DBR is a robust SDK that enables users to quickly deploy barcode scanning functionality on all common barcodes such as 1D, QR, PDF417, etc. When working on the barcode scanning, there are various processing parameters available for users to adjust performance in different usage scenarios.
+The barcode decoding feature of DCV is powered by Dynamsoft Barcode Reader (DBR). DBR is a robust SDK that enables users to quickly deploy barcode scanning functionality on all common barcodes such as 1D, QR, PDF417, etc. When working on barcode scanning, there are various processing parameters available for users to adjust performance in different usage scenarios.
 
 ### Dynamsoft Label Recognizer
 

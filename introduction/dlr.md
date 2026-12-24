@@ -15,7 +15,7 @@ DLR powers your software development through the following aspects:
 
 - Introduces the `Reference Region` feature to reduce the difficulty of specifying a Region of Interest (ROI).
 - Creates the `Inference Area` concept to effectively calculate the target label position by utilizing fixed relative position characteristics between text blocks, particularly for key-value pairs.
-- Innovative text recognition engine that combines the advantages of Convolutional Neural Network (CNN) models and traditional image feature extraction.
+- Provides an innovative text recognition engine that combines the advantages of Convolutional Neural Network (CNN) models and traditional image feature extraction.
 - Supports extensible regular expressions to improve the accuracy of text recognition.
 - Utilizes a variety of processing modes at different stages of the algorithm to maintain great scalability.
 
@@ -25,12 +25,12 @@ With DLR, you can create customizable text detection and recognition software wi
 
 ### Reference Region
 
-The `Reference Region` is the most important feature of DLR. Generally, a label is not fixed in a certain position, but we could utilize some characteristic areas around the target label to locate it. The reference region may utilize surrounding features such as foreground and background colours, straight lines, textures, or barcodes around the label in order to localize the Region of Interest (ROI).
+The `Reference Region` is the most important feature of DLR. Generally, a label is not fixed in a certain position, but we could utilize some characteristic areas around the target label to locate it. The reference region may utilize surrounding features such as foreground and background colors, straight lines, textures, or barcodes around the label in order to localize the Region of Interest (ROI).
 
 A reference region could be:
 - A pre-defined region based on absolute or relative coordinates known in advance.
 - A barcode region.
-- A pre-detected region based on background colour, foreground colour, etc. 
+- A pre-detected region based on background color, foreground color, etc. 
 
 The position of a label (also called the text area) is specified by percentage coordinates relative to the reference region. The relationship between the reference region and the label is shown in the figure below.
 <div align="center">
@@ -40,7 +40,7 @@ The position of a label (also called the text area) is specified by percentage c
 
 The left portion of Figure 1 above demonstrates how the position of the reference region can be determined by the barcode region. The barcode can be localized and recognized through `Dynamsoft Barcode Reader`. In addition, if there are multiple barcodes in an image, we can further determine the target barcode region by specifying the barcode format(s) and barcode text. 
 
-On the right side, we demonstrate how the SDK is able to locate the reference region based on the background colour. In this case, DLR is told (via the API) that the background colour is red, and in turn it automatically determines the reference region through its algorithms.
+On the right side, we demonstrate how the SDK is able to locate the reference region based on the background color. In this case, DLR is told (via the API) that the background color is red, and in turn it automatically determines the reference region through its algorithms.
 
 ### Inference Area
 
@@ -59,7 +59,7 @@ T0 is not only a label but also an inference area with appropriate inference par
 
 DLR comes with an innovative `text recognition engine` that helps it obtain text recognition results quickly and accurately. This feature combines the advantages of CNN (Convolutional Neural Networks) models and traditional image feature extraction.
 
-The text recognition engine of DLR supports one primary model and multiple auxiliary models. The primary model mainly covers uppercase and lowercase letters, numbers, Arabic numerals, and a few punctuation marks. The primary model is used by default when there is no character set specified in the parameters of DLR. 
+The text recognition engine of DLR supports one primary model and multiple auxiliary models. The primary model mainly covers uppercase and lowercase letters, Arabic numerals, and a few punctuation marks. The primary model is used by default when there is no character set specified in the parameters of DLR. 
 
 Usually, the smaller a set of characters is, the higher the recognition rate will be. In the iterative recognition process, DLR will automatically select the smallest CNN-model (**auxiliary model**) according to the character sets. If no set is specified, then DLR will go with the **primary model**. DLR takes an iterative approach to the recognition process, so once the initial recognition result is produced, DLR may divide the result string into a few parts, each part having a smaller character set than the other. DLR can then take advantage of these specific sets to improve the recognition rate by selecting suitable auxiliary models.
 
@@ -119,4 +119,4 @@ With the help of DLR, companies can enable their customers to scan voucher codes
 
 ### Checks in Banking
 
-Accurate data capture helps to simplify banking processes, making them more efficient. Recent OCR innovations allow customers to easily scan and deposit cheques via their mobile devices. The customer's signature, account number, and total amount will be checked. The amounts on cheques are printed with a special font which can be easily recognized by smart devices equipped with DLR-based OCR software. 
+Accurate data capture helps to simplify banking processes, making them more efficient. Recent OCR innovations allow customers to easily scan and deposit checks via their mobile devices. The customer's signature, account number, and total amount will be checked. The amounts on checks are printed with a special font which can be easily recognized by smart devices equipped with DLR-based OCR software. 
