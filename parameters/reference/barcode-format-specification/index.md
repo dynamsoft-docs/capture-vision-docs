@@ -109,7 +109,7 @@ Sometimes the captured image is mirrored relative to the real scene. For 2D barc
 
 ### Quick Settings
 
-Based on an existing `BarcodeFormatSpecification` object, you can set `BaseBarcodeFormatSpecificationName` and override only the fields you want to change. For example:
+Based on an existing `BarcodeFormatSpecification` object, you can set `BaseBarcodeFormatSpecification` and override only the fields you want to change. For example:
 
 ```json
 {
@@ -117,17 +117,16 @@ Based on an existing `BarcodeFormatSpecification` object, you can set `BaseBarco
         {
             "Name": "BFS_0",
             "BarcodeFormatIds": ["BF_DATAMATRIX"],
-            "BinarizationModes": [
+            "BarcodeTextLengthRangeArray": [
                 {
-                    "Mode": "BM_LOCAL_BLOCK",
-                    "BlockSizeX": 5,
-                    "BlockSizeY": 5
+                    "MinValue": 5,
+                    "MaxValue": 20
                 }
             ]
         },
         {
             "Name": "BFS_1",
-            "BaseBarcodeFormatSpecificationName": "BFS_0",
+            "BaseBarcodeFormatSpecification": "BFS_0",
             "MinResultConfidence": 20
         }
     ]

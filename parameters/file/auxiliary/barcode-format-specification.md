@@ -130,23 +130,22 @@ Sometimes the image and the real scene happen to be mirror images of each other.
 
 ### Quick Settings
 
-Based on an existing `BarcodeFormatSpecification` object, you can use `BaseBarcodeFormatSpecificationName` with other minor changes to configure a new `BarcodeFormatSpecification` object. For example:
+Based on an existing `BarcodeFormatSpecification` object, you can use `BaseBarcodeFormatSpecification` with other minor changes to configure a new `BarcodeFormatSpecification` object. For example:
 
 ```json
 {
     "Name":"BFS_0",
     "BarcodeFormatIds" : ["BF_DATAMATRIX"],
-    "BinarizationModes" : [
+    "BarcodeTextLengthRangeArray" : [
         {
-            "Mode": "BM_LOCAL_BLOCK",
-            "BlockSizeX": 5,
-            "BlockSizeY": 5
+            "MinValue": 5,
+            "MaxValue": 20
         }
     ]
 },
 {
     "Name":"BFS_1",    
-    "BaseBarcodeFormatSpecificationName" : "BFS_0", // Use the same settings with BFS_0 but add little changes.
+    "BaseBarcodeFormatSpecification" : "BFS_0", // Use the same settings with BFS_0 but add little changes.
     "MinResultConfidence" : 20
 }
 ```
