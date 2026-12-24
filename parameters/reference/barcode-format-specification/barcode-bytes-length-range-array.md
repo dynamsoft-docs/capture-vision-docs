@@ -81,6 +81,6 @@ If the `BarcodeBytesLengthRangeArray  ` is not configured in your template file,
 
 ```json
 {
-    "BarcodeBytesLengthRangeArray ": []
+    "BarcodeBytesLengthRangeArray": []
 }
 ```

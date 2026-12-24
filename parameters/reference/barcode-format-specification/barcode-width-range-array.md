@@ -81,6 +81,6 @@ If the `BarcodeWidthRangeArray` is not configured in your template file, the fol
 
 ```json
 {
-    "BarcodeWidthRangeArray ": []
+    "BarcodeWidthRangeArray": []
 }
 ```

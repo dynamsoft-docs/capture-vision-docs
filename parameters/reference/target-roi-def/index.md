@@ -26,7 +26,7 @@ The `TargetROIDef` object specifies one or more recognition tasks to be performe
             "Location": {
                 "ReferenceObjectFilter": {
                     "ReferenceTargetROIDefNameArray": ["roi_root"],
-                    "ReferenceTaskSettingNameArray": ["dbr_root"]
+                    "ReferenceTaskNameArray": ["dbr_root"]
                 },
                 "Offset": {
                     "ReferenceObjectOriginIndex": 0,
@@ -95,7 +95,7 @@ Each task produces atomic result items (for example, barcode, text line, or quad
 | Task Type | Performed By | Atomic Result Type |
 | :-------- | :----------- | :----------------- |
 | Read Barcodes | Dynamsoft Barcode Reader SDK | BarcodeResultItem |
-| Recognize Text Lines | Dynamsoft Label Recognizer SDK | TextResultItem |
+| Recognize Text Lines | Dynamsoft Label Recognizer SDK | TextLineResultItem |
 | Detect Document Borders | Dynamsoft Document Normalizer SDK | DetectedQuadResultItem |
 | Deskew a Document | Dynamsoft Document Normalizer SDK | DeskewedImageResultItem |
 | Enhance an Image | Dynamsoft Document Normalizer SDK | EnhancedImageResultItem |

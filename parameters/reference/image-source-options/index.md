@@ -25,8 +25,7 @@ The `ImageSourceOption` object defines the input source for Dynamsoft Capture Vi
             "Recursive": 1,
             "PDFReadingMode": {
                 "Mode": "PDFRM_RASTER",
-                "DPI": 300,
-                "TargetType": "TT_PAGE"
+                "DPI": 300
             },
             "Pages": [0, 3, 5, 7, 10]
         }

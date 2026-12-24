@@ -340,7 +340,6 @@ The default settings of RegionPredetectionModes is:
             "FindAccurateBoundary" : 0,
             "ForeAndBackgroundColours" : "[]",
             "HeightRange" : "[]",
-            "ImageParameterName" : "",
             "MeasuredByPercentage" : 1,
             "MinImageDimension" : 262144,
             "Mode" : "RPM_GENERAL",

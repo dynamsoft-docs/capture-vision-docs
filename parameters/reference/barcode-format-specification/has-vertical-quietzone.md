@@ -18,7 +18,7 @@ Parameter `HasVerticalQuietZone` defines whether there is a sufficient vertical 
 **Location in template:**
 ```
 BarcodeFormatSpecificationOptions[i]
-    └── HasVerticalQuietzone
+    └── HasVerticalQuietZone
 ```
 
 **Parent object:** [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}barcode-format-specification/index.html) object
@@ -32,7 +32,7 @@ BarcodeFormatSpecificationOptions[i]
 ```
 
 > [!NOTE]
-> - This snippet shows only the `HasVerticalQuietzone` parameter.
+> - This snippet shows only the `HasVerticalQuietZone` parameter.
 > - To use it, embed this parameter within a [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}barcode-format-specification/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)

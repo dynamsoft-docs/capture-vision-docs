@@ -14,7 +14,7 @@ Parameter `MSICodeCheckDigitCalculation` defines the scheme used for calculating
 **Location in template:**
 ```
 BarcodeFormatSpecificationOptions[i]
-    └── MsiCodeCheckDigitCalculation
+    └── MSICodeCheckDigitCalculation
 ```
 
 **Parent object:** [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}barcode-format-specification/index.html) object
@@ -28,7 +28,7 @@ BarcodeFormatSpecificationOptions[i]
 ```
 
 > [!NOTE]
-> - This snippet shows only the `MsiCodeCheckDigitCalculation` parameter.
+> - This snippet shows only the `MSICodeCheckDigitCalculation` parameter.
 > - To use it, embed this parameter within a [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}barcode-format-specification/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)

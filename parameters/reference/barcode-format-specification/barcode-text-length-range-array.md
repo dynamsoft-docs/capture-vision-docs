@@ -81,6 +81,6 @@ If the `BarcodeTextLengthRangeArray` is not configured in your template file, th
 
 ```json
 {
-    "BarcodeTextLengthRangeArray ": []
+    "BarcodeTextLengthRangeArray": []
 }
 ```

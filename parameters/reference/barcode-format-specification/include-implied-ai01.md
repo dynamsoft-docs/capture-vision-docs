@@ -14,7 +14,7 @@ Parameter `IncludeImpliedAI01` defines whether to prepend the implied "01" at th
 **Location in template:**
 ```
 BarcodeFormatSpecificationOptions[i]
-    └── IncludeImpliedAi01
+    └── IncludeImpliedAI01
 ```
 
 **Parent object:** [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}barcode-format-specification/index.html) object
@@ -28,7 +28,7 @@ BarcodeFormatSpecificationOptions[i]
 ```
 
 > [!NOTE]
-> - This snippet shows only the `IncludeImpliedAi01` parameter.
+> - This snippet shows only the `IncludeImpliedAI01` parameter.
 > - To use it, embed this parameter within a [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}barcode-format-specification/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)

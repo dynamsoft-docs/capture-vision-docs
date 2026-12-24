@@ -81,6 +81,6 @@ If the `BarcodeHeightRangeArray` is not configured in your template file, the fo
 
 ```json
 {
-    "BarcodeHeightRangeArray ": []
+    "BarcodeHeightRangeArray": []
 }
 ```

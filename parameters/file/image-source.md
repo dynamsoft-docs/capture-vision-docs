@@ -21,8 +21,7 @@ An `ImageSource` object defines an image source to be created and maintained by 
     "Recursive": 1,
     "PDFReadingMode": {
         "Mode": "PDFRM_RASTER",
-        "DPI": 300,
-        "TargetType": "TT_PAGE"
+        "DPI": 300
     },
     "Pages": [0,3,5,7,10]
 }

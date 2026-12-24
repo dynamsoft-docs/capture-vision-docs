@@ -13,7 +13,7 @@ Parameter `PDFReadingMode` defines how to handle PDF files.
 **Location in template:**
 ```
 ImageSourceOptions
-    └── PdfReadingMode
+    └── PDFReadingMode
 ```
 
 **Parent object:** [ImageSource]({{ site.dcvb_parameters_reference }}image-source-options/index.html) object
@@ -32,7 +32,7 @@ ImageSourceOptions
 ```
 
 > [!NOTE]
-> - This snippet shows only the `PdfReadingMode` parameter.
+> - This snippet shows only the `PDFReadingMode` parameter.
 > - To use it, embed this parameter within an [ImageSource]({{ site.dcvb_parameters_reference }}image-source-options/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)

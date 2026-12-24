@@ -57,8 +57,8 @@ BarcodeFormatSpecification
 | [`MSICodeCheckDigitCalculation`](msi-code-check-digit-calculation.md) | Specifies MSI check digit calculation rules. |
 | [`RequireStartStopChars`](require-start-stop-chars.md) | Defines whether start/stop characters are required. |
 | [`EnableAddOnCode`](enable-addon-code.md) | Defines whether add-on codes are decoded with primary barcodes. |
-| [`EnableDataMatrixECC000140`](enable-data-matrix-ecc000-140.md) | Defines whether DataMatrix ECC000-140 variants are enabled. |
-| [`DataMatrixModuleIsotropic`](data-matrix-module-isotropic.md) | Controls isotropic module assumption for DataMatrix. |
+| [`EnableDataMatrixECC000-140`](enable-data-matrix-ecc000-140.md) | Defines whether DataMatrix ECC000-140 variants are enabled. |
+| [`DataMatrixModuleIsotropic`](data-matrix-module-isotropic.md) | Removed in Dynamsoft Barcode Reader v11.4.1000. Controls isotropic module assumption for DataMatrix. |
 | [`DataMatrixSizeOptions`](data-matrix-size-options.md) | Specifies acceptable DataMatrix symbol size options. |
 | [`EnableQRCodeModel1`](enable-qr-code-model-1.md) | Defines whether QR Code Model 1 decoding is enabled. |
 | [`AustralianPostEncodingTable`](australian-post-encoding-table.md) | Specifies encoding table selection for Australian Post barcodes. |
@@ -69,7 +69,7 @@ BarcodeFormatSpecification
 | [`HeadModuleRatio`](head-module-ratio.md) | Defines ratio constraints for leading modules. |
 | [`TailModuleRatio`](tail-module-ratio.md) | Defines ratio constraints for trailing modules. |
 | [`MinQuietZoneWidth`](min-quiet-zone-width.md) | Minimum quiet-zone width requirement. |
-| [`MinRatioOfBarcodeZoneWidthToHeight`](min-ratio-of-barcode-zone-width-to-height.md) | Minimum width-to-height ratio for barcode zones. |
+| [`MinRatioOfBarcodeZoneWidthToHeight`](min-ratio-of-barcode-zone-width-to-height.md) | Removed in Dynamsoft Barcode Reader v11.4.1000. Minimum width-to-height ratio for barcode zones. |
 | [`BarcodeZoneMinDistanceToImageBorders`](barcode-zone-min-distance-to-image-borders.md) | Minimum distance from barcode zone to image borders. |
 | [`BarcodeZoneWidthToHeightRatioRangeArray`](barcode-zone-width-to-height-ratio-range-array.md) | Acceptable barcode-zone width/height ratio range(s). |
 | [`BarcodeZoneBarCountRangeArray`](barcode-zone-bar-count-range-array.md) | Acceptable barcode bar-count range(s). |
