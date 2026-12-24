@@ -38,10 +38,9 @@ This table shows the processor architectures that each edition supports on each 
 | [.NET]({{ site.dcvb_dotnet }}) | x64, x86 | x64 | - | [.NET requirements]({{ site.dcvb_dotnet }}#system-requirements) |
 | [C++]({{ site.dcvb_cpp }}) | x64, x86 | x64, ARM64 | x64, Apple Silicon | [C++ requirements]({{ site.dcvb_cpp }}#system-requirements) |
 | [Java]({{ site.dcvb_java }}) | x64, x86 | x64, ARM64 | x64, Apple Silicon | [Java requirements]({{ site.dcvb_java }}#system-requirements) |
-| [Node.js](https://www.npmjs.com/package/dynamsoft-capture-vision-for-node) | x64, x86 | x64, ARM64 | x64, Apple Silicon | [Node.js requirements](https://www.npmjs.com/package/dynamsoft-capture-vision-for-node) |
+| [Node.js](https://www.dynamsoft.com/capture-vision/docs/server/programming/nodejs/) | x64, x86 | x64, ARM64 | x64, Apple Silicon | [Node.js requirements](https://www.npmjs.com/package/dynamsoft-capture-vision-for-node) |
 
 - The standard C++ package includes the macOS libraries from version 3.6.6000.
-- The Node.js edition does not have a page in this documentation. Read the README of the [package](https://www.npmjs.com/package/dynamsoft-capture-vision-for-node) and the [Node.js samples](https://github.com/Dynamsoft/capture-vision-nodejs-samples).
 
 ## MRZ Scanner
 
