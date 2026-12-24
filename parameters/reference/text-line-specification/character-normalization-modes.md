@@ -78,7 +78,7 @@ Parameter `CharacterNormalizationModes` consists of a group of character normali
     </tr>
     <tr>
         <td><b>Default Value</b><br>
-            ["CNM_SKIP"]
+            ["CNM_AUTO"]
         </td>
     </tr>
     <tr>
@@ -112,30 +112,27 @@ Parameter `CharacterNormalizationModes` consists of a group of character normali
     <tr>
         <td rowspan = "5" style="vertical-align:text-top">MorphArgument<br>(Optional)</td>
         <td><b>Description</b><br>
-            Sets the Argument ContentDirection.
+            Sets the argument of the morphological operation.
         </td>
     </tr>
     <tr>
         <td><b>Type</b><br>
-            int
+            String
         </td>
     </tr>
     <tr>
         <td><b>Range</b><br>
-            [0,2]
+            A string value.
         </td>
     </tr>
     <tr>
         <td><b>Default Value</b><br>
-            0
+            "3"
         </td>
     </tr>
     <tr>
         <td><b>Remarks</b><br>
-            Only available for "CNM_MORPH".<br>
-            0: Direction unknown.<br>
-            1: Vertical direction.<br>
-            2: Horizontal direction.
+            Only available for "CNM_MORPH".
         </td>
     </tr>
 </table>

@@ -40,5 +40,5 @@ BarcodeReaderTaskSettingOptions[i]
 | :----------------------------------- |
 | **Type**<br>*String[]* |
 | **Range**<br>Each element is the name of a `BarcodeFormatSpecification` object. |
-| **Default Value**<br>null |
+| **Default Value**<br>["bfs1_default","bfs2_default"] |
 | **Remarks**<br>If `BarcodeFormatSpecificationNameArray` is not specified or null, a default configuration will be applied.|

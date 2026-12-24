@@ -41,5 +41,5 @@ TextLineSpecificationOptions[i]
 | :-------------------------------- |
 | **Type**<br>*int Array* |
 | **Range**<br>The third member should be 0 or 1, which determines whether the range is measured by thousandth. If measured by thousandth, the first 2 members should be int values between 1 and 1000. Otherwise, they should be between 1 and 0x7fffffff. |
-| **Default Value**<br>"" |
+| **Default Value**<br>[20, 1000, 1] |
 | **Remarks**<br>Format: [MinHeight, MaxHeight, ByThousandth]. |
