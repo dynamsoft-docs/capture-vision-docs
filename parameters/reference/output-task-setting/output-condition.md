@@ -140,8 +140,8 @@ Specifies which types of atomic results to accept from the referenced tasks.
 | ReferenceResultTypeArray Parameter Details |
 | :------------------- |
 | **Type**<br>*String[]* (Array of strings) |
-| **Range**<br>Each member must be one of the following `AtomicResultType` values:<br>- `"ART_TEXT_LINE"`: Text line results<br>- `"ART_BARCODE"`: Barcode results<br>- `"ART_FRAME"`: Frame results<br>- `"ART_TABLE_CELL"`: Table cell results<br>- `"ART_COLOUR_REGION"`: Color region results |
-| **Default Value**<br>["ART_TEXT_LINE","ART_BARCODE","ART_FRAME"]|
+| **Range**<br>Each member must be one of the following `AtomicResultType` values:<br>- `"ART_TEXT_LINE"`: Text line results<br>- `"ART_BARCODE"`: Barcode results<br>- `"ART_FRAME"`: Frame results<br>- `"ART_TABLE_CELL"`: Table cell results<br>- `"ART_COLOUR_REGION"`: Color region results<br>- `"ART_IMAGE"`: Image results |
+| **Default Value**<br>["ART_TEXT_LINE","ART_BARCODE","ART_FRAME","ART_TABLE_CELL","ART_COLOUR_REGION","ART_IMAGE"]|
 
 ## Terminology
 

@@ -25,7 +25,7 @@ Filter the reference object by specifying the type of atomic results. An algorit
 | :------------------- |
 | **Type**<br>*String[]* |
 | **Range**<br>Each member should be one of the `AtomicResultType`, which are `ART_TEXT_LINE`, `ART_BARCODE`, `ART_FRAME`, `ART_TABLE_CELL`, `ART_GEOMETRY_LINE`, `ART_CORNER`, `ART_COLOUR_REGION`, and `ART_IMAGE` |
-| **Default Value**<br>["ART_TEXT_LINE","ART_BARCODE","ART_FRAME"] |
+| **Default Value**<br>["ART_TEXT_LINE","ART_BARCODE","ART_TABLE_CELL","ART_FRAME","ART_IMAGE"] |
 
 ## ReferenceTaskNameArray
 

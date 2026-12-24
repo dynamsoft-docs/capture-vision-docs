@@ -35,17 +35,17 @@ SemanticProcessingOptions[i]
         },
         "FrameFilteringCondition": 
         {
-            "ImageDimensionRange": [16384,0x7fffffff],
+            "ImageDimensionRange": [16384,2147483647],
             "AspectRatioRange": [1, 10000],
-            "WidthRange": [1, 0x7fffffff],
-            "HeightRange": [1, 0x7fffffff],
+            "WidthRange": [1, 2147483647],
+            "HeightRange": [1, 2147483647],
             "RegionState": "default"
         },
         "TextLineFilteringCondition":
         {
             "LineNumbers": "1,3-5",
             "LineStringRegExPattern": "Sodium[(\\w| )]*",
-            "RegionState": "default", 
+            "RegionState": "default"
         }
     }
 }
@@ -77,8 +77,8 @@ Filter the reference object by specifying the type of atomic results. An algorit
 | AtomicResultTypeArray Parameter Details |
 | :------------------- |
 | **Type**<br>*String[]* |
-| **Range**<br>Each member should be one of the `AtomicResultType`, which are `ART_TEXT_LINE`, `ART_BARCODE`, `ART_FRAME`, `ART_TABLE_CELL`, `ART_GEOMETRY_LINE`, `ART_CORNER` and `ART_COLOUR_REGION` |
-| **Default Value**<br>["ART_TEXT_LINE","ART_BARCODE","ART_FRAME"] |
+| **Range**<br>Each member should be one of the `AtomicResultType`, which are `ART_TEXT_LINE`, `ART_BARCODE`, `ART_FRAME`, `ART_TABLE_CELL`, `ART_GEOMETRY_LINE`, `ART_CORNER`, `ART_COLOUR_REGION`, and `ART_IMAGE` |
+| **Default Value**<br>["ART_TEXT_LINE","ART_BARCODE","ART_TABLE_CELL","ART_FRAME","ART_IMAGE"] |
 
 ### BarcodeFilteringCondition
 

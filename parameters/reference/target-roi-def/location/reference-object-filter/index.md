@@ -13,14 +13,14 @@ Parameter `ReferenceObjectFilter` is a group of filter conditions for figuring o
 {
     "ReferenceObjectFilter":
     {
-        "ReferenceTargetROIDefNameArray": [], 
+        "ReferenceTargetROIDefNameArray": ["TR_0"],
         "AtomicResultTypeArray" : ["ART_TEXT_LINE","ART_BARCODE","ART_FRAME"], 
         "ReferenceTaskNameArray": ["DBR_task"], 
         "BarcodeFilteringCondition": {},
         "FrameFilteringCondition": {},
         "TextLineFilteringCondition":{},
         "RegionFilteringCondition": {
-            "RegionPredetectionMode": "RPM_GENERAL",
+            "RegionPredetectionMode": "RPM_NEURAL_NETWORK",
             "LabelIdArray": [0, 1, 2]
         }
     }
