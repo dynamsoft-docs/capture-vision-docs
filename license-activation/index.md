@@ -59,7 +59,7 @@ else
 ```java
 LicenseManager.initLicense("--Enter Your License Key Here--", MainActivity.this, new LicenseVerificationListener() {
    @Override
-   public void licenseVerificationCallback(boolean isSuccess, CoreException error) {
+   public void onLicenseVerified(boolean isSuccess, Exception error) {
           if(!isSuccess){
              error.printStackTrace();
           }
@@ -68,15 +68,15 @@ LicenseManager.initLicense("--Enter Your License Key Here--", MainActivity.this,
 ```
 >
 ```objc
-[DynamsoftLicenseManager initLicense:@"--Enter Your License Key Here--" verificationDelegate: self];
-- (void)licenseVerificationCallback:(BOOL)isSuccess error:(NSError *)error{
+[DSLicenseManager initLicense:@"--Enter Your License Key Here--" verificationDelegate:self];
+- (void)onLicenseVerified:(BOOL)isSuccess error:(nullable NSError *)error{
    // Add your code to execute when license verification callback is handled.
 }
 ```
 >
 ```swift
-DynamsoftLicenseManager.initLicense("--Enter Your License Key Here--", verificationDelegate: self)
-func licenseVerificationCallback(_ isSuccess: Bool, error: Error?) {
+LicenseManager.initLicense("--Enter Your License Key Here--", verificationDelegate: self)
+func onLicenseVerified(_ isSuccess: Bool, error: Error?) {
    // Add your code to execute when license verification callback is handled.
 }
 ```
