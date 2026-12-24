@@ -119,48 +119,6 @@ The mode arguments of the deformation resisting mode object are shown as follows
         <td><b>Remarks</b><br>View <a href="{{ site.dcvb_parameters_reference }}image-parameter/binarization-modes.html">BinarizationMode</a> page for how to set this parameter.
         </td>
     </tr>
-    <tr>
-        <td rowspan = "5" style="vertical-align:text-top">LibraryFileName<br>(Optional)</td>
-        <td><b>Description</b><br>Sets the file name of the library to load dynamically.
-        </td>
-    </tr>
-    <tr>
-        <td><b>Type</b><br><i>String</i>
-        </td>
-    </tr>
-    <tr>
-        <td><b>Range</b><br>A string value representing file name.
-        </td>
-    </tr>
-    <tr>
-        <td><b>Default Value</b><br>""
-        </td>
-    </tr>
-    <tr>
-        <td><b>Valid For</b><br>All modes.
-        </td>
-    </tr>
-    <tr>
-        <td rowspan = "5" style="vertical-align:text-top">LibraryParameters<br>(Optional)</td>
-        <td><b>Description</b><br>The library must be in the same place as Dynamsoft Barcode Reader Library.
-        </td>
-    </tr>
-    <tr>
-        <td><b>Type</b><br><i>String</i>
-        </td>
-    </tr>
-    <tr>
-        <td><b>Range</b><br>A string value representing parameters.
-        </td>
-    </tr>
-    <tr>
-        <td><b>Default Value</b><br>""
-        </td>
-    </tr>
-    <tr>
-        <td><b>Valid For</b><br>All modes.
-        </td>
-    </tr>
 </table>
 
 ### Default Settings
@@ -184,8 +142,6 @@ Resists deformation using the general algorithm. This mode has the following arg
 **Available Mode Arguments:**
 
 - Level
-- LibraryFileName
-- LibraryParameters
 
 ### DRM_BROAD_WARP
 
