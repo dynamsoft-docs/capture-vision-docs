@@ -40,3 +40,4 @@ ImageSourceOptions
 | **Description**<br>Define the type of ImageSource. |
 | **Type**<br>*String* |
 | **Value range**<br>One of the ImageSourceType as a string.<br>IST_DIRECTORY_FETCHER<br>IST_CAMERA_ENHANCER<br>IST_SCANNER_CONNECTOR |
+| **Default Value**<br>It must be a mandatory setting value. |

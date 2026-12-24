@@ -46,7 +46,7 @@ CaptureVisionModelOptions[i]
         </tr>
     </thead>
     <tr>
-        <td rowspan = "4" style="vertical-align:text-top">AddSpecialChars<br>(Required)</td>
+        <td rowspan = "4" style="vertical-align:text-top">AddSpecialChars<br>(Optional)</td>
         <td><b>Description</b><br>It is an array that specifies additional special characters to be recognized.
         </td>
     </tr>

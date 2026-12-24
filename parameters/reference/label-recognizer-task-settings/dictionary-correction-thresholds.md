@@ -71,7 +71,7 @@ Parameter `DictionaryCorrectionThresholds` consists of a group of dictionary cor
         </tr>
     </thead>
     <tr>
-        <td rowspan = "4" style="vertical-align:text-top">MinWordLength<br>(Required)</td>
+        <td rowspan = "4" style="vertical-align:text-top">MinWordLength<br>(Optional)</td>
         <td><b>Description</b><br>
             The minimum value of word length.
         </td>
@@ -83,7 +83,7 @@ Parameter `DictionaryCorrectionThresholds` consists of a group of dictionary cor
     </tr>
     <tr>
         <td><b>Range</b><br>
-            [0,0x7ffffff]
+            [3,0x7fffffff]
         </td>
     </tr>
     <tr>
@@ -92,7 +92,7 @@ Parameter `DictionaryCorrectionThresholds` consists of a group of dictionary cor
         </td>
     </tr>
     <tr>
-        <td rowspan = "5" style="vertical-align:text-top">MaxWordLength<br>(Required)</td>
+        <td rowspan = "5" style="vertical-align:text-top">MaxWordLength<br>(Optional)</td>
         <td><b>Description</b><br>
             The maximum value of word length.
         </td>
@@ -104,7 +104,7 @@ Parameter `DictionaryCorrectionThresholds` consists of a group of dictionary cor
     </tr>
     <tr>
         <td><b>Range</b><br>
-            [0,0x7ffffff]
+            [3,0x7fffffff]
         </td>
     </tr>
     <tr>
@@ -118,7 +118,7 @@ Parameter `DictionaryCorrectionThresholds` consists of a group of dictionary cor
         </td>
     </tr>
     <tr>
-        <td rowspan = "5" style="vertical-align:text-top">Threshold<br>(Required)</td>
+        <td rowspan = "5" style="vertical-align:text-top">Threshold<br>(Optional)</td>
         <td><b>Description</b><br>
             The maximum number of correctable characters per word.
         </td>
@@ -130,7 +130,7 @@ Parameter `DictionaryCorrectionThresholds` consists of a group of dictionary cor
     </tr>
     <tr>
         <td><b>Range</b><br>
-            [0,0x7fffffff]
+            [1,0x7fffffff]
         </td>
     </tr>
     <tr>

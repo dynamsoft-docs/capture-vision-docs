@@ -79,7 +79,8 @@ The following example shows the full JSON structure used by Dynamsoft Capture Vi
     ],
     "ImageSourceOptions": [ 
         {
-            "Name": "ISA_0"
+            "Name": "ISA_0",
+            "Type": "IST_DIRECTORY_FETCHER"
             // ...other optional parameters
         },
         {
