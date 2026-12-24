@@ -46,7 +46,7 @@ Defines the y-axis of the coordinate system to use when configuring offset param
         </td>
     </tr>
     <tr>
-        <td><b>Value Range</b><br>0, 1, 2, 3
+        <td><b>Value Range</b><br>1 or 3 when `AxisType` is "AT_EDGE"
         </td>
     </tr>
     <tr>

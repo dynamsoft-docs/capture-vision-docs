@@ -136,7 +136,7 @@ The following json is a parameter template fragment that configures ROI dependen
                 },
                 "Offset": {
                     "MeasuredByPercentage": 0,
-                    "ReferenceYAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 2},
+                    "ReferenceXAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 2},
                     "FirstPoint": [0, 10],
                     "SecondPoint": [100, 10],
                     "ThirdPoint": [100, 50],
@@ -153,7 +153,7 @@ The following json is a parameter template fragment that configures ROI dependen
                 },
                 "Offset": {
                     "MeasuredByPercentage": 0,
-                    "ReferenceYAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 0},
+                    "ReferenceXAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 0},
                     "FirstPoint": [0, -50],
                     "SecondPoint": [100, -50],
                     "ThirdPoint": [100, -10],

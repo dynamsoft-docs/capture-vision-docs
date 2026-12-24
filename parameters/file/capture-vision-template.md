@@ -112,7 +112,7 @@ The following JSON is a parameter template fragment that configures ROI dependen
                 },
                 "Offset": {
                     "MeasuredByPercentage": 0,
-                    "ReferenceYAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 2},
+                    "ReferenceXAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 2},
                     "FirstPoint": [0, 10],
                     "SecondPoint": [100, 10],
                     "ThirdPoint": [100, 50],
@@ -129,7 +129,7 @@ The following JSON is a parameter template fragment that configures ROI dependen
                 },
                 "Offset": {
                     "MeasuredByPercentage": 0,
-                    "ReferenceYAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 0},
+                    "ReferenceXAxis": {"AxisType": "AT_EDGE", "EdgeIndex": 0},
                     "FirstPoint": [0, -50],
                     "SecondPoint": [100, -50],
                     "ThirdPoint": [100, -10],
@@ -164,11 +164,11 @@ Based on the previous example, regular expression filtering conditions can be ad
 {
     "TargetROIDefOptions": [
         {
-            "Name": "roi_dbr1",
+            "Name": "dbr_roi1",
             "TaskSettingNameArray": ["dbr_task"],
             "Location": {
                 "ReferenceObjectFilter": {
-                    "ReferenceTargetROIDefNameArray": ["roi_dlr"],
+                    "ReferenceTargetROIDefNameArray": ["dlr_roi"],
                     "TextLineFilteringCondition": {
                         "LineStringRegExPattern": "^P/N"
                     }
@@ -177,11 +177,11 @@ Based on the previous example, regular expression filtering conditions can be ad
             }
         },
         {
-            "Name": "roi_dbr2",
+            "Name": "dbr_roi2",
             "TaskSettingNameArray": ["dbr_task"],
             "Location": {
                 "ReferenceObjectFilter": {
-                    "ReferenceTargetROIDefNameArray": ["roi_dlr"],
+                    "ReferenceTargetROIDefNameArray": ["dlr_roi"],
                     "TextLineFilteringCondition": {
                         "LineStringRegExPattern": "^L/N"
                     }
@@ -194,8 +194,8 @@ Based on the previous example, regular expression filtering conditions can be ad
 ```
 
 **Filtering logic:**
-- `roi_dbr1` depends only on regions from `roi_dlr` where text matches pattern `^P/N`
-- `roi_dbr2` depends only on regions from `roi_dlr` where text matches pattern `^L/N`
+- `dbr_roi1` depends only on regions from `dlr_roi` where text matches pattern `^P/N`
+- `dbr_roi2` depends only on regions from `dlr_roi` where text matches pattern `^L/N`
 - Reference regions not meeting filter criteria are discarded
 
 For more details about filtering reference objects, refer to [`ReferenceObjectFilter`]({{ site.dcvb_parameters_reference }}target-roi-def/location.html#referenceobjectfilter).
