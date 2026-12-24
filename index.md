@@ -8,7 +8,7 @@ description: Dynamsoft Capture Vision SDK Documentation Homepage
 
 # Dynamsoft Capture Vision Documentation
 
-`Dynamsoft Capture Vision (DCV)` architecture is newly established to aggregate the features of functional products `Dynamsoft Barcode Reader`, `Dynamsoft Label Recognizer`, `Dynamsoft Document Normalizer`, `Dynamsoft Code Parser` and `Dynamsoft Camera Enhancer`. The features are designed to be pluggable, customizable and interactable. In addition, the functional products share the computation so that their processing speed is much higher than working individually. As we continue to improve, we have consolidated all documentations of these products into a single, unified platform.
+`Dynamsoft Capture Vision (DCV)` architecture is newly established to aggregate the features of functional products `Dynamsoft Barcode Reader`, `Dynamsoft Label Recognizer`, `Dynamsoft Document Normalizer`, `Dynamsoft Code Parser` and `Dynamsoft Camera Enhancer`. The features are designed to be pluggable, customizable and interactable. In addition, the functional products share the computation so that their processing speed is much higher than working individually. As we continue to improve, we have consolidated all documentation of these products into a single, unified platform.
 
 To explore the latest features and updates of `Dynamsoft Capture Vision`, please refer to the documentation sections below.
 

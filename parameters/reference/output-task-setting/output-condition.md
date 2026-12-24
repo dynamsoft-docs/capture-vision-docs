@@ -57,7 +57,7 @@ This configuration filters output results where:
 
 > [!NOTE]
 > - This snippet shows only the `OutputCondition` parameter.
-> - To use it, embed this parameter within a [OutputTaskSetting]({{ site.dcvb_parameters_reference }}output-task-setting/index.html) object.
+> - To use it, embed this parameter within an [OutputTaskSetting]({{ site.dcvb_parameters_reference }}output-task-setting/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)
 >   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json-example)

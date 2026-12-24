@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `VerifyCheckDigit` is shown as follow:
+The structure of the `VerifyCheckDigit` is shown as follows:
 
 | VerifyCheckDigit  Parameter Details |
 | :--------------------------------- |

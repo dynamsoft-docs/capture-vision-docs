@@ -42,7 +42,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `BarcodeWidthRangeArray` consist of a group of barcode width range objects. Each object includes the maximum and minimum value of the barcode width range.
+Parameter `BarcodeWidthRangeArray` consists of a group of barcode width range objects. Each object includes the maximum and minimum value of the barcode width range.
 
 <table style = "text-align:left">
     <thead>

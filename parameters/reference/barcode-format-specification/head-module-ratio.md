@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `HeadModuleRatio` is shown as follow:
+The structure of the `HeadModuleRatio` is shown as follows:
 
 | HeadModuleRatio  Parameter Details |
 | :--------------------------------- |

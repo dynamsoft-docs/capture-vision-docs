@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `MinResultConfidence` is shown as follow:
+The structure of the `MinResultConfidence` is shown as follows:
 
 | MinResultConfidence  Parameter Details |
 | :--------------------------------- |

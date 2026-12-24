@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the`ReturnPartialBarcodeValue` is shown as follow:
+The structure of the`ReturnPartialBarcodeValue` is shown as follows:
 
 | ReturnPartialBarcodeValue  Parameter Details |
 | :--------------------------------- |

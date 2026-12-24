@@ -19,7 +19,7 @@ Filter the reference object by specifying `TargetROI` names.
 
 ## AtomicResultTypeArray
 
-Filter the reference object by specifying the type of atomic results. In the `TargetROIs` algorithm task can produce atomic results that can support the localization of the other `TargetROIs`.
+Filter the reference object by specifying the type of atomic results. An algorithm task in the `TargetROIs` can produce atomic results that can support the localization of the other `TargetROIs`.
 
 | AtomicResultTypeArray Parameter Details |
 | :------------------- |

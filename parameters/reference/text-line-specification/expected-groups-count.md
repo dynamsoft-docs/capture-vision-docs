@@ -7,7 +7,7 @@ keywords: expected groups count
 
 # ExpectedGroupsCount
 
-The parameter `ExpectGroupsCount` indicates the expected number of `TextLineGroups` to be found. Each `TextLineGroup` is a collection formed by spatially continuous text lines.
+The parameter `ExpectedGroupsCount` indicates the expected number of `TextLineGroups` to be found. Each `TextLineGroup` is a collection formed by spatially continuous text lines.
 
 ## JSON Structure
 

@@ -160,7 +160,7 @@ Let's revisit the three core jobs of **CVR** (see [Capture Vision Router](#captu
 - Jobs 1 & 3 handle straightforward **input and output**.  
 - Job 2 determines the **actual workflow and application behavior**.  
 
-In some scenarios, workflows remain consistent, allowing predefined settings to be used. These settings are called `preset template`. Customers can simply select a template, reducing development effort. Read more about [common scenarios](../introduction/index.md#simplicity-with-packable-scenarios).
+In some scenarios, workflows remain consistent, allowing predefined settings to be used. These settings are called `preset templates`. Customers can simply select a template, reducing development effort. Read more about [common scenarios](../introduction/index.md#simplicity-with-packable-scenarios).
 
 ### Bidirectional Interactivity with Intermediate Results
 

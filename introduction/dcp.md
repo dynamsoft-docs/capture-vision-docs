@@ -35,13 +35,13 @@ For further details, take a look at [South Africa Driver License introduction]({
 
 * Aadhaar Card in India
 
-The normal QR codes or Secure QR codes on eAadhaar, Aadhaar Letter and Aadhaar PVC Card are all capable to be parsed.
+The normal QR codes or Secure QR codes on eAadhaar, Aadhaar Letter and Aadhaar PVC Card can all be parsed.
 
 For further details, take a look at [Aadhaar introduction]({{ site.dcvb_code_types }}aadhaar.html).
 
 * Vehicle Identification Number
 
-The Vehicle Identification Number (VIN) following ISO 3779 and standard used in North America and European Union.
+Vehicle Identification Numbers (VINs) that follow ISO 3779 and the standards used in North America and the European Union are supported.
 
 For further details, take a look at [VIN introduction]({{ site.dcvb_code_types }}vin.html).
 

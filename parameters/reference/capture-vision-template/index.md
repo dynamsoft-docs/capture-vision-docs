@@ -180,7 +180,7 @@ When DCV parses `TargetROIDef` objects, it constructs a directed dependency grap
 
 ### Filter Out the Desired Reference Regions
 
-In practical applications, a `TargetROIDef` may want to depend only on reference regions from another `TargetROIDef` that meet specific filtering conditions, such as text matching a regular expression or barcodes meeting a specific format requirements.
+In practical applications, a `TargetROIDef` may want to depend only on reference regions from another `TargetROIDef` that meet specific filtering conditions, such as text matching a regular expression or barcodes meeting specific format requirements.
 
 Based on the previous example, regular expression filtering conditions can be added to `dbr_roi1` and `dbr_roi2`:
 
@@ -218,8 +218,8 @@ Based on the previous example, regular expression filtering conditions can be ad
 ```
 
 **Filtering logic:**
-- `roi_dbr1` depends only on regions from `roi_dlr` where text matches pattern `^P/N`
-- `roi_dbr2` depends only on regions from `roi_dlr` where text matches pattern `^L/N`
+- `dbr_roi1` depends only on regions from `dlr_roi` where text matches pattern `^P/N`
+- `dbr_roi2` depends only on regions from `dlr_roi` where text matches pattern `^L/N`
 - Reference regions not meeting filter criteria are discarded
 
 For more details about filtering reference objects, refer to [`ReferenceObjectFilter`]({{ site.dcvb_parameters_reference }}target-roi-def/location.html#referenceobjectfilter).

@@ -54,7 +54,7 @@ BarcodeReaderTaskSettingOptions[i] / DocumentNormalizerTaskSettingOptions[i] / L
 
 ### Mode Arguments
 
-Parameter `RegionPredetectionModes` consist of a group of region predetection mode objects. Each region predetection  mode object includes a candidate mode and a series of mode arguments. The mode arguments of the region predetection mode object is shown as follow:
+Parameter `RegionPredetectionModes` consists of a group of region predetection mode objects. Each region predetection  mode object includes a candidate mode and a series of mode arguments. The mode arguments of the region predetection mode object are shown as follows:
 
 <table style = "text-align:left">
     <thead>

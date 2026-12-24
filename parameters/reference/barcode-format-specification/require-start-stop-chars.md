@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the`RequireStartStopChars` is shown as follow:
+The structure of the`RequireStartStopChars` is shown as follows:
 
 | RequireStartStopChars  Parameter Details |
 | :--------------------------------- |

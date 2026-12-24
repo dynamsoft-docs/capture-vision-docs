@@ -6,7 +6,7 @@ keywords: Directory path
 ---
 # DirectoryPath
 
-Parameter `DirectoryPath` defines a path when the library have to read files.
+Parameter `DirectoryPath` defines a path when the library has to read files.
 
 ## JSON Structure
 
@@ -28,7 +28,7 @@ ImageSourceOptions
 
 > [!NOTE]
 > - This snippet shows only the `DirectoryPath` parameter.
-> - To use it, embed this parameter within a [ImageSource]({{ site.dcvb_parameters_reference }}image-source-options/index.html) object.
+> - To use it, embed this parameter within an [ImageSource]({{ site.dcvb_parameters_reference }}image-source-options/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)
 >   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json-example)

@@ -63,7 +63,7 @@ Sets the threshold of dictionary error correction. See [`DictionaryCorrectionThr
 
 ### ConfusableCharactersPath
 
-Sets the path to the .data file containing characters features for confusable characters telling. See [`ConfusableCharactersPath`](confusable-characters-path.md) for details.
+Sets the path to the .data file containing character features for confusable characters telling. See [`ConfusableCharactersPath`](confusable-characters-path.md) for details.
 
 ### ClusterSamplesCountThreshold
 
@@ -71,7 +71,7 @@ Sets the threshold of cluster samples count. See [`ClusterSamplesCountThreshold`
 
 ### OverlappingCharactersPath
 
-Sets the path to the .data file containing characters features for overlapping matching. See [`OverlappingCharactersPath`](overlapping-characters-path.md) for details.
+Sets the path to the .data file containing character features for overlapping matching. See [`OverlappingCharactersPath`](overlapping-characters-path.md) for details.
 
 ### EnableRegexForceCorrection
 

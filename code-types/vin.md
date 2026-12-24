@@ -14,11 +14,11 @@ noTitleIndex: true
 
 Vehicle Identification Number (VIN) is a unique code used by the automotive industry to identify vehicles.
 
-The parser supports all VIN codes following ISO 3779 and standard used in North America and European Union.
+The parser supports all VIN codes following ISO 3779 and the standards used in North America and the European Union.
 
 ## Fields
 
-The exposed fields for code type `VIN` is defined as below:
+The exposed fields for code type `VIN` are defined as below:
 
 | Field Name | Description |
 | ---------- | ----------- |

@@ -50,7 +50,7 @@ LabelRecognizerTaskSettingOptions[i]
 
 ## Parameter Details
 
-Parameter `LocalizationModes` consist of a group of localization mode objects. Each localization mode object includes a candidate mode and a series of auxiliary mode arguments. The structure of the localization mode object is shown as follow:
+Parameter `LocalizationModes` consists of a group of localization mode objects. Each localization mode object includes a candidate mode and a series of auxiliary mode arguments. The structure of the localization mode object is shown as follows:
 
 ### Mode Arguments
 
@@ -126,7 +126,7 @@ Localizes text lines using general image processing algorithms.
 
 ### LM_NEURAL_NETWORK
 
-Localizes text lines by utilizing a neural network model. This mode has the following arguments for further cuztomization.
+Localizes text lines by utilizing a neural network model. This mode has the following arguments for further customization.
 
 **Available Mode Arguments:**
 

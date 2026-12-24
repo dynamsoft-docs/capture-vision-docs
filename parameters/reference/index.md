@@ -39,7 +39,7 @@ With the exception of `GlobalParameter`, all top-level keys in the parameter tem
 > - `TextLineSpecificationOptions`
 > - `SemanticProcessingOptions`
 
-The following table list all the top-level keys.
+The following table lists all the top-level keys.
 
 | Key Name                   | Description  |
 | :--------------------------| :----------- |

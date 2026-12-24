@@ -42,7 +42,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `BarcodeTextLengthRangeArray` consist of a group of barcode text length range objects. Each object includes the maximum and minimum value of the barcode text length range.
+Parameter `BarcodeTextLengthRangeArray` consists of a group of barcode text length range objects. Each object includes the maximum and minimum value of the barcode text length range.
 
 <table style = "text-align:left">
     <thead>

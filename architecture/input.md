@@ -41,7 +41,7 @@ To facilitate image retrieval, ISA maintains a buffer area. The following method
 - Handling buffer overflow, e.g., `setBufferOverflowProtectionMode()` and `getBufferOverflowProtectionMode()`
 - Additional utility methods, e.g., `isBufferEmpty()` and `hasNextImageToFetch()`
 
-## PreBuilt Implementations
+## Prebuilt Implementations
 
 An image source is typically required when developing a DCV application. In most cases, developers can use one of the following prebuilt implementations:
 

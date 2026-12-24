@@ -7,7 +7,7 @@ keywords: top-level object, name, unique identifier
 
 # Name
 
-Parameter `Name` represents the name of a `ImageParameter` object, which serves as its unique identifier.
+Parameter `Name` represents the name of an `ImageParameter` object, which serves as its unique identifier.
 
 ## JSON Structure
 

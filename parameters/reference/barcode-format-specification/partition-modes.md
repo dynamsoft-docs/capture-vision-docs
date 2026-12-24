@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `PartitionModes` is shown as follow:
+The structure of the `PartitionModes` is shown as follows:
 
 | PartitionModes  Parameter Details |
 | :--------------------------------- |

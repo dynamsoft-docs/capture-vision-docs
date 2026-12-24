@@ -35,7 +35,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the`TailModuleRatio` is shown as follow:
+The structure of the`TailModuleRatio` is shown as follows:
 
 | TailModuleRatio  Parameter Details |
 | :--------------------------------- |

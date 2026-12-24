@@ -42,7 +42,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `BarcodeHeightRangeArray` consist of a group of barcode height range objects. Each object includes the maximum and minimum value of the barcode height range.
+Parameter `BarcodeHeightRangeArray` consists of a group of barcode height range objects. Each object includes the maximum and minimum value of the barcode height range.
 
 <table style = "text-align:left">
     <thead>

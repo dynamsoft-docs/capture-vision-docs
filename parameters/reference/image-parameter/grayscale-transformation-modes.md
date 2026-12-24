@@ -44,7 +44,7 @@ ImageParameterOptions[i]
 
 ### Mode Arguments
 
-Parameter `GrayscaleTransformationModes` consist of a group of grayscale transformation mode objects. Each grayscale transformation mode object includes a candidate mode and a series of mode arguments. The mode arguments of the grayscale transformation mode object is shown as follow:
+Parameter `GrayscaleTransformationModes` consists of a group of grayscale transformation mode objects. Each grayscale transformation mode object includes a candidate mode and a series of mode arguments. The mode arguments of the grayscale transformation mode object are shown as follows:
 
 <table style = "text-align:left">
     <thead>

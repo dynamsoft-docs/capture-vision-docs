@@ -36,7 +36,7 @@ The `ImageSourceOption` object defines the input source for Dynamsoft Capture Vi
 
 ## Hierarchical Structure
 
-This tree shows one `ImageSourceOptions` object inside `ImageSourceOptions`.
+This tree shows one `ImageSource` object inside `ImageSourceOptions`.
 
 ```text
 ImageSourceOption

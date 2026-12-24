@@ -42,7 +42,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `BarcodeAngleRangeArray` consist of a group of barcode rotation angle range objects. Each object includes the maximum and minimum value of the barcode rotation angle range.
+Parameter `BarcodeAngleRangeArray` consists of a group of barcode rotation angle range objects. Each object includes the maximum and minimum value of the barcode rotation angle range.
 
 <table style = "text-align:left">
     <thead>

@@ -106,7 +106,7 @@ The mode arguments of the localization mode object are shown as follows:
         </td>
     </tr>
     <tr>
-        <td><b>Remarks</b><br>0: Let the library automatically calculates the interval.<br>The smaller the value is, the more likely it is to locate the code area, but it will also increase the time.
+        <td><b>Remarks</b><br>0: Let the library automatically calculate the interval.<br>The smaller the value is, the more likely it is to locate the code area, but it will also increase the time.
         </td>
     </tr>
     <tr>
@@ -267,7 +267,7 @@ If you specify a localization mode object with the Mode Argument "Mode" only, th
 
 ### LM_CONNECTED_BLOCKS
 
-Localizes barcodes by searching for connected blocks. It is optimized for clear images with obvious connected blocks. This algorithm usually gives best result and it is recommended to set as highest priority.
+Localizes barcodes by searching for connected blocks. It is optimized for clear images with obvious connected blocks. This algorithm usually gives the best result and it is recommended to set as highest priority.
 
 **Available Mode Arguments:**
 
@@ -283,7 +283,7 @@ Localizes barcodes by groups of contiguous black-white regions. This is optimize
 
 ### LM_LINES
 
-Localizes barcodes by searching for groups of lines. It is optimized for 1D and PDF417 barcodes which are with obvious straight lines. Compared with the LM_CONNECTED_BLOCKS mode, it can handle the situation where some bars (or lines) of the barcode stick to each other.
+Localizes barcodes by searching for groups of lines. It is optimized for 1D and PDF417 barcodes which have obvious straight lines. Compared with the LM_CONNECTED_BLOCKS mode, it can handle the situation where some bars (or lines) of the barcode stick to each other.
 
 **Available Mode Arguments:**
 
@@ -318,7 +318,7 @@ Localizes barcodes by statistics, connected blocks and straight lines. This is o
 
 ### LM_CENTRE
 
-Localizes barcodes from the centre of the image. This mode uses the central area of the image as the suspected code area and then try to localize and decode.
+Localizes barcodes from the centre of the image. This mode uses the central area of the image as the suspected code area and then tries to localize and decode.
 
 **Available Mode Arguments:**
 

@@ -41,7 +41,7 @@ DocumentNormalizerTaskSettingOptions[i]
 
 ## Parameter Details
 
-DeskewMode is defined with a object that contains two mode arguments, `Mode` and `ContentDirection`.
+DeskewMode is defined with an object that contains two mode arguments, `Mode` and `ContentDirection`.
 
 ### Mode Arguments
 
@@ -66,7 +66,7 @@ DeskewMode is defined with a object that contains two mode arguments, `Mode` and
         </td>
     </tr>
     <tr>
-        <td><b>Default Value</b><br>["DSM_PERSPECTIVE_CORRECTION"]
+        <td><b>Default Value</b><br>"DSM_PERSPECTIVE_CORRECTION"
         </td>
     </tr>
     <tr>

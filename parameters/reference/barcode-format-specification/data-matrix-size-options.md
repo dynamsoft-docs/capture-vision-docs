@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `DataMatrixSizeOptions` is shown as follow:
+The structure of the `DataMatrixSizeOptions` is shown as follows:
 
 | DataMatrixSizeOptions  Parameter Details |
 | :--------------------------------- |

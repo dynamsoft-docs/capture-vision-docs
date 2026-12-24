@@ -8,7 +8,7 @@ keywords: timeout, CaptureVisionTemplate
 
 Parameter `Timeout` defines the maximum amount of time (in milliseconds) that should be spent processing each image or frame. It does not include the time taken to load/decode an image from disk into memory.
 
-The timer starts when the library start processing the first task of the image. You may still receive processing results even if it times out:
+The timer starts when the library starts processing the first task of the image. You may still receive processing results even if it times out:
 
 * If a part of the tasks are finished, the results of the finished tasks are output. You will receive an `EC_TIMEOUT` error code in your `CapturedResult` as well.
 * If all tasks are not finished:

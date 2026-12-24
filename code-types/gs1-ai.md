@@ -12,13 +12,13 @@ noTitleIndex: true
 
 ## Overview
 
-Dynamsoft Code Parser supports version 24.0 of the GS1 Application Identifier (AI) definitions standard and specifies following code type:
+Dynamsoft Code Parser supports version 24.0 of the GS1 Application Identifier (AI) definitions standard and specifies the following code type:
 
 * GS1_AI
 
 ## Fields
 
-The exposed fields for code type `GS1_AI` is defined as below:
+The exposed fields for code type `GS1_AI` are defined as below:
 
 ### GS1_AI Fields
 

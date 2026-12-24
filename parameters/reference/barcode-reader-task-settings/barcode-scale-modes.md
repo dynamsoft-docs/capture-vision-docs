@@ -100,7 +100,7 @@ The mode arguments of the barcode scale mode object are shown as follows:
         <td rowspan = "4" style="vertical-align:text-top">ModuleSizeThreshold<br>(Optional)</td>
         <td><b>Description</b><br>Sets the module size threshold for barcode image scale.
         <br>0: means automatically set by the library.
-        <br>The scaling logic is as follows:<br>1. If ModuleSizeThreshold < TargetModuleSize, the scale-up logic is applied. If the module size of the barcode is smaller than the ModuleSizeThreshold, the barcode image will be enlarged by a scale factor of N (the value of N is a power of 2) till N * modulesize >= TargetModuleSize.<br>2. If ModuleSizeThreshold > TargetModuleSize, the scale-down logic is applied. If the module size of the barcode is larger than the ModuleSizeThreshold, the barcode image will be shrinked by a scale factor of N (the value of N is a power of 2) till N * modulesize <= TargetModuleSize.<br>If ModuleSizeThreshold = TargetModuleSize, the scaling operation is ignored.
+        <br>The scaling logic is as follows:<br>1. If ModuleSizeThreshold < TargetModuleSize, the scale-up logic is applied. If the module size of the barcode is smaller than the ModuleSizeThreshold, the barcode image will be enlarged by a scale factor of N (the value of N is a power of 2) till N * modulesize >= TargetModuleSize.<br>2. If ModuleSizeThreshold > TargetModuleSize, the scale-down logic is applied. If the module size of the barcode is larger than the ModuleSizeThreshold, the barcode image will be shrunk by a scale factor of N (the value of N is a power of 2) till N * modulesize <= TargetModuleSize.<br>If ModuleSizeThreshold = TargetModuleSize, the scaling operation is ignored.
         </td>
     </tr>
     <tr>
@@ -119,7 +119,7 @@ The mode arguments of the barcode scale mode object are shown as follows:
         <td rowspan = "4" style="vertical-align:text-top">TargetModuleSize<br>(Optional)</td>
         <td><b>Description</b><br>Sets the module size threshold for barcode image scale.
         <br>0: means automatically set by the library.
-        <br>The scaling logic is as follows:<br>1. If ModuleSizeThreshold < TargetModuleSize, the scale-up logic is applied. If the module size of the barcode is smaller than the ModuleSizeThreshold, the barcode image will be enlarged by a scale factor of N (the value of N is a power of 2) till N * modulesize >= TargetModuleSize.<br>2. If ModuleSizeThreshold > TargetModuleSize, the scale-down logic is applied. If the module size of the barcode is larger than the ModuleSizeThreshold, the barcode image will be shrinked by a scale factor of N (the value of N is a power of 2) till N * modulesize <= TargetModuleSize.<br>If ModuleSizeThreshold = TargetModuleSize, the scaling operation is ignored.
+        <br>The scaling logic is as follows:<br>1. If ModuleSizeThreshold < TargetModuleSize, the scale-up logic is applied. If the module size of the barcode is smaller than the ModuleSizeThreshold, the barcode image will be enlarged by a scale factor of N (the value of N is a power of 2) till N * modulesize >= TargetModuleSize.<br>2. If ModuleSizeThreshold > TargetModuleSize, the scale-down logic is applied. If the module size of the barcode is larger than the ModuleSizeThreshold, the barcode image will be shrunk by a scale factor of N (the value of N is a power of 2) till N * modulesize <= TargetModuleSize.<br>If ModuleSizeThreshold = TargetModuleSize, the scaling operation is ignored.
         </td>
     </tr>
     <tr>

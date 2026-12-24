@@ -41,6 +41,6 @@ DocumentNormalizerTaskSettingOptions[i]
 | PageSize Parameter Details |
 | :--------------- |
 | **Type**<br><i>int[2]</i> |
-| **Range**<br>Each member should be a int value betweem [-1,0x7fffffff]. |
+| **Range**<br>Each member should be an int value between [-1,0x7fffffff]. |
 | **Default Value**<br>[-1,-1] |
 | **Remarks**<br>A page size is defined as: [TargetPageWidth, TargetPageHeight].<br>TargetPageWidth * TargetPageHeight < 100000000.<br>If any of TargetPageWidth and TargetPageHeight is 0 or -1, the original width and height of the detected content will be used. |

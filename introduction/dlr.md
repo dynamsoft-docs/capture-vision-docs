@@ -46,7 +46,7 @@ On the right side, we demonstrate how the SDK is able to locate the reference re
 
 The `Inference Area` feature in DLR is based on the relative position characteristics between text blocks in an image. It will be introduced in version 2.0 to help you quickly and effectively calculate the target label position.
 
-As shown in the figure below, the text blocks L0 and Label T1 inside the label T0 forms a key-value pair. 
+As shown in the figure below, the text blocks L0 and Label T1 inside the label T0 form a key-value pair. 
 
 <div align="center">
    <p><img src="assets/dlr/dlr_ia.png" alt="text-based region inference" width="75%" /></p>
@@ -57,15 +57,15 @@ T0 is not only a label but also an inference area with appropriate inference par
 
 ### Text Recognition Engine
 
-DLR comes with an innovative `text recognition engine` that helps it obtain text recogntion results quickly and accurately. This feature combines the advantages of CNN (Convolutional Neural Networks) models and traditional image feature extraction.
+DLR comes with an innovative `text recognition engine` that helps it obtain text recognition results quickly and accurately. This feature combines the advantages of CNN (Convolutional Neural Networks) models and traditional image feature extraction.
 
-The text recognition engine of DLR supports one primary model and multiple auxiliary models. The primary model mainly covers uppercase and lowercase letters, numbers, arabic numerals, and few punctuation marks. The primary model is used by default when there is no character set specified in the parameters of DLR. 
+The text recognition engine of DLR supports one primary model and multiple auxiliary models. The primary model mainly covers uppercase and lowercase letters, numbers, Arabic numerals, and a few punctuation marks. The primary model is used by default when there is no character set specified in the parameters of DLR. 
 
 Usually, the smaller a set of characters is, the higher the recognition rate will be. In the iterative recognition process, DLR will automatically select the smallest CNN-model (**auxiliary model**) according to the character sets. If no set is specified, then DLR will go with the **primary model**. DLR takes an iterative approach to the recognition process, so once the initial recognition result is produced, DLR may divide the result string into a few parts, each part having a smaller character set than the other. DLR can then take advantage of these specific sets to improve the recognition rate by selecting suitable auxiliary models.
 
 One scenario would be a label that contains both numbers and letters, but only numbers in a certain position. If it is known by DLR and there is a number-only auxiliary model in the directories, DLR will automatically select the number-only model for best results.
 
-Additionally, DLR also supports data set training in order to generate customized recognition models. In some cases, there may still be some misreading of certain characters. Then the traditional image features of each character will be captured to further distinguish.
+Additionally, DLR also supports data set training in order to generate customized recognition models. In some cases, there may still be some misreading of certain characters. Then the traditional image features of each character will be captured to distinguish them further.
 
 ### Extensible Regular Expressions
 
@@ -81,7 +81,7 @@ In order to cope with various scenarios, DLR provides a variety of processing mo
 
 For example, `BinarizationModes` provides several image binarization methods and `RegionPredetectionModes` provides different pre-detection methods to help locate the reference region. 
 
-These modes can be configured not only through API but also through a configuration template (as file, string, JSON etc.). Furthermore, the implementation of these modes can be customized according to customer scenarios to seamlessly integrated with customer's project.
+These modes can be configured not only through API but also through a configuration template (as file, string, JSON etc.). Furthermore, the implementation of these modes can be customized according to customer scenarios to seamlessly integrate with the customer's project.
 
 ## Usage Scenarios
 
@@ -95,7 +95,7 @@ Vehicle Identification Numbers (VINs) are one of, if not the most important piec
 
 ### Retail
 
-In retail, DLR can help ensure fast and accurate price label recognition, whether it's multiple price labels at a time or just one. DLR is not dependent on a price label's associated barcode like the Barcode Reader, so retail employees can still use the label recognition feature to perform price verification .
+In retail, DLR can help ensure fast and accurate price label recognition, whether it's multiple price labels at a time or just one. DLR is not dependent on a price label's associated barcode like the Barcode Reader, so retail employees can still use the label recognition feature to perform price verification.
 
 ### Inventory and Warehouse Management
 
@@ -103,7 +103,7 @@ Staff in a warehouse could utilize DLR for inventory management. Even if the bar
 
 ### Lot No. on Drug Bottles in Healthcare
 
-Based on DLR, we can integrate data capture and text recognition technologies into healthcare software, adding remarkable value to their applications. As an example, for pharmaceutical products that do not have data encoded within a barcode, DLR-based OCR software helps by instantly scanning ref or lot numbers. DLR also can be used for staff identification by scanning ID badge(name, number, etc.) on employees' chest.
+Based on DLR, we can integrate data capture and text recognition technologies into healthcare software, adding remarkable value to their applications. As an example, for pharmaceutical products that do not have data encoded within a barcode, DLR-based OCR software helps by instantly scanning ref or lot numbers. DLR also can be used for staff identification by scanning ID badges (name, number, etc.) on employees' chests.
 
 ### Parts Tracking and Maintenance
 

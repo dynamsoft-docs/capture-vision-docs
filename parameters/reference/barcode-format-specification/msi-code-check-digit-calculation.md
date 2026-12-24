@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `MSICodeCheckDigitCalculation` is shown as follow:
+The structure of the `MSICodeCheckDigitCalculation` is shown as follows:
 
 | MSICodeCheckDigitCalculation  Parameter Details |
 | :--------------------------------- |

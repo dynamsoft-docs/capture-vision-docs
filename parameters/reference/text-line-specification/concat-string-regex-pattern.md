@@ -1,13 +1,13 @@
 ---
 layout: default-layout
 title: ConcatStringRegExPattern - Dynamsoft Label Recognizer Parameters
-description: The parameter ConcatStringRegExPattern of text line specification is for specifying the regex pattern of the concated text lines.
+description: The parameter ConcatStringRegExPattern of text line specification is for specifying the regex pattern of the concatenated text lines.
 keywords: concat string regex pattern, parameter reference, parameter
 ---
 
 # ConcatStringRegExPattern
 
-Specifies the regular expression pattern of the concated text lines. It is used to correct the recognized line text.
+Specifies the regular expression pattern of the concatenated text lines. It is used to correct the recognized line text.
 
 ## JSON Structure
 

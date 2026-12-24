@@ -19,7 +19,7 @@ Defines which point of the reference object will be set as the origin of the coo
 
 ## ReferenceObjectType
 
-Defines which coordinate system to use when configuring offset parameters basd on the reference objects.
+Defines which coordinate system to use when configuring offset parameters based on the reference objects.
 
 | ReferenceObjectType Parameter Details |
 | :------------------- |

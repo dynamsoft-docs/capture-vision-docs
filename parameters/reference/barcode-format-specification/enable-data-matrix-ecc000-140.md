@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `EnableDataMatrixECC000-140` is shown as follow:
+The structure of the `EnableDataMatrixECC000-140` is shown as follows:
 
 | EnableDataMatrixECC000-140  Parameter Details |
 | :--------------------------------- |

@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the`MirrorMode` is shown as follow:
+The structure of the`MirrorMode` is shown as follows:
 
 | MirrorMode Parameter Details |
 | :--------------------------------- |

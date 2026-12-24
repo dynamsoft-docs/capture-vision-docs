@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `FindUnevenModuleBarcode` is shown as follow:
+The structure of the `FindUnevenModuleBarcode` is shown as follows:
 
 | FindUnevenModuleBarcode  Parameter Details |
 | :--------------------------------- |

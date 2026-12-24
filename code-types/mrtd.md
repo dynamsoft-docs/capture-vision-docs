@@ -28,7 +28,7 @@ In addition, Dynamsoft Code Parser also supports the following non-ICAO standard
 
 ## Fields
 
-The exposed fields for each code type is defined as below:
+The exposed fields for each code type are defined as below:
 
 ### MRTD_TD1_ID Fields
 

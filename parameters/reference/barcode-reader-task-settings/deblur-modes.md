@@ -137,7 +137,7 @@ The mode arguments of the deblur mode object are shown as follows:
     </tr>
     <tr>
         <td rowspan = "5" style="vertical-align:text-top">Level<br>(Optional)</td>
-        <td><b>Description</b><br>Sets the effort level used for deblurring, a larger value may improve the Read Rate but slowdown the Speed.
+        <td><b>Description</b><br>Sets the effort level used for deblurring, a larger value may improve the Read Rate but slow down the Speed.
         </td>
     </tr>
     <tr>
@@ -217,7 +217,7 @@ Performs deblur process using the binarization algorithm. This mode has the foll
 
 Performs deblur process using the threshold binarization algorithm.
 
-When processing OneD barcodes, you can add two `DM_THRESHOLD_BINARIZATION` to your DeblurModes settings. If you do, the second round `DM_THRESHOLD_BINARIZATION` will detect and fill in the blurry area with predicted barcode modules. The second round `DM_THRESHOLD_BINARIZATION` can sharpenly improve the read-rate of blurry OneD barcodes but sacrifice the accuracy.
+When processing OneD barcodes, you can add two `DM_THRESHOLD_BINARIZATION` to your DeblurModes settings. If you do, the second round `DM_THRESHOLD_BINARIZATION` will detect and fill in the blurry area with predicted barcode modules. The second round `DM_THRESHOLD_BINARIZATION` can sharply improve the read-rate of blurry OneD barcodes but sacrifice the accuracy.
 
 This mode has the following arguments for further customizing.
 

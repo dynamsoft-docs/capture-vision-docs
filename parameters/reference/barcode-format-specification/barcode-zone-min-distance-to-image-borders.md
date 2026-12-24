@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `BarcodeZoneMinDistanceToImageBorders` is shown as follow:
+The structure of the `BarcodeZoneMinDistanceToImageBorders` is shown as follows:
 
 | BarcodeZoneMinDistanceToImageBorders  Parameter Details |
 | :--------------------------------- |

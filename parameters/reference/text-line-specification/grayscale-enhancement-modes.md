@@ -8,7 +8,7 @@ keywords: GrayscaleEnhancementModes, parameter reference, parameter
 
 # GrayscaleEnhancementModes
 
-Parameter `GrayscaleEnhancementModes` provides some image processing methods to enhance the grayscale quality of the text line area. By default, the library does no image preprocessing. Assume your image has distorted features that can be solved by common image processing methods, this parameter can help you get a higher quality grayscale image by shifting the order of the preprocessing algorithms used (if at all).
+Parameter `GrayscaleEnhancementModes` provides some image processing methods to enhance the grayscale quality of the text line area. By default, the library does no image preprocessing. If your image has distorted features that can be solved by common image processing methods, this parameter can help you get a higher quality grayscale image by shifting the order of the preprocessing algorithms used (if at all).
 
 ## JSON Structure
 
@@ -55,7 +55,7 @@ TextLineSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `GrayscaleEnhancementModes` consist of a group of grayscale enhancement mode objects. Each grayscale enhancement mode object includes a candidate mode and a series of mode arguments. The mode arguments of the grayscale enhancement mode object is shown as follow:
+Parameter `GrayscaleEnhancementModes` consists of a group of grayscale enhancement mode objects. Each grayscale enhancement mode object includes a candidate mode and a series of mode arguments. The mode arguments of the grayscale enhancement mode object are shown as follows:
 
 ### Mode Arguments
 
@@ -274,7 +274,7 @@ Preprocesses the grayscale image using the gray equalization algorithm. This mod
 
 ### GEM_GRAY_SMOOTH
 
-Preprocesses the grayscale image using the gray smoothing algorithm. This mode can be used for for images with noise or texture.
+Preprocesses the grayscale image using the gray smoothing algorithm. This mode can be used for images with noise or texture.
 
 **Available Mode Arguments:**
 

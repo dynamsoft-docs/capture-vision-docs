@@ -7,7 +7,7 @@ needGenerateH3Content: true
 ---
 # Name
 
-Parameter `Name` represents the name of a `ImageSource` object, which serves as its unique identifier.
+Parameter `Name` represents the name of an `ImageSource` object, which serves as its unique identifier.
 
 ## JSON Structure
 
@@ -29,7 +29,7 @@ ImageSourceOptions
 
 > [!NOTE]
 > - This snippet shows only the `Name` parameter.
-> - To use it, embed this parameter within a [ImageSource]({{ site.dcvb_parameters_reference }}image-source-options/index.html) object.
+> - To use it, embed this parameter within an [ImageSource]({{ site.dcvb_parameters_reference }}image-source-options/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)
 >   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json-example)

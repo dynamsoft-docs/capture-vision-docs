@@ -19,7 +19,7 @@ The fields parsed from the South African driver's license are currently limited 
 
 ## Fields
 
-The exposed fields for code type `SOUTH_AFRICA_DL` is defined as below:
+The exposed fields for code type `SOUTH_AFRICA_DL` are defined as below:
 
 | Field Name | Description |
 | ---------- | ----------- |

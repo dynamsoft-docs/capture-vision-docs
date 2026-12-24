@@ -21,7 +21,7 @@ Dynamsoft Code Parser supports all versions of the AAMVA DL/ID specification (20
 
 ## Fields
 
-The exposed fields for each code type is defined as below:
+The exposed fields for each code type are defined as below:
 
 ### AAMVA_DL_ID Fields
 

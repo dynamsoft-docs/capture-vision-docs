@@ -42,7 +42,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `AutoDetectColorInversion` is shown as follow:
+The structure of the `AutoDetectColorInversion` is shown as follows:
 
 | AutoDetectColorInversion Parameter Details |
 | :--------------------------------- |

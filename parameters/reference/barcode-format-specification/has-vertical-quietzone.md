@@ -40,7 +40,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `HasVerticalQuietZone` is shown as follow:
+The structure of the `HasVerticalQuietZone` is shown as follows:
 
 | HasVerticalQuietZone  Parameter Details |
 | :--------------------------------- |

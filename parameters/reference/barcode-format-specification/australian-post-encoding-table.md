@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `AustralianPostEncodingTable` is shown as follow:
+The structure of the `AustralianPostEncodingTable` is shown as follows:
 
 | AustralianPostEncodingTable Parameter Details |
 | :--------------------------------- |

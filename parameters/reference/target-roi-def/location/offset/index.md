@@ -28,9 +28,9 @@ Parameter `Offset` is an object that defines how the location is offset from the
 | Parameter Name | Description |
 | ---- | ----------- |
 | [`ReferenceObjectOriginIndex`](offset-parameter-details.md#referenceobjectoriginindex) | Defines which point of the reference object will be set as the origin of the coordinate system. |
-| [`ReferenceObjectType`](offset-parameter-details.md#referenceobjecttype) | Defines which coordinate system to use when configuring offset parameters basd on the reference objects. |
-| [`ReferenceXAxis`](reference-x-axis.md) | Defines the x-axis of the coordinate system to use when configuring offset parameters basd on the reference objects. |
-| [`ReferenceYAxis`](reference-y-axis.md) | Defines the y-axis of the coordinate system to use when configuring offset parameters basd on the reference objects. |
+| [`ReferenceObjectType`](offset-parameter-details.md#referenceobjecttype) | Defines which coordinate system to use when configuring offset parameters based on the reference objects. |
+| [`ReferenceXAxis`](reference-x-axis.md) | Defines the x-axis of the coordinate system to use when configuring offset parameters based on the reference objects. |
+| [`ReferenceYAxis`](reference-y-axis.md) | Defines the y-axis of the coordinate system to use when configuring offset parameters based on the reference objects. |
 | [`MeasuredByPercentage`](offset-parameter-details.md#measuredbypercentage) | Sets whether or not to use percentage to measure the points' coordinates. |
 | [`FirstPoint`](offset-parameter-details.md#firstpoint) | Specifies the top-left vertex of the ROI. |
 | [`SecondPoint`](offset-parameter-details.md#secondpoint) | Specifies the top-right vertex of the ROI. |

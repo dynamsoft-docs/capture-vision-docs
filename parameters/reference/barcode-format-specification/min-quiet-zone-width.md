@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `MinQuietZoneWidth` is shown as follow:
+The structure of the `MinQuietZoneWidth` is shown as follows:
 
 | MinQuietZoneWidth  Parameter Details |
 | :--------------------------------- |

@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `EnableAddOnCode` is shown as follow:
+The structure of the `EnableAddOnCode` is shown as follows:
 
 | EnableAddOnCode  Parameter Details |
 | :--------------------------------- |

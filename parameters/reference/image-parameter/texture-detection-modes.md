@@ -42,7 +42,7 @@ ImageParameterOptions[i]
 
 ## Parameter Details
 
-Parameter `TextureDetectionModes` consist of a group of texture detection mode objects. Each texture detection mode object includes a candidate mode and a series of mode arguments. The mode arguments of the texture detection mode object is shown as follow:
+Parameter `TextureDetectionModes` consists of a group of texture detection mode objects. Each texture detection mode object includes a candidate mode and a series of mode arguments. The mode arguments of the texture detection mode object are shown as follows:
 
 ### Mode Arguments
 

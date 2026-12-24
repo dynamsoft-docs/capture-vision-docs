@@ -7,7 +7,7 @@ needGenerateH3Content: true
 ---
 ## ReferenceXAxis
 
-Defines the x-axis of the coordinate system to use when configuring offset parameters basd on the reference objects. It includes the following child parameters:
+Defines the x-axis of the coordinate system to use when configuring offset parameters based on the reference objects. It includes the following child parameters:
 
 <table style = "text-align:left">
     <thead>

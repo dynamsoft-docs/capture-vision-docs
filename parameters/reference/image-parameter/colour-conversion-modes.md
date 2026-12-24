@@ -42,7 +42,7 @@ ImageParameterOptions[i]
 
 ## Parameter Details
 
-Parameter `ColourConversionModes` consist of a group of colour conversion mode objects. Each colour conversion mode object includes a candidate mode and a series of mode arguments. The mode arguments of the colour conversion mode object is shown as follow:
+Parameter `ColourConversionModes` consists of a group of colour conversion mode objects. Each colour conversion mode object includes a candidate mode and a series of mode arguments. The mode arguments of the colour conversion mode object are shown as follows:
 
 ### Mode Arguments
 
@@ -224,7 +224,7 @@ If the `ColourConversionModes` is not configured in your template file, the foll
 
 #### For Document Detection
 
-In document detection tasks, various ColuorConversionModes will be tried as much as possible to gather sufficient information for subsequent line detection and assembly.
+In document detection tasks, various ColourConversionModes will be tried as much as possible to gather sufficient information for subsequent line detection and assembly.
 
 ```json
 {

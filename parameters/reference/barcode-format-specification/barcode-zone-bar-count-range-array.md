@@ -41,7 +41,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `BarcodeZoneBarCountRangeArray` consist of a group of barcode zone bar count range objects. Each object includes the maximum and minimum value of the barcode zone bar count range.
+Parameter `BarcodeZoneBarCountRangeArray` consists of a group of barcode zone bar count range objects. Each object includes the maximum and minimum value of the barcode zone bar count range.
 
 <table style = "text-align:left">
     <thead>

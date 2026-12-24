@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `IncludeImpliedAI01` is shown as follow:
+The structure of the `IncludeImpliedAI01` is shown as follows:
 
 | IncludeImpliedAI01  Parameter Details |
 | :--------------------------------- |

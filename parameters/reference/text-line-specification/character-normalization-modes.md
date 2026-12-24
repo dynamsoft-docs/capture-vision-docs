@@ -7,7 +7,7 @@ keywords: Character normalization
 
 # CharacterNormalizationModes
 
-Parameter `CharacterNormalizationMode` defines an array of character normalization mode to implement. The array index represents the priority of the item. The smaller index is, the higher priority is.
+Parameter `CharacterNormalizationMode` defines an array of character normalization modes to implement. The array index represents the priority of the item. The smaller the index is, the higher the priority is.
 
 ## JSON Structure
 
@@ -47,7 +47,7 @@ TextLineSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `CharacterNormalizationModes` consist of a group of character normalization mode objects. Each character normalization mode object includes a candidate mode and a series of mode arguments. The mode arguments of the character normalization mode object is shown as follow:
+Parameter `CharacterNormalizationModes` consists of a group of character normalization mode objects. Each character normalization mode object includes a candidate mode and a series of mode arguments. The mode arguments of the character normalization mode object are shown as follows:
 
 ### Mode Arguments
 

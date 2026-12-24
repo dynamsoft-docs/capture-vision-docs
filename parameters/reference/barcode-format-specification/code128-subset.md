@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `Code128Subset` is shown as follow:
+The structure of the `Code128Subset` is shown as follows:
 
 | Code128Subset  Parameter Details |
 | :--------------------------------- |

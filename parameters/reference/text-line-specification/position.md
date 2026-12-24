@@ -7,7 +7,7 @@ keywords: Character normalization
 
 # Text Line Area Points
 
-Text line area points parameters defines the position of the text lines with the vertices points. The point coordinates are measured in percentage based on the size of the `TargetROI`. Only the text lines that located in this area will be processed.
+Text line area points parameters define the position of the text lines with the vertices points. The point coordinates are measured in percentage based on the size of the `TargetROI`. Only the text lines that are located in this area will be processed.
 
 ## JSON Structure
 
@@ -45,7 +45,7 @@ TextLineSpecificationOptions[i]
 
 ### FirstPoint
 
-The top-left vertex coordinate of the the text line. The coordinate is measured in percentage.
+The top-left vertex coordinate of the text line. The coordinate is measured in percentage.
 
 | FirstPoint Parameter Details |
 | :------------------------ |
@@ -55,7 +55,7 @@ The top-left vertex coordinate of the the text line. The coordinate is measured 
 
 ### SecondPoint
 
-The top-right vertex coordinate of the the text line. The coordinate is measured in percentage.
+The top-right vertex coordinate of the text line. The coordinate is measured in percentage.
 
 | SecondPoint Parameter Details |
 | :---------------------------- |
@@ -65,7 +65,7 @@ The top-right vertex coordinate of the the text line. The coordinate is measured
 
 ### ThirdPoint
 
-The bottom-right vertex coordinate of the the text line. The coordinate is measured in percentage.
+The bottom-right vertex coordinate of the text line. The coordinate is measured in percentage.
 
 | ThirdPoint Parameter Details |
 | :--------------------------- |
@@ -75,7 +75,7 @@ The bottom-right vertex coordinate of the the text line. The coordinate is measu
 
 ### FourthPoint
 
-The bottom-left vertex coordinate of the the text line. The coordinate is measured in percentage.
+The bottom-left vertex coordinate of the text line. The coordinate is measured in percentage.
 
 | FourthPoint Parameter Details |
 | :---------------------------- |

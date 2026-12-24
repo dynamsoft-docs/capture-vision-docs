@@ -36,7 +36,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-The structure of the `IncludeTrailingCheckDigit` is shown as follow:
+The structure of the `IncludeTrailingCheckDigit` is shown as follows:
 
 | IncludeTrailingCheckDigit  Parameter Details |
 | :--------------------------------- |

@@ -69,7 +69,7 @@ In order to cope with various scenarios, DDN provides a variety of image process
 
 For example, `BinarizationModes` provides several image binarization methods and `RegionPredetectionModes` provides different pre-detection methods to help locate the ROI.
 
-These modes can be configured not only through API but also through a configuration template (as file, string, JSON etc.). Furthermore, the these modes can be customized according to customer scenarios to allow for a more smoother and more seamless performance in the customer's application.
+These modes can be configured not only through API but also through a configuration template (as file, string, JSON etc.). Furthermore, these modes can be customized according to customer scenarios to allow for a smoother and more seamless performance in the customer's application.
 
 ## Usage Scenarios
 
@@ -84,7 +84,7 @@ In government or large corporations, paper documents usually need to be digitize
 
 ### Identity Documents
 
-In many scenarios, identity documents such as id card/passport need to be quickly located and identified. However, the captured images of id card/passport might not be uniformed. You may encounter images taken with different angles, lightings, clearness, etc. With DDN, you can detect the boundaries of identity document images and normalize the region of interest (ROI) with ease. Therefore, easing the information extraction process of ID document images.
+In many scenarios, identity documents such as ID card/passport need to be quickly located and identified. However, the captured images of ID card/passport might not be uniform. You may encounter images taken with different angles, lightings, clearness, etc. With DDN, you can detect the boundaries of identity document images and normalize the region of interest (ROI) with ease. This eases the information extraction process of ID document images.
 
 <div align="center">
    <p><img src="assets/ddn/identity-documents.jpg" alt="identity-documents" width="60%" /></p>
@@ -102,7 +102,7 @@ In retail, DDN can help detect the price label boundaries in images. Additionall
 
 ## Mobile Document Capture with DCE
 
-In real life, document capture is often done through mobile devices. In order to simplify the integration cost of camera control, camera preview, interactive editing functions, and more, we recommend that you use `Dynamsoft Camera Enhancer(DCE)` cooperates with DDN to complete mobile document capture. The DCE SDK provides three primary classes:
+In real life, document capture is often done through mobile devices. In order to simplify the integration cost of camera control, camera preview, interactive editing functions, and more, we recommend that you use `Dynamsoft Camera Enhancer(DCE)` with DDN to complete mobile document capture. The DCE SDK provides three primary classes:
 
 - **CameraEnhancer**: It provides basic camera control functions as well as advanced features such as video buffering, frame filtering and fast mode for fast camera module integration.
 
@@ -112,6 +112,6 @@ In real life, document capture is often done through mobile devices. In order to
 
 <div align="center">
    <p><img src="assets/ddn/dce-ddn-view.gif" alt="DCE CameraView and ImageEditorView" width="25%" /></p>
-   <p>Figure 5 – DCECameraView and DCEImageEditorView</p>
+   <p>Figure 8 – DCECameraView and DCEImageEditorView</p>
 </div>
 

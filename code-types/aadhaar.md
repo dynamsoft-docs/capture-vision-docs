@@ -18,7 +18,7 @@ Dynamsoft Code Parser supports data from the normal QR codes or Secure QR codes 
 
 ## Fields
 
-The exposed fields for code type `AADHAAR` is defined as below:
+The exposed fields for code type `AADHAAR` are defined as below:
 
 | Field Name | Description |
 | ---------- | ----------- |

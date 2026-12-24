@@ -87,7 +87,7 @@ DocumentNormalizerTaskSettingOptions[i]
     </tr>
     <tr>
         <td><b>Remarks</b><br>Please ensure that all interior angles of the target quadrilateral fall within the specified value range.
-        <br>If the setting values doesn't meet the requirement ranges, an error will be raised.
+        <br>If the setting values don't meet the requirement ranges, an error will be raised.
         </td>
     </tr>
 </table>

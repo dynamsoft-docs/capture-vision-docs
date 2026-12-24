@@ -7,7 +7,7 @@ keywords: SubGroups
 
 # SubGroups
 
-Parameter `SubGroups` defines the layout of subgroups of the `TextLineSpecification` object. It can be nested recursively defined.
+Parameter `SubGroups` defines the layout of subgroups of the `TextLineSpecification` object. It can be defined recursively.
 
 ## JSON Structure
 

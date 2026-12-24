@@ -42,7 +42,7 @@ BarcodeFormatSpecificationOptions[i]
 
 ## Parameter Details
 
-Parameter `ModuleSizeRangeArray` consist of a group of barcode module size range objects. Each object includes the maximum and minimum value of the barcode module size range.
+Parameter `ModuleSizeRangeArray` consists of a group of barcode module size range objects. Each object includes the maximum and minimum value of the barcode module size range.
 
 <table style = "text-align:left">
     <thead>

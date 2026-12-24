@@ -8,7 +8,7 @@ keywords: IfEraseTextZone, parameter reference, parameter
 
 # IfEraseTextZone
 
-Parameter `IfEraseTextZone` sets whether to erase the detected text zone. The detected text zone is the result of text detection process when enables `TextDetectionMode`.
+Parameter `IfEraseTextZone` sets whether to erase the detected text zone. The detected text zone is the result of text detection process when `TextDetectionMode` is enabled.
 
 ## JSON Structure
 

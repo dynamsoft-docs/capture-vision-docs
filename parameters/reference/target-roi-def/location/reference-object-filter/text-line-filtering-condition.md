@@ -34,7 +34,7 @@ One of the filter conditions. Filter the reference objects with the text line co
         </td>
     </tr>
     <tr>
-        <td><b>Remarks</b><br>(1) The value is 1-based.<br>(2) "" represents all lines.<br>(3) The processed of the not specified text lines will implement the default settings.<br>(4) If the line number you specified doesn't exist, the library will ignore it.
+        <td><b>Remarks</b><br>(1) The value is 1-based.<br>(2) "" represents all lines.<br>(3) Text lines that are not specified are processed with the default settings.<br>(4) If the line number you specified doesn't exist, the library will ignore it.
         </td>
     </tr>
     <tr>

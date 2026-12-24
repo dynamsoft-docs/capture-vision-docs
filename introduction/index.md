@@ -15,7 +15,7 @@ Dynamsoft Capture Vision (DCV) is an aggregating SDK of a series of specific fun
 2. Dynamsoft Barcode Reader (DBR), Dynamsoft Document Normalizer (DDN), and Dynamsoft Label Recognizer (DLR) play crucial roles in reading barcodes, structures, and texts from images.
 3. Dynamsoft Code Parser (DCP) is utilized to extract meaningful fields from text/bytes results, ensuring optimal data parsing capabilities.
 4. To seamlessly access intermediate and final results within the DCV SDK, the Capture Result Receiver (CRR) and Intermediate Result Receiver (IRR) interfaces are provided. After users implement these interfaces and register with DCV, they can obtain the results efficiently and conveniently.
-5. To view and edit the output results, Dynamsoft Camera Enhancer (DCE) provide a suite of robust viewing and editing functions.
+5. To view and edit the output results, Dynamsoft Camera Enhancer (DCE) provides a suite of robust viewing and editing functions.
 
 DCV powers your software development through the following aspects:
 
@@ -50,9 +50,9 @@ On one hand, it provides built-in support for common scenarios. For example, in 
 
 Dynamsoft Camera Enhancer (DCE) is an SDK that includes camera control, camera enhancements and basic UI configuration features.
 
-- Camera Control: The camera control features include the selection of the camera, open/close the camera, changing the resolution, etc.
+- Camera Control: The camera control features include the selection of the camera, opening and closing the camera, changing the resolution, etc.
 - Camera Enhancements: Advanced features like sharpness filter, sensor filter, enhanced focus, etc. They either improve the quality of camera output or promote the interaction.
-- UI Configuration: A build-in camera view is available for users to display and control the video streaming. Additional UI elements can be added to improve the visual effects of the output results of other Dynamsoft products. For example, the barcode decoding result can be highlighted on the camera view.
+- UI Configuration: A built-in camera view is available for users to display and control the video streaming. Additional UI elements can be added to improve the visual effects of the output results of other Dynamsoft products. For example, the barcode decoding result can be highlighted on the camera view.
 
 ## Key Features
 
@@ -65,7 +65,7 @@ DCV's simplicity is reflected in the large number of user scenario-based templat
 | Reading barcodes.                 | "ReadBarcodes_Default"               |
 | Recognizing text on labels.       | "RecognizeTextLines_Default"         |
 | Detecting document borders.       | "DetectDocumentBoundaries_Default"   |
-| Detecting and normalize document. | "DetectAndNormalizeDocument_Default" |
+| Detecting and normalizing documents. | "DetectAndNormalizeDocument_Default" |
 
 By providing these pre-built templates, DCV simplifies the development process and allows developers to quickly and easily integrate these features into their applications. This makes DCV a highly accessible and user-friendly SDK for developers of all skill levels.
 
@@ -104,7 +104,7 @@ DCV's high performance is reflected in its ability to support parallel computing
 
 DCV comes with a built-in task queue and thread pool mechanism, which allows multiple tasks to be executed in parallel as long as there are no dependencies between the tasks and there are available idle threads to use. By leveraging this mechanism, DCV can ensure that tasks are executed efficiently and without any delays, while also ensuring that resources are used effectively.
 
-For applications that require simultaneous recognition of barcodes and text in images, most SDKs typically recognize barcodes and text independently. This means that image-processing operations such as grayscale and binary conversion need to be performed twice, which can be time-consuming and inefficient. However, DCV takes a different approach by parsing templates and executing processing steps only once for same parameters. This significantly improves efficiency and performance, as the same processing steps can be shared between both barcode and text recognition.
+For applications that require simultaneous recognition of barcodes and text in images, most SDKs typically recognize barcodes and text independently. This means that image-processing operations such as grayscale and binary conversion need to be performed twice, which can be time-consuming and inefficient. However, DCV takes a different approach by parsing templates and executing processing steps only once for the same parameters. This significantly improves efficiency and performance, as the same processing steps can be shared between both barcode and text recognition.
 
 ### Bidirectional Interactivity with Intermediate Results
 

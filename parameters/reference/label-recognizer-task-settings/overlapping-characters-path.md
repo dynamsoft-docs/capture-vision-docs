@@ -1,13 +1,13 @@
 ---
 layout: default-layout
 title: OverlappingCharactersPath - Dynamsoft Label Recognizer Parameters
-description: The parameter OverlappingCharactersPath of Dynamsoft Label Recognizer defines the path to the .data file containing characters features for overlapping matching.
+description: The parameter OverlappingCharactersPath of Dynamsoft Label Recognizer defines the path to the .data file containing character features for overlapping matching.
 keywords: characters overlapping matching
 ---
 
 # OverlappingCharactersPath
 
-The parameter `OverlappingCharactersPath` sets the path to the .data file containing characters features for overlapping matching.
+The parameter `OverlappingCharactersPath` sets the path to the .data file containing character features for overlapping matching.
 
 ## JSON Structure
 

@@ -59,7 +59,7 @@ LabelRecognizerTaskSettingOptions[i]
 
 ## Parameter Details
 
-Parameter `DictionaryCorrectionThresholds` consist of a group of dictionary correction threshold objects. Each threshold object includes a series of child parameters.
+Parameter `DictionaryCorrectionThresholds` consists of a group of dictionary correction threshold objects. Each threshold object includes a series of child parameters.
 
 ### Child Parameter Summary
 

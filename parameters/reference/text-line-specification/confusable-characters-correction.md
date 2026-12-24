@@ -18,7 +18,7 @@ The currently supported built-in fonts are as follows:
 - VERDANA
 - HELVETICA
 
-The currently supported built-in confusable characters sets are as follows:
+The currently supported built-in confusable character sets are as follows:
 
 - ["0", "o", "O"]
 - ["l", "1", "I"]
@@ -64,12 +64,12 @@ TextLineSpecificationOptions[i]
 
 ### ConfusableCharacters
 
-Parameter `ConfusableCharacters` defines an array of confusing characters sets for correction.
+Parameter `ConfusableCharacters` defines an array of confusing character sets for correction.
 
 | ConfusableCharacters Parameter Details |
 | :------------------- |
 | **Type**<br>*String[][]* |
-| **Range**<br>Each row of the array should be a supported confusing characters set. The currently supported built-in confusable characters sets are as follows:<br>["0", "o", "O"]<br>["l", "1", "I"]<br>["5", "s", "S"]|
+| **Range**<br>Each row of the array should be a supported confusing characters set. The currently supported built-in confusable character sets are as follows:<br>["0", "o", "O"]<br>["l", "1", "I"]<br>["5", "s", "S"]|
 | **Default Value**<br>[<br>  ["0", "o", "O"],<br>  ["l", "1", "I"],<br>  ["5", "s", "S"]<br>] |
 
 ### FontNameArray

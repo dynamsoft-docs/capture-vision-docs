@@ -7,7 +7,7 @@ keywords: Applicable text line numbers
 
 # BaseTextLineSpecificationName
 
-Parameter `BaseTextLineSpecificationName` represents the name of another `BaseTextLineSpecificationName` object. It is used to inherit the parameters defined in its parent `BaseTextLineSpecificationName` object. If a parameter has already been defined in this object, the parameter with the same name will not be inherited from the parent object.
+Parameter `BaseTextLineSpecificationName` represents the name of another `TextLineSpecification` object. It is used to inherit the parameters defined in its parent `TextLineSpecification` object. If a parameter has already been defined in this object, the parameter with the same name will not be inherited from the parent object.
 
 ## JSON Structure
 

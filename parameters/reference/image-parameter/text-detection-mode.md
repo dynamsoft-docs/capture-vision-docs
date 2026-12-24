@@ -40,7 +40,7 @@ ImageParameterOptions[i]
 
 ## Parameter Details
 
-Parameter `TextDetectionMode` consist of a group of text detection mode objects. Each text detection mode object includes a candidate mode and a series of mode arguments. The mode arguments of the text detection mode object is shown as follow:
+Parameter `TextDetectionMode` consists of a group of text detection mode objects. Each text detection mode object includes a candidate mode and a series of mode arguments. The mode arguments of the text detection mode object are shown as follows:
 
 ### Mode Arguments
 
