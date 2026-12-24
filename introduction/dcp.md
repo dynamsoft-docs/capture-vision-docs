@@ -45,3 +45,9 @@ Vehicle Identification Numbers (VINs) that follow ISO 3779 and the standards use
 
 For further details, take a look at [VIN introduction]({{ site.dcvb_code_types }}vin.html).
 
+* GS1 Application Identifiers (AI)
+
+Data that uses GS1 Application Identifiers can be parsed. Version 24.0 of the GS1 AI standard is supported.
+
+For further details, take a look at [GS1 AI introduction]({{ site.dcvb_code_types }}gs1-ai.html).
+
