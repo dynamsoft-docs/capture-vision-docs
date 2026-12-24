@@ -216,7 +216,7 @@ You can use it as a starting point and expand it based on your scenario.
     "CaptureVisionTemplates": [
         {
             "Name" : "CV_0",
-            "ImageROIProcessingNameArray": ["TA_0" ],
+            "ImageROIProcessingNameArray": ["TA_0" ]
         }
     ],
     "TargetROIDefOptions" : [
@@ -267,6 +267,37 @@ To use custom parameters in Dynamsoft Capture Vision, follow these steps:
    - `ResetSettings()` - Resets all parameter templates to their original factory state
    
    This is useful when you want to start fresh or switch between different configuration modes.
+
+## How to Validate a Parameter Template
+
+Dynamsoft does not provide a JSON schema for parameter templates. To validate a template, load it and then use it once. Check the error code and the error string after each step.
+
+1. **Load the template**
+
+   Call `InitSettings` or `InitSettingsFromFile`. The router checks the JSON syntax, the references between objects, and the keys of most objects. The error string gives the path of the faulty key, for example `Skipped unsupported keys:CaptureVisionTemplates[0].TimeOut.`
+
+2. **Capture an image with the template**
+
+   Call `Capture` with the template name, and read the error code and the error string of the `CapturedResult`. This step requires a valid license. It is necessary because the router does not check the following objects when it loads the template:
+   - `BarcodeReaderTaskSettingOptions` and `BarcodeFormatSpecificationOptions`
+   - `LabelRecognizerTaskSettingOptions` and `TextLineSpecificationOptions`
+   - `DocumentNormalizerTaskSettingOptions`
+
+   The error string of the result gives the path of the faulty key, for example `BarcodeReaderTaskSettingOptions[0].ExpectedBarcodesCount:Json type is invalid.`
+
+The following error codes show a fault in a template:
+
+| Error Code | Value | Meaning |
+| :--------- | :---- | :------ |
+| `EC_JSON_PARSE_FAILED` | -10030 | The content is not valid JSON. The error string gives the line and the column. |
+| `EC_JSON_TYPE_INVALID` | -10031 | A value has the wrong type, or a required key is missing. |
+| `EC_JSON_NAME_REFERENCE_INVALID` | -10037 | An object refers to a name that the template does not define. |
+| `EC_PARAMETER_VALUE_INVALID` | -10038 | A value is invalid or out of range. |
+| `EC_UNSUPPORTED_JSON_KEY_WARNING` | -10077 | The template contains an unsupported key, such as a misspelled key. The router ignores this key and uses the other settings. |
+
+> [!NOTE]
+> - The router does not check a task setting that the template does not use.
+> - The router does not report unsupported keys in `TextLineSpecificationOptions`. Compare these keys with the [TextLineSpecification]({{ site.dcvb_parameters_reference }}text-line-specification/index.html) page.
 
 ## Special Rules for DCV Parameter Configuration
 
