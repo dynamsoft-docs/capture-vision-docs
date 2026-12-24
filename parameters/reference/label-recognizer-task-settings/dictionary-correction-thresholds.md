@@ -50,7 +50,7 @@ LabelRecognizerTaskSettingOptions[i]
 > - To use it, embed this parameter within a [RecognizeRawTextLinesStage]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/stage-recognize-raw-text-lines.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html)
->   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json)
+>   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json-example)
 
 **Remarks**
 
