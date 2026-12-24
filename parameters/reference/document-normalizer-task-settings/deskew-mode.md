@@ -62,7 +62,7 @@ DeskewMode is defined with an object that contains two mode arguments, `Mode` an
         </td>
     </tr>
     <tr>
-        <td><b>Candidate Mode List</b><br><br><a href = "#dsmperspectivecorrection">DSM_PERSPECTIVE_CORRECTION</a>
+        <td><b>Candidate Mode List</b><br><br><a href = "#dsm_perspective_correction">DSM_PERSPECTIVE_CORRECTION</a>
         </td>
     </tr>
     <tr>
