@@ -23,8 +23,7 @@ The `DocumentNormalizerTaskSetting` object is used to configure settings for a d
             "ImageParameterName": "ip_default",
             "StageArray": [
                 {
-                    "Stage": "SST_PREDETECT_REGIONS",
-                    "RegionPredetectionModes": []
+                    "Stage": "SST_PREDETECT_REGIONS"
                 }
             ]
         },

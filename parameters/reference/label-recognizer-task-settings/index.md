@@ -28,8 +28,7 @@ The `LabelRecognizerTaskSetting` object configures settings for label recognitio
                     "ImageParameterName": "ip_default",
                     "StageArray": [
                         {
-                            "Stage": "SST_PREDETECT_REGIONS",
-                            "RegionPredetectionModes": []
+                            "Stage": "SST_PREDETECT_REGIONS"
                         }
                     ]
                 },
@@ -38,9 +37,7 @@ The `LabelRecognizerTaskSetting` object configures settings for label recognitio
                     "ImageParameterName": "ip_default",
                     "StageArray": [
                         {
-                            "Stage": "SST_LOCALIZE_TEXT_LINES",
-                            "LocalizationModes": [],
-                            "OrientationDetectionModes": []
+                            "Stage": "SST_LOCALIZE_TEXT_LINES"
                         }
                     ]
                 },

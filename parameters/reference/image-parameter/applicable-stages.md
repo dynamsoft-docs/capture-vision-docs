@@ -30,8 +30,7 @@ ImageParameterOptions[i]
             "ImageScaleSetting": {}
         },
         {
-            "Stage": "SST_CONVERT_TO_GRAYSCALE",
-            "ColourConversionModes": []
+            "Stage": "SST_CONVERT_TO_GRAYSCALE"
         }
     ]
 }

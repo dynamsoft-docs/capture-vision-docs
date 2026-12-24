@@ -16,15 +16,15 @@ The `ImageParameter` object is designed to configure and organize parameters for
     "ImageParameterOptions": [
         {
             "Name": "ip_default",
-            "BaseImageParameterName": "ip_base",
+            "BaseImageParameterName": "",
             "ApplicableStages": [
                 {"Stage": "SST_INPUT_COLOR_IMAGE"},
                 {"Stage": "SST_SCALE_IMAGE", "ImageScaleSetting": {}},
-                {"Stage": "SST_CONVERT_TO_GRAYSCALE", "ColourConversionModes": []},
-                {"Stage": "SST_TRANSFORM_GRAYSCALE", "GrayscaleTransformationModes": []},
-                {"Stage": "SST_ENHANCE_GRAYSCALE", "GrayscaleEnhancementModes": []},
-                {"Stage": "SST_BINARIZE_IMAGE", "BinarizationModes": []},
-                {"Stage": "SST_DETECT_TEXTURE", "TextureDetectionModes": []},
+                {"Stage": "SST_CONVERT_TO_GRAYSCALE"},
+                {"Stage": "SST_TRANSFORM_GRAYSCALE"},
+                {"Stage": "SST_ENHANCE_GRAYSCALE"},
+                {"Stage": "SST_BINARIZE_IMAGE"},
+                {"Stage": "SST_DETECT_TEXTURE"},
                 {"Stage": "SST_REMOVE_TEXTURE_FROM_GRAYSCALE"},
                 {"Stage": "SST_BINARIZE_TEXTURE_REMOVED_GRAYSCALE"},
                 {"Stage": "SST_FIND_CONTOURS"},

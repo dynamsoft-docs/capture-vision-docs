@@ -22,12 +22,10 @@ The `ImageParameter` object configures parameters for image processing stages in
             "BaseImageParameterName": "",
             "ApplicableStages": [
                 {
-                    "Stage": "SST_CONVERT_TO_GRAYSCALE",
-                    "ColourConversionModes": []
+                    "Stage": "SST_CONVERT_TO_GRAYSCALE"
                 },
                 {
-                    "Stage": "SST_BINARIZE_IMAGE",
-                    "BinarizationModes": []
+                    "Stage": "SST_BINARIZE_IMAGE"
                 },
                 {
                     "Stage": "SST_SCALE_IMAGE",

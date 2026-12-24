@@ -34,8 +34,7 @@ The `BarcodeReaderTaskSetting` object configures settings for barcode reading ta
                     "ImageParameterName": "ip_dbrDefault",
                     "StageArray": [
                         {
-                            "Stage": "SST_PREDETECT_REGIONS",
-                            "RegionPredetectionModes": []
+                            "Stage": "SST_PREDETECT_REGIONS"
                         }
                     ]
                 },
@@ -44,8 +43,7 @@ The `BarcodeReaderTaskSetting` object configures settings for barcode reading ta
                     "ImageParameterName": "ip_dbrDefault",
                     "StageArray": [
                         {
-                            "Stage": "SST_LOCALIZE_CANDIDATE_BARCODES",
-                            "LocalizationModes": []
+                            "Stage": "SST_LOCALIZE_CANDIDATE_BARCODES"
                         },
                         {
                             "Stage": "SST_LOCALIZE_BARCODES"
@@ -57,16 +55,13 @@ The `BarcodeReaderTaskSetting` object configures settings for barcode reading ta
                     "ImageParameterName": "ip_dbrDefault",
                     "StageArray": [
                         {
-                            "Stage": "SST_COMPLEMENT_BARCODE",
-                            "BarcodeComplementModes": []
+                            "Stage": "SST_COMPLEMENT_BARCODE"
                         },
                         {
-                            "Stage": "SST_RESIST_DEFORMATION",
-                            "DeformationResistingModes": []
+                            "Stage": "SST_RESIST_DEFORMATION"
                         },
                         {
-                            "Stage": "SST_SCALE_BARCODE_IMAGE",
-                            "BarcodeScaleModes": []
+                            "Stage": "SST_SCALE_BARCODE_IMAGE"
                         },
                         {
                             "Stage": "SST_DECODE_BARCODES",
