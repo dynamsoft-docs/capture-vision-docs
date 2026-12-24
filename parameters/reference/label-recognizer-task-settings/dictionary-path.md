@@ -44,4 +44,4 @@ LabelRecognizerTaskSettingOptions[i]
 | **Type**<br>*String* |
 | **Range**<br>The absolute file path.|
 | **Default Value**<br>"" |
-| **Remarks**<br>" " indicates that the dictionary is not enabled. It works together with the [DictionaryCorrectionThresholds](dictionary-correction-thresholds.md) parameter to perform error correction during the recognition process.|
+| **Remarks**<br>"" indicates that the dictionary is not enabled. It works together with the [DictionaryCorrectionThresholds](dictionary-correction-thresholds.md) parameter to perform error correction during the recognition process.|

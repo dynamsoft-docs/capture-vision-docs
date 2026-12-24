@@ -39,6 +39,6 @@ DocumentNormalizerTaskSettingOptions[i]
 | BaseDocumentNormalizerTaskSettingName Parameter Details |
 | :------------------------------------------- |
 | **Type**<br>*String* |
-| **Range**<br>One of the existing `DocumentNormalizerTaskSetting` object name. |
+| **Range**<br>One of the existing `DocumentNormalizerTaskSetting` object names. |
 | **Default Value**<br>"" |
-| **Remarks**<br>The default value "" means this object don't inherit the settings of another object. |
+| **Remarks**<br>The default value "" means this object doesn't inherit the settings of another object. |

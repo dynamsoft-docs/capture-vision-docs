@@ -40,5 +40,5 @@ TextLineSpecificationOptions[i]
 | CharacterModelName Parameter Details |
 | :----------------------------------- |
 | **Type**<br>*String* |
-| **Range**<br>The name of a Character Model object that defined in `CaptureVisionModelOptions`. |
+| **Range**<br>The name of a Character Model object that is defined in `CaptureVisionModelOptions`. |
 | **Default Value**<br>"NumberLetterCharRecognition" |

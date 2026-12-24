@@ -41,5 +41,5 @@ TextLineSpecificationOptions[i]
 | TextLineRecModelName Parameter Details |
 | :----------------------------------- |
 | **Type**<br>*String* |
-| **Range**<br>The name of a Text Line Recognition Model object that defined in `CaptureVisionModelOptions`. |
+| **Range**<br>The name of a Text Line Recognition Model object that is defined in `CaptureVisionModelOptions`. |
 | **Default Value**<br>"" |

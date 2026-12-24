@@ -51,8 +51,8 @@ The `ImageParameter` includes the following stages:
 | Stage Name | Descriptions |
 | -------------- | ------------ |
 | [AssembleLinesStage](stage-assemble-lines.md) (`SST_ASSEMBLE_LINES`) | The stage that assembles short lines when processing documents. |
-| [BinarizeImageStage](stage-binarize-image.md) (`SST_BINARIZE_IMAGE`) | The stage that transfers a grayscale image into a binary image. |
-| [BinarizeTextureRemovedGrayscaleStage](stage-binarize-texture-removed-grayscale.md) (`SST_BINARIZE_TEXTURE_REMOVED_GRAYSCALE`) | The stage that transfers a texture-removed grayscale image into a binary image. |
+| [BinarizeImageStage](stage-binarize-image.md) (`SST_BINARIZE_IMAGE`) | The stage that converts a grayscale image into a binary image. |
+| [BinarizeTextureRemovedGrayscaleStage](stage-binarize-texture-removed-grayscale.md) (`SST_BINARIZE_TEXTURE_REMOVED_GRAYSCALE`) | The stage that converts a texture-removed grayscale image into a binary image. |
 | [ConvertToGrayscaleStage](stage-convert-to-grayscale.md) (`SST_CONVERT_TO_GRAYSCALE`) | The stage that converts a colour image to a grayscale image. |
 | [DetectShortLinesStage](stage-detect-shortlines.md) (`SST_DETECT_SHORTLINES`) | The stage that detects short lines for document boundary detection. |
 | [DetectTextureStage](stage-detect-texture.md) (`SST_DETECT_TEXTURE`) | The stage that detects texture on the image. |

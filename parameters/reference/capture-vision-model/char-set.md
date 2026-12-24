@@ -1,8 +1,8 @@
 ---
 layout: default-layout
-title: CharSet - CharacterModel - Dynamsoft Capture Vision Parameters
-description: Reference for the CharSet parameter in Dynamsoft Capture Vision, which configures character recognition scope for a CharacterModel by specifying additional special characters to include and characters to exclude.
-keywords: Directory path
+title: CharSet - CaptureVisionModel - Dynamsoft Capture Vision Parameters
+description: Reference for the CharSet parameter in Dynamsoft Capture Vision, which configures character recognition scope for a CaptureVisionModel by specifying additional special characters to include and characters to exclude.
+keywords: CharSet
 needAutoGenerateSidebar: true
 noTitleIndex: true
 needGenerateH3Content: true

@@ -14,7 +14,7 @@ Specifies the regular expression pattern of the string within a line. It is used
 **Location in template:**
 ```
 TextLineSpecificationOptions[i]
-    └── StringRegexPattern
+    └── StringRegExPattern
 ```
 
 **Parent object:** [TextLineSpecification]({{ site.dcvb_parameters_reference }}text-line-specification/index.html) object
@@ -28,7 +28,7 @@ TextLineSpecificationOptions[i]
 ```
 
 > [!NOTE]
-> - This snippet shows only the `StringRegexPattern` parameter.
+> - This snippet shows only the `StringRegExPattern` parameter.
 > - To use it, embed this parameter within a [TextLineSpecification]({{ site.dcvb_parameters_reference }}text-line-specification/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)
@@ -52,8 +52,8 @@ Supported regular expressions pattern syntax:
 | \D         | any character that is not a decimal digit character (same as "[^0-9]"). |
 | \s         | a whitespace character (same as " " or "[ ]"). |
 | \S         | any character that is not a whitespace character (same as "[^ ]"). |
-| \w         | an alphanumeric or underscore character (same as "[0-9A-z_]"). |
-| \W         | any character that is not an alphanumeric or underscore character (same as "[^0-9A-z_]"). |
+| \w         | an alphanumeric or underscore character (same as "[0-9A-Za-z_]"). |
+| \W         | any character that is not an alphanumeric or underscore character (same as "[^0-9A-Za-z_]"). |
 | [class]    | any character that is part of the class. |
 | [^class]   | any character that is not part of the class. |
 | *          | The preceding atom is matched 0 or more times. |

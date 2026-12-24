@@ -99,11 +99,11 @@ The mode arguments of the deformation resisting mode object are shown as follows
         </td>
     </tr>
     <tr>
-        <td><b>Type</b><br><i>GrayScaleEnhancementMode object</i>
+        <td><b>Type</b><br><i>GrayscaleEnhancementMode object</i>
         </td>
     </tr>
     <tr>
-        <td><b>Remarks</b><br>View <a href="{{ site.dcvb_parameters_reference }}image-parameter/grayscale-enhancement-modes.html">GrayScaleEnhancementModes</a> page for how to set this mode.
+        <td><b>Remarks</b><br>View <a href="{{ site.dcvb_parameters_reference }}image-parameter/grayscale-enhancement-modes.html">GrayscaleEnhancementModes</a> page for how to set this mode.
         </td>
     </tr>
     <tr>
@@ -142,7 +142,7 @@ The mode arguments of the deformation resisting mode object are shown as follows
     </tr>
     <tr>
         <td rowspan = "5" style="vertical-align:text-top">LibraryParameters<br>(Optional)</td>
-        <td><b>Description</b><br>The library must be in the same place with Dynamsoft Barcode Reader Library.
+        <td><b>Description</b><br>The library must be in the same place as Dynamsoft Barcode Reader Library.
         </td>
     </tr>
     <tr>

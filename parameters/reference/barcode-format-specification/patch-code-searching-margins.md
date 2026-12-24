@@ -73,7 +73,7 @@ Parameter `PatchCodeSearchingMargins` is set by a patch code searching margins o
         <td><b>Type</b><br><i>int</i></td>
     </tr>
     <tr>
-        <td><b>Range</b><br>When MeasureByPercentage = 1: [0,50]<br>When MeasureByPercentage = 0: [0,0x7fffffff]
+        <td><b>Range</b><br>When MeasuredByPercentage = 1: [0,50]<br>When MeasuredByPercentage = 0: [0,0x7fffffff]
         </td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@ Parameter `PatchCodeSearchingMargins` is set by a patch code searching margins o
         <td><b>Type</b><br><i>int</i></td>
     </tr>
     <tr>
-        <td><b>Range</b><br>When MeasureByPercentage = 1: [0,50]<br>When MeasureByPercentage = 0: [0,0x7fffffff]
+        <td><b>Range</b><br>When MeasuredByPercentage = 1: [0,50]<br>When MeasuredByPercentage = 0: [0,0x7fffffff]
         </td>
     </tr>
     <tr>
@@ -95,7 +95,7 @@ Parameter `PatchCodeSearchingMargins` is set by a patch code searching margins o
         <td><b>Type</b><br><i>int</i></td>
     </tr>
     <tr>
-        <td><b>Range</b><br>When MeasureByPercentage = 1: [0,50]<br>When MeasureByPercentage = 0: [0,0x7fffffff]
+        <td><b>Range</b><br>When MeasuredByPercentage = 1: [0,50]<br>When MeasuredByPercentage = 0: [0,0x7fffffff]
         </td>
     </tr>
     <tr>
@@ -106,7 +106,7 @@ Parameter `PatchCodeSearchingMargins` is set by a patch code searching margins o
         <td><b>Type</b><br><i>int</i></td>
     </tr>
     <tr>
-        <td><b>Range</b><br>When MeasureByPercentage = 1: [0,50]<br>When MeasureByPercentage = 0: [0,0x7fffffff]
+        <td><b>Range</b><br>When MeasuredByPercentage = 1: [0,50]<br>When MeasuredByPercentage = 0: [0,0x7fffffff]
         </td>
     </tr>
 </table>

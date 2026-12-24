@@ -6,7 +6,7 @@ noTitleIndex: true
 ---
 # CodeSpecifications
 
-Parameter `CodeSpecifications` specifies the names of `CodeSpecification` used for code parsing.
+Parameter `CodeSpecifications` specifies the names of the `CodeSpecification` files used for code parsing.
 
 ## JSON Structure
 
@@ -35,7 +35,7 @@ CodeParserTaskSettingOptions[i]
 
 ## Parameter Details
 
-| Brightness Parameter Details |
+| CodeSpecifications Parameter Details |
 | :------------- |
 | **Type**<br>*string array* |
 | **Range**<br>Any valid string |
@@ -43,7 +43,7 @@ CodeParserTaskSettingOptions[i]
 
 **Remarks**
 
-- The default value, [], means all `CodeSpecification` under default resources path will be used.
+- The default value, [], means all `CodeSpecification` files under the default resources path will be used.
 - A `CodeSpecification` is a file named as [Name].dcpres which defines the fields and parsing rules for a specific code type.
 - Currently supported values:
     * MRTD_TD1_ID

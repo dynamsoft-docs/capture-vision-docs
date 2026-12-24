@@ -1,13 +1,13 @@
 ---
 layout: default-layout
 title: BinarizeTextureRemovedGrayscaleStage - Dynamsoft Capture Vision Parameters
-description: The BinarizeTextureRemovedGrayscaleStage transfers a texture-removed grayscale image into a binary image.
+description: The BinarizeTextureRemovedGrayscaleStage converts a texture-removed grayscale image into a binary image.
 keywords: Binarize Texture Removed Grayscale Stage
 ---
 
 # BinarizeTextureRemovedGrayscaleStage
 
-`BinarizeTextureRemovedGrayscaleStage` transfers a texture-removed grayscale image into a binary image. In JSON, it is represented as a Stage object with `"Stage": "SST_BINARIZE_TEXTURE_REMOVED_GRAYSCALE"`.
+`BinarizeTextureRemovedGrayscaleStage` converts a texture-removed grayscale image into a binary image. In JSON, it is represented as a Stage object with `"Stage": "SST_BINARIZE_TEXTURE_REMOVED_GRAYSCALE"`.
 
 ## JSON Structure
 

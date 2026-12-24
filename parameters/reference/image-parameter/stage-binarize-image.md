@@ -1,13 +1,13 @@
 ---
 layout: default-layout
 title: BinarizeImageStage - Dynamsoft Capture Vision Parameters
-description: The BinarizeImageStage transfers a grayscale image into a binary image.
+description: The BinarizeImageStage converts a grayscale image into a binary image.
 keywords: Binarize Image Stage
 ---
 
 # BinarizeImageStage
 
-`BinarizeImageStage` transfers a grayscale image into a binary image. In JSON, it is represented as a Stage object with `"Stage": "SST_BINARIZE_IMAGE"`.
+`BinarizeImageStage` converts a grayscale image into a binary image. In JSON, it is represented as a Stage object with `"Stage": "SST_BINARIZE_IMAGE"`.
 
 ## JSON Structure
 

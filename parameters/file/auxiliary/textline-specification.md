@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # TextLineSpecification Object
 
-Set the `CharacterModel`, `TextLineRecModel`, `ImageProcessing` parameters and other configurations for the specified text lines. This is the parameter that defines how the algorithm extract characters from each text lines of a `LabelRecognizer` task. You can leave this area empty to use the default character recognizing settings.
+Set the `CharacterModel`, `TextLineRecModel`, `ImageProcessing` parameters and other configurations for the specified text lines. This is the parameter that defines how the algorithm extracts characters from each text line of a `LabelRecognizer` task. You can leave this area empty to use the default character recognizing settings.
 
 ## Parameters Summary
 
@@ -84,11 +84,11 @@ For a complete list of all available parameters and their detailed descriptions,
 
 **Select CharacterModel**
 
-Select one of the `CharacterModel` for the text line(s) by specifying the name of the model. View [`CaptureVisionModel`](capture-vision-model.md) page for how to configure the models.
+Select one of the `CharacterModel` models for the text line(s) by specifying the name of the model. View the [`CaptureVisionModel`](capture-vision-model.md) page for how to configure the models.
 
 **Select TextLineRecModel**
 
-Select one of the `TextLineRecModel` for the text line(s) by specifying the name of the model. View [`TextLineRecModel`](capture-vision-model.md) page for how to configure the models.
+Select one of the `TextLineRecModel` models for the text line(s) by specifying the name of the model. View the [`TextLineRecModel`](capture-vision-model.md) page for how to configure the models.
 
 **Set Targeting Text Lines**
 
@@ -116,19 +116,19 @@ You can use the following parameters to process the above image:
 }
 ```
 
-If your set the `ApplicableTextLineNumbers` as "1-8", the text line from 1 to 6 are not recognized because they are not in the specified area.
+If you set the `ApplicableTextLineNumbers` as "1-8", text lines 1 to 6 are not recognized because they are not in the specified area.
 
 **Configure ImageProcessing Modes**
 
 `GrayscaleEnhancementModes` enhance the quality of the grayscale image.
 
-`BinarizationModes` configurations finally reflect in the quality of the binary image. It determines how the characters are presented on the text areas before they recognized by the library. The higher quality of the binary image, the higher read rate and accuracy of the character recognition result.
+`BinarizationModes` configurations are finally reflected in the quality of the binary image. They determine how the characters are presented on the text areas before they are recognized by the library. The higher the quality of the binary image, the higher the read rate and accuracy of the character recognition result.
 
 `CharacterNormalizationModes` are additional settings that further improve the quality of characters. Generally, they are **morphological transformations**. You can view more about them from <a href="https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html" target="_blank">Image-Processing in OpenCV - Morphological Transformations</a>.
 
 ### Quick Settings
 
-Based on a existing `TextLineSpecification` object, you can use `BaseTextLineSpecificationName` with other minor changes to configure a new `TextLineSpecification` object. For example；
+Based on an existing `TextLineSpecification` object, you can use `BaseTextLineSpecificationName` with other minor changes to configure a new `TextLineSpecification` object. For example:
 
 ```json
 {
@@ -139,14 +139,14 @@ Based on a existing `TextLineSpecification` object, you can use `BaseTextLineSpe
         {
             "Mode": "BM_LOCAL_BLOCK",
             "BlockSizeX": 5,
-            "BlockSizeY": 5,
+            "BlockSizeY": 5
         }
     ],
     "CharacterNormalizationModes" : [
         {
             "Mode": "CNM_MORPH",
             "MorphOperation": "Close",
-            "MorphArgument": "3",
+            "MorphArgument": "3"
         }
     ],
     "StringLengthRange" : [44,44],

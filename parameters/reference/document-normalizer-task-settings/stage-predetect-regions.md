@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: PredetectRegionsStage - Dynamsoft Document Normalizer Parameters
-description: "Learn about Stage Predetect Regions in Dynamsoft Capture Vision and how it supports document capture, barcode scanning, or recognition workflows for modern web."
+description: The PredetectRegionsStage identifies regions of interest (ROIs).
 keywords: Predetect Regions Stage
 ---
 
@@ -18,7 +18,7 @@ DocumentNormalizerTaskSettingOptions[i]
         └── StageArray[k] (Stage object where Stage = "SST_PREDETECT_REGIONS")
 ```
 
-**Parent object:** [StageArray]({{ site.dcvb_parameters_reference }}document-normalizer-task-settings/section-regions-predetection.html#stagearray) within [RegionsPredetectionSection]({{ site.dcvb_parameters_reference }}document-normalizer-task-settings/section-regions-predetection.html)
+**Parent object:** [StageArray]({{ site.dcvb_parameters_reference }}document-normalizer-task-settings/section-regions-predetection.html#stagearray) within [RegionPredetectionSection]({{ site.dcvb_parameters_reference }}document-normalizer-task-settings/section-regions-predetection.html)
 
 **Example:**
 
@@ -35,7 +35,7 @@ DocumentNormalizerTaskSettingOptions[i]
 
 > [!NOTE]
 > - This snippet shows a Stage object configured for region predetection.
-> - To use it, add this object to the `StageArray` within a [RegionsPredetectionSection]({{ site.dcvb_parameters_reference }}document-normalizer-task-settings/section-regions-predetection.html).
+> - To use it, add this object to the `StageArray` within a [RegionPredetectionSection]({{ site.dcvb_parameters_reference }}document-normalizer-task-settings/section-regions-predetection.html).
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)
 >   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json-example)

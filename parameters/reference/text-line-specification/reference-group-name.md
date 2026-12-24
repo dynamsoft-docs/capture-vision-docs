@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: ReferenceGroupName - Dynamsoft Label Recognizer Parameters
-description: The parameter ReferenceGroupName defines the reference group name of TextLineSpecification object.
+description: The parameter ReferenceGroupName defines the reference group name of a TextLineSpecification object.
 keywords: top-level object, reference group name
 ---
 

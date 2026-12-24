@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Name - Dynamsoft Capture Vision semantic processing object
-description: The parameter Name defines the unique identifier of SemanticProcessing object.
+description: The parameter Name defines the unique identifier of a SemanticProcessing object.
 keywords: top-level object, name, unique identifier, semantic processing
 needGenerateH3Content: true
 ---

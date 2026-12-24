@@ -59,7 +59,7 @@ The mode arguments of the DPM code reading mode object are shown as follows:
     </thead>
     <tr>
         <td rowspan = "3" style="vertical-align:text-top">Mode<br>(Required)</td>
-        <td><b>Description</b><br>Specifies a mode to read DPM barcode.
+        <td><b>Description</b><br>Specifies a mode to read DPM barcodes.
         </td>
     </tr>
     <tr>
@@ -112,7 +112,7 @@ The mode arguments of the DPM code reading mode object are shown as follows:
     </tr>
     <tr>
         <td rowspan = "5" style="vertical-align:text-top">LibraryParameters<br>(Optional)</td>
-        <td><b>Description</b><br>The library must be in the same place with Dynamsoft Barcode Reader Library.
+        <td><b>Description</b><br>The library must be in the same place as Dynamsoft Barcode Reader Library.
         </td>
     </tr>
     <tr>

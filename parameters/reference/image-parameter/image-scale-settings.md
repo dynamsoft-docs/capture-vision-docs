@@ -7,7 +7,7 @@ keywords: scale-up, scale down, parameter reference, parameter
 
 # ImageScaleSetting
 
-Parameter `ImageScaleSetting` is for controlling how to up or down scale the image.
+Parameter `ImageScaleSetting` is for controlling how to scale the image up or down.
 
 ## JSON Structure
 

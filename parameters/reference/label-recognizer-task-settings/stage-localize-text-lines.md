@@ -18,7 +18,7 @@ LabelRecognizerTaskSettingOptions[i]
         └── StageArray[k] (Stage object where Stage = "SST_LOCALIZE_TEXT_LINES")
 ```
 
-**Parent object:** [StageArray]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/section-text-lines-localization.html#stagearray) within [TextLinesLocalizationSection]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/section-text-lines-localization.html)
+**Parent object:** [StageArray]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/section-text-lines-localization.html#stagearray) within [TextLineLocalizationSection]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/section-text-lines-localization.html)
 
 **Example:**
 
@@ -48,7 +48,7 @@ LabelRecognizerTaskSettingOptions[i]
 
 > [!NOTE]
 > - This snippet shows a Stage object configured for localizing text lines.
-> - To use it, add this object to the `StageArray` within a [TextLinesLocalizationSection]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/section-text-lines-localization.html).
+> - To use it, add this object to the `StageArray` within a [TextLineLocalizationSection]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/section-text-lines-localization.html).
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)
 >   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json-example)

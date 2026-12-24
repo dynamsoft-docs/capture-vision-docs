@@ -26,7 +26,7 @@ A `GlobalParameter` object defines the global parameters for Dynamsoft Capture V
 
 ### MaxTotalImageDimension
 
-Defines the maximum value of total dimension (in million pixel) of source images the library can process concurrently.
+Defines the maximum value of total dimension (in million pixels) of source images the library can process concurrently.
 
 | Parameter Summary |
 | :---------------- |

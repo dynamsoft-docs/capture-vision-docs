@@ -7,7 +7,7 @@ needGenerateH3Content: true
 ---
 # RegionFilteringCondition
 
-One of the filter conditions. Filter the reference objects with the decoded barcode information. The parameter `RegionFilteringCondition` includes the following child parameters:
+One of the filter conditions. Filter the reference objects with the predetected region information. The parameter `RegionFilteringCondition` includes the following child parameters:
 
 <table style = "text-align:left">
     <thead>

@@ -45,7 +45,7 @@ CaptureVisionTemplates[i]
 ## Behavior
 
 - Each DLR/DDN task occupies one thread slot.
-- For DBR tasks, each localization work and each decoding work occupies one thread slot.
+- For DBR tasks, each localization work item and each decoding work item occupies one thread slot.
 - When `MaxParallelTasks <= 1`, DBR runs in single-threaded mode.
 
 In single-threaded mode for DBR, processing is executed in sequence:

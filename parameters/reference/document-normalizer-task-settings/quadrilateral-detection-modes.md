@@ -43,7 +43,7 @@ DocumentNormalizerTaskSettingOptions[i]
 
 ## Parameter Details
 
-`QuadrilateralDetectionModes` consist one or more mode objects. Each mode object contains a candidate mode and other mode arguments.
+`QuadrilateralDetectionModes` consists of one or more mode objects. Each mode object contains a candidate mode and other mode arguments.
 
 ### Mode Arguments
 

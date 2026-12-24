@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Name - Dynamsoft Capture Vision Parameter Reference CodeParserTaskSetting Object.
-description: The parameter Name defines the unique identifier of CodeParserTaskSetting object.
+description: The parameter Name defines the unique identifier of a CodeParserTaskSetting object.
 keywords: top-level object, name, unique identifier
 ---
 # Name

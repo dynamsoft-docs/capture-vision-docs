@@ -35,7 +35,7 @@ BarcodeReaderTaskSettingOptions[i]
 
 > [!NOTE]
 > - This snippet shows only the `BarcodeComplementModes` parameter.
-> - To use it, embed this parameter within a complete JSON structure, see:
+> - To use it, embed this parameter within a complete JSON structure. See:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)
 >   - [Minimal Valid JSON]({{ site.dcvb_parameters_reference }}index.html#minimal-valid-json-example)
 
@@ -89,7 +89,7 @@ By default, barcode complement mode is not implemented.
 
 ### BCM_GENERAL
 
-Complements the barcode using the general algorithm. This mode has the following arguments for further customization.
+Complements the barcode using the general algorithm.
 
 ### BCM_AUTO
 

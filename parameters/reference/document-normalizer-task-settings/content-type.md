@@ -1,13 +1,13 @@
 ---
 layout: default-layout
 title: ContentType - Dynamsoft Document Normalizer Parameters
-description: The parameter ContentType defines which contents are the targeting objects.
+description: The parameter ContentType defines which contents are the target objects.
 keywords: ContentType
 ---
 
 # ContentType
 
-`ContentType` defines which contents are the targeting objects.
+`ContentType` defines which contents are the target objects.
 
 ## JSON Structure
 

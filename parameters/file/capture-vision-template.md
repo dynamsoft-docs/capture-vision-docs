@@ -32,7 +32,7 @@ A `CaptureVisionTemplate` object is the entry point of a parameter template in D
 | [`ImageSourceName`]({{ site.dcvb_parameters_reference }}capture-vision-template/image-source-name.html) | String | Optional | The name of the `ImageSource` object defining the input source. |
 | [`ImageROIProcessingNameArray`]({{ site.dcvb_parameters_reference }}capture-vision-template/image-roi-processing-name-array.html) | String Array | Optional | Array of `TargetROIDef` object names defining recognition tasks on image ROIs. |
 | [`SemanticProcessingNameArray`]({{ site.dcvb_parameters_reference }}capture-vision-template/semantic-processing-name-array.html) | String Array | Optional | Array of `SemanticProcessing` object names for post-processing tasks. |
-| [`OutputOriginalImage`]({{ site.dcvb_parameters_reference }}capture-vision-template/output-original-image.html) | Integer | Optional | Whether to output the original input image (0 or 1). |
+| [`OutputOriginalImage`]({{ site.dcvb_parameters_reference }}capture-vision-template/output-original-Image.html) | Integer | Optional | Whether to output the original input image (0 or 1). |
 | [`MaxParallelTasks`]({{ site.dcvb_parameters_reference }}capture-vision-template/max-parallel-tasks.html) | Integer | Optional | Maximum number of parallel tasks for the DCV runtime. |
 | [`MinImageCaptureInterval`]({{ site.dcvb_parameters_reference }}capture-vision-template/min-image-capture-interval.html) | Integer | Optional | Minimum time interval (in milliseconds) between consecutive image captures. |
 | [`Timeout`]({{ site.dcvb_parameters_reference }}capture-vision-template/timeout.html) | Integer | Optional | Maximum processing time (in milliseconds) per image. |
@@ -83,7 +83,7 @@ Using recursive definition of reference relationships between `TargetROIDef` obj
 
 ![Sample image illustrating workflow design](assets/example2.png)
 
-The following json is a parameter template fragment that configures ROI dependencies to solve the above problems.
+The following JSON is a parameter template fragment that configures ROI dependencies to solve the above problems.
 
 ```json
 {
@@ -156,7 +156,7 @@ When DCV parses `TargetROIDef` objects, it constructs a directed dependency grap
 
 ### Filter Out the Desired Reference Regions
 
-In practical applications, a `TargetROIDef` may want to depend only on reference regions from another `TargetROIDef` that meet specific filtering conditions, such as text matching a regular expression or barcodes meeting a specific format requirements.
+In practical applications, a `TargetROIDef` may want to depend only on reference regions from another `TargetROIDef` that meet specific filtering conditions, such as text matching a regular expression or barcodes meeting specific format requirements.
 
 Based on the previous example, regular expression filtering conditions can be added to `dbr_roi1` and `dbr_roi2`:
 

@@ -55,8 +55,6 @@ Parameter `TextResultOrderModes` consists of a group of text result order mode o
 
 The mode arguments of the text result order mode object are as follows:
 
-### Mode Arguments
-
 <table style = "text-align:left">
     <thead>
         <tr>
@@ -114,4 +112,4 @@ Returns the text results in position order, from top to bottom, then left to rig
 
 ### TROM_FORMAT
 
-Returns the text results in alphabetical and numerical order by barcode format string
+Returns the text results in alphabetical and numerical order by barcode format string.

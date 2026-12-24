@@ -7,7 +7,7 @@ keywords: image parameter, image processing, setting
 
 # ImageParameter Object
 
-The `ImageParameter` object is designed to configure and organize parameters for image processing stages, including convert color-to-grayscale, enhance grayscale, binarize image, detect text zones, and detect texture stages. You can configure detailed parameters for each stage.
+The `ImageParameter` object is designed to configure and organize parameters for image processing stages, including the color-to-grayscale conversion, grayscale enhancement, image binarization, text zone detection, and texture detection stages. You can configure detailed parameters for each stage.
 
 ## Example
 

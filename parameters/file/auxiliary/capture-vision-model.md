@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # CaptureVisionModel Object
 
-A `CaptureVisionModel` object defines how the library find Convolutional Neural Networks (CNN) model files that support the barcode decoding, character recognition and text line recognition. All the officially provided model files are shown in the image below.
+A `CaptureVisionModel` object defines how the library finds Convolutional Neural Networks (CNN) model files that support the barcode decoding, character recognition and text line recognition. All the officially provided model files are shown in the image below.
 
 <div align="center">
    <p><img src="../assets/capture-vision-model.png" alt="capture-vision-model" width="20%" /></p>

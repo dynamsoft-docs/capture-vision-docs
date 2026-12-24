@@ -54,7 +54,7 @@ BarcodeFormatSpecification
 | [`IncludeTrailingCheckDigit`](include-trailing-check-digit.md) | Defines whether to include trailing check digits in text results. |
 | [`IncludeImpliedAI01`](include-implied-ai01.md) | Defines whether to include implied AI(01) for GS1 parsing. |
 | [`Code128Subset`](code128-subset.md) | Specifies the subset strategy for Code 128 decoding. |
-| [`MsiCodeCheckDigitCalculation`](msi-code-check-digit-calculation.md) | Specifies MSI check digit calculation rules. |
+| [`MSICodeCheckDigitCalculation`](msi-code-check-digit-calculation.md) | Specifies MSI check digit calculation rules. |
 | [`RequireStartStopChars`](require-start-stop-chars.md) | Defines whether start/stop characters are required. |
 | [`EnableAddOnCode`](enable-addon-code.md) | Defines whether add-on codes are decoded with primary barcodes. |
 | [`EnableDataMatrixECC000140`](enable-data-matrix-ecc000-140.md) | Defines whether DataMatrix ECC000-140 variants are enabled. |
@@ -78,7 +78,7 @@ BarcodeFormatSpecification
 | [`BarcodeAngleRangeArray`](barcode-angle-range-array.md) | Acceptable barcode angle range(s). |
 | [`BarcodeTextLengthRangeArray`](barcode-text-length-range-array.md) | Acceptable decoded-text length range(s). |
 | [`BarcodeBytesLengthRangeArray`](barcode-bytes-length-range-array.md) | Acceptable decoded-byte length range(s). |
-| [`BarcodeTextRegexPattern`](barcode-text-regex-pattern.md) | Regex pattern to validate decoded barcode text. |
+| [`BarcodeTextRegExPattern`](barcode-text-regex-pattern.md) | Regex pattern to validate decoded barcode text. |
 | [`ModuleSizeRangeArray`](module-size-range-array.md) | Acceptable module-size range(s). |
 | [`PatchCodeSearchingMargins`](patch-code-searching-margins.md) | Search margins for Patch Code localization. |
 | [`AllModuleDeviation`](all-module-deviation.md) | Allowed deviation threshold for module consistency checks. |

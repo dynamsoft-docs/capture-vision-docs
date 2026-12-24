@@ -6,7 +6,7 @@ keywords: image ROI processing, TargetROIDef, CaptureVisionTemplate
 ---
 # ImageROIProcessingNameArray
 
-Parameter `ImageROIProcessingNameArray` defines the collection of image ROI processing object names, used to refer to the `TargetROIDef` objects
+Parameter `ImageROIProcessingNameArray` defines the collection of image ROI processing object names, used to refer to the `TargetROIDef` objects.
 
 ## JSON Structure
 

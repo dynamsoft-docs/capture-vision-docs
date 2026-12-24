@@ -34,7 +34,7 @@ CodeParserTaskSettingOptions[i]
 
 ## Parameter Details
 
-| Brightness Parameter Details |
+| ResourcesPath Parameter Details |
 | :------------- |
 | **Type**<br>*String* |
 | **Range**<br>any valid string |
@@ -42,5 +42,5 @@ CodeParserTaskSettingOptions[i]
 
 **Remarks**
 
-- The default value, "", means the resources directory under current executable path.
-- `ResourcesPath` can be either an absolute path or a relative path. When the value is a relative path, it's relative to current executable path.
+- The default value, "", means the resources directory under the current executable path.
+- `ResourcesPath` can be either an absolute path or a relative path. When the value is a relative path, it's relative to the current executable path.

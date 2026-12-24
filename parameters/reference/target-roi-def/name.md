@@ -1,12 +1,12 @@
 ---
 layout: default-layout
 title: Name - Dynamsoft Capture Vision TargetROIDef object
-description: The parameter Name defines the unique identifier of TargetROIDef object.
+description: The parameter Name defines the unique identifier of a TargetROIDef object.
 keywords: top-level object, name, unique identifier
 ---
 # Name
 
-Parameter `Name` represents a `TargetROIDef` object, which serves as its unique identifier.
+Parameter `Name` represents the name of a `TargetROIDef` object, which serves as its unique identifier.
 
 ## JSON Structure
 

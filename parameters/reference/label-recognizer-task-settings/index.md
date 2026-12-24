@@ -60,7 +60,7 @@ The `LabelRecognizerTaskSetting` object configures settings for label recognitio
                         {
                             "Stage": "SST_ASSEMBLE_TEXT_LINES",
                             "StringLengthRange": [3, 200],
-                            "StringRegexPattern": ""
+                            "StringRegExPattern": ""
                         }
                     ]
                 }
@@ -111,7 +111,7 @@ LabelRecognizerTaskSetting
             └── item (Stage = SST_ASSEMBLE_TEXT_LINES)
                 ├── Stage
                 ├── StringLengthRange
-                └── StringRegexPattern
+                └── StringRegExPattern
 ```
 
 > [!IMPORTANT]
@@ -143,7 +143,7 @@ LabelRecognizerTaskSetting
 | [`OverlappingCharactersPath`](overlapping-characters-path.md) | The path to overlapping characters definition. |
 | [`EnableRegexForceCorrection`](enable-regex-force-correction.md) | Whether to enable regex-based force correction. |
 | [`StringLengthRange`](string-length-range.md) | The expected string length range. |
-| [`StringRegexPattern`](string-regex-pattern.md) | The regex pattern for validating recognized strings. |
+| [`StringRegExPattern`](string-regex-pattern.md) | The regex pattern for validating recognized strings. |
 
 ### Conceptual Section/Stage Objects
 

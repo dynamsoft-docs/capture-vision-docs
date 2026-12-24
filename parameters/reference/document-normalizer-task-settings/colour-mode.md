@@ -7,7 +7,7 @@ keywords: ColourMode
 
 # ColourMode
 
-`ColourMode` defines the output colour mode of the target image. It influences the image that output by both `CapturedResult` and `IntermediateResult`.
+`ColourMode` defines the output colour mode of the target image. It influences the image that is output by both `CapturedResult` and `IntermediateResult`.
 
 ## JSON Structure
 

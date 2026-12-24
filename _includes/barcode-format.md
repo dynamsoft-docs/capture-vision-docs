@@ -4,7 +4,7 @@
 | ------ | ----------- |
 | BF_ALL | All supported formats. |
 | BF_DEFAULT | The default barcode format settings. It's a combined value of BF_ONED, BF_GS1_DATABAR, BF_PDF417, BF_QR_CODE, BF_DATAMATRIX, BF_AZTEC, BF_MAXICODE, BF_MICRO_QR, BF_MICRO_PDF417, BF_GS1_COMPOSITE. |
-| BF_ONED | Combined value of BF_CODABAR, BF_CODE_128, BF_CODE_39, BF_CODE_39_Extended, BF_CODE_93, BF_EAN_13, BF_EAN_8, INDUSTRIAL_25, BF_ITF, BF_UPC_A, BF_UPC_E, BF_MSI_CODE. |
+| BF_ONED | Combined value of BF_CODABAR, BF_CODE_128, BF_CODE_39, BF_CODE_39_EXTENDED, BF_CODE_93, BF_EAN_13, BF_EAN_8, BF_INDUSTRIAL_25, BF_ITF, BF_UPC_A, BF_UPC_E, BF_MSI_CODE. |
 | BF_GS1_DATABAR | Combined value of BF_GS1_DATABAR_OMNIDIRECTIONAL, BF_GS1_DATABAR_TRUNCATED, BF_GS1_DATABAR_STACKED, BF_GS1_DATABAR_STACKED_OMNIDIRECTIONAL, BF_GS1_DATABAR_EXPANDED, BF_GS1_DATABAR_EXPANDED_STACKED, BF_GS1_DATABAR_LIMITED. |
 | BF_POSTALCODE | Combined value of BF_USPSINTELLIGENTMAIL, BF_POSTNET, BF_PLANET, BF_AUSTRALIANPOST, BF_RM4SCC, BF_KIX. |
 | BF_CODE_39 | Code 39. |
@@ -37,8 +37,8 @@
 | BF_GS1_COMPOSITE | GS1 Composite Code. |
 | BF_MSI_CODE | MSI Code. |
 | BF_CODE_11 | Code 11. |
-| BF_TWO_DIGIT_ADD_ON | Decode barcode with 2 digital addons. |
-| BF_FIVE_DIGIT_ADD_ON | Decode barcode with 5 digital addons. |
+| BF_TWO_DIGIT_ADD_ON | Decode barcode with 2-digit add-ons. |
+| BF_FIVE_DIGIT_ADD_ON | Decode barcode with 5-digit add-ons. |
 | BF_MATRIX_25 | Matrix 25. |
 | BF_TELEPEN | Telepen. |
 | BF_TELEPEN_NUMERIC | Telepen Numeric. A variation of the Telepen format optimized for encoding numeric data only. |

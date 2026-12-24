@@ -31,7 +31,7 @@ The `ImageParameter` object configures parameters for image processing stages in
                 },
                 {
                     "Stage": "SST_SCALE_IMAGE",
-                    "ImageScaleSettings": {
+                    "ImageScaleSetting": {
                         "ScaleType": "ST_SCALE_DOWN",
                         "ReferenceEdge": "RE_SHORTER_EDGE",
                         "EdgeLengthThreshold": 2300
@@ -67,7 +67,7 @@ ImageParameter
       ├── ShortlineDetectionMode
       ├── LineAssemblyMode
       ├── IfEraseTextZone
-      └── ImageScaleSettings
+      └── ImageScaleSetting
 ```
 
 ## Top-Level Parameters
@@ -89,7 +89,7 @@ ImageParameter
 | [`GrayscaleEnhancementModes`](grayscale-enhancement-modes.md) | The modes for grayscale enhancement. |
 | [`GrayscaleTransformationModes`](grayscale-transformation-modes.md) | The modes for grayscale transformation. |
 | [`IfEraseTextZone`](if-erase-text-zone.md) | Whether to erase text zones. |
-| [`ImageScaleSettings`](image-scale-settings.md) | The settings for image scaling. |
+| [`ImageScaleSetting`](image-scale-settings.md) | The settings for image scaling. |
 | [`LineAssemblyMode`](line-assembly-mode.md) | The mode for line assembly. |
 | [`RegionPredetectionModes`](region-predetection-modes.md) | The modes for region predetection. |
 | [`ShortlineDetectionMode`](shortline-detection-mode.md) | The mode for shortline detection. |

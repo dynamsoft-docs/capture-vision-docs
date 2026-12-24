@@ -48,7 +48,7 @@ noTitleIndex: true
             "MaxValue": 200
         }
     ],
-    "BarcodeTextRegExPattern" : " ^([*].+[*]|[+].+[+])$",
+    "BarcodeTextRegExPattern" : "^([*].+[*]|[+].+[+])$",
     "BarcodeWidthRangeArray" : [
         {
             "MinValue": 100,
@@ -93,7 +93,7 @@ noTitleIndex: true
     "PartitionModes" : ["PM_WHOLE_BARCODE"],
     "RequireStartStopChars" : 1,
     "ReturnPartialBarcodeValue" : 1,
-    "StandardFormat" : "BF_CODE128",
+    "StandardFormat" : "BF_CODE_128",
     "TailModuleRatio" : "2331112",
     "VerifyCheckDigit" : 1
 }
@@ -106,7 +106,7 @@ noTitleIndex: true
 
 **Set target barcode format**
 
-Sets `BarcodeFormatIds` to specify which barcode format the current FormatSpecification configuration is applied to.
+Set `BarcodeFormatIds` to specify which barcode format the current FormatSpecification configuration is applied to.
 
 **Set special configurations for target format**
 
@@ -118,7 +118,7 @@ In other words, settings in `BarcodeFormatSpecification` have a higher priority 
    <p><img src="../assets/example-barcode-format-specification.png" alt="barcode-format-specification" width="60%" /></p>
 </div>
 
-Sometimes the image and the real scene happen to be mirror images of each other. For 2D barcodes, mirroring may cause the decoding to fail. In this case, all barcodes are normal except QR code, we could configure the MirrorMode to correct the situation:
+Sometimes the image and the real scene happen to be mirror images of each other. For 2D barcodes, mirroring may cause the decoding to fail. In this case, all barcodes are normal except QR code; we could configure the MirrorMode to correct the situation:
 
 ```json
 {
@@ -130,7 +130,7 @@ Sometimes the image and the real scene happen to be mirror images of each other.
 
 ### Quick Settings
 
-Based on a existing `BarcodeFormatSpecification` object, you can use `BaseBarcodeFormatSpecificationName` with other minor changes to configure a new `BarcodeFormatSpecification` object. For example；
+Based on an existing `BarcodeFormatSpecification` object, you can use `BaseBarcodeFormatSpecificationName` with other minor changes to configure a new `BarcodeFormatSpecification` object. For example:
 
 ```json
 {
@@ -140,7 +140,7 @@ Based on a existing `BarcodeFormatSpecification` object, you can use `BaseBarcod
         {
             "Mode": "BM_LOCAL_BLOCK",
             "BlockSizeX": 5,
-            "BlockSizeY": 5,
+            "BlockSizeY": 5
         }
     ]
 },
@@ -153,4 +153,4 @@ Based on a existing `BarcodeFormatSpecification` object, you can use `BaseBarcod
 
 ### Additional Annotations
 
-`BarcodeReaderTaskSetting` determines how a barcode reader task works from initializing to finializing. As a parameter of `BarcodeReaderTaskSetting`, `BarcodeFormatSpecification` decides how the barcodes are processed when they are detected in the barcode reader task. A group of default settings has been allocated for the `BarcodeFormatSpecification` so that the `BarcodeReaderTaskSetting` still works without specifying `BarcodeFormatSpecification` parameters.
+`BarcodeReaderTaskSetting` determines how a barcode reader task works from initializing to finalizing. As a parameter of `BarcodeReaderTaskSetting`, `BarcodeFormatSpecification` decides how the barcodes are processed when they are detected in the barcode reader task. A group of default settings has been allocated for the `BarcodeFormatSpecification` so that the `BarcodeReaderTaskSetting` still works without specifying `BarcodeFormatSpecification` parameters.

@@ -1,13 +1,13 @@
 ---
 layout: default-layout
 title: Name - Dynamsoft Label Recognizer Parameters TextLineSpecification object
-description: The parameter Name defines the unique identifier of TextLineSpecification object.
+description: The parameter Name defines the unique identifier of a TextLineSpecification object.
 keywords: top-level object, name, unique identifier
 ---
 
 # Name
 
-Parameter `Name` represents a `TextLineSpecification` object, which serves as its unique identifier.
+Parameter `Name` represents the name of a `TextLineSpecification` object, which serves as its unique identifier.
 
 ## JSON Structure
 

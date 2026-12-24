@@ -28,12 +28,12 @@ The `TextLineSpecification` object defines configurations for specified text lin
             "BinarizationModes": [],
             "GrayscaleEnhancementModes": [],
             "StringLengthRange": [3, 200],
-            "StringRegexPattern": "",
+            "StringRegExPattern": "",
             "OutputResults": 1,
             "ConcatResults": 0,
             "ConcatSeparator": "",
             "ConcatStringLengthRange": [0, 0],
-            "ConcatStringRegexPattern": "",
+            "ConcatStringRegExPattern": "",
             "ExpectedGroupsCount": 1,
             "SubGroups": [],
             "ReferenceGroupName": "",
@@ -66,12 +66,12 @@ TextLineSpecification
 ├── BinarizationModes
 ├── GrayscaleEnhancementModes
 ├── StringLengthRange
-├── StringRegexPattern
+├── StringRegExPattern
 ├── OutputResults
 ├── ConcatResults
 ├── ConcatSeparator
 ├── ConcatStringLengthRange
-├── ConcatStringRegexPattern
+├── ConcatStringRegExPattern
 ├── ExpectedGroupsCount
 ├── SubGroups
 ├── ReferenceGroupName
@@ -94,12 +94,12 @@ TextLineSpecification
 | [`BinarizationModes`](binarization-modes.md) | The modes for binarization. |
 | [`GrayscaleEnhancementModes`](grayscale-enhancement-modes.md) | The modes for grayscale enhancement. |
 | [`StringLengthRange`](string-length-range.md) | The expected string length range. |
-| [`StringRegexPattern`](string-regex-pattern.md) | The regex pattern for validating recognized strings. |
+| [`StringRegExPattern`](string-regex-pattern.md) | The regex pattern for validating recognized strings. |
 | [`OutputResults`](output-results.md) | Whether to output results for this specification. |
 | [`ConcatResults`](concat-results.md) | Whether to concatenate results. |
 | [`ConcatSeparator`](concat-separator.md) | The separator for concatenated results. |
 | [`ConcatStringLengthRange`](concat-string-length-range.md) | The length range for concatenated strings. |
-| [`ConcatStringRegexPattern`](concat-string-regex-pattern.md) | The regex pattern for concatenated strings. |
+| [`ConcatStringRegExPattern`](concat-string-regex-pattern.md) | The regex pattern for concatenated strings. |
 | [`ExpectedGroupsCount`](expected-groups-count.md) | The expected number of text line groups. |
 | [`SubGroups`](sub-groups.md) | The sub-group definitions. |
 | [`ReferenceGroupName`](reference-group-name.md) | The name of the reference group. |
@@ -192,7 +192,7 @@ Based on an existing `TextLineSpecification` object, you can set `BaseTextLineSp
                 }
             ],
             "StringLengthRange": [44, 44],
-            "StringRegexPattern": "Dynamsoft",
+            "StringRegExPattern": "Dynamsoft",
             "CharHeightRange": [800, 1000]
         },
         {
@@ -216,7 +216,7 @@ When multiple text lines need to be combined into a single result, use the follo
 - **`ConcatResults`**: Set to 1 to enable concatenation of multiple text line results into a single output.
 - **`ConcatSeparator`**: Defines the separator string used between concatenated text lines (e.g., "\n" for newline).
 - **`ConcatStringLengthRange`**: Specifies the valid length range [min, max] for the concatenated result.
-- **`ConcatStringRegexPattern`**: Regular expression pattern that the concatenated result must match.
+- **`ConcatStringRegExPattern`**: Regular expression pattern that the concatenated result must match.
 
 #### Grouping and Filtering
 

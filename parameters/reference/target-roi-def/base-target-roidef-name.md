@@ -13,7 +13,7 @@ Parameter `BaseTargetROIDefName` represents the name of another `TargetROIDef` o
 **Location in template:**
 ```
 TargetROIDefOptions[i]
-    └── BaseTargetRoidefName
+    └── BaseTargetROIDefName
 ```
 
 **Parent object:** [TargetROIDef]({{ site.dcvb_parameters_reference }}target-roi-def/index.html) object
@@ -27,7 +27,7 @@ TargetROIDefOptions[i]
 ```
 
 > [!NOTE]
-> - This snippet shows only the `BaseTargetRoidefName` parameter.
+> - This snippet shows only the `BaseTargetROIDefName` parameter.
 > - To use it, embed this parameter within a [TargetROIDef]({{ site.dcvb_parameters_reference }}target-roi-def/index.html) object.
 > - For the complete JSON structure, see:
 >   - [Full JSON Structure]({{ site.dcvb_parameters_reference }}index.html#full-json-structure)

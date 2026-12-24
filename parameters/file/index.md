@@ -37,7 +37,7 @@ With the exception of `GlobalParameter`, all top-level keys in the parameter tem
 > - `TextLineSpecificationOptions`
 > - `SemanticProcessingOptions`
 
-The following table list all the top-level keys.
+The following table lists all the top-level keys.
 
 | Key Name                   | Description  |
 | :--------------------------| :----------- |
@@ -47,12 +47,12 @@ The following table list all the top-level keys.
 | `BarcodeReaderTaskSettingOptions` | Array of [BarcodeReaderTaskSetting]({{ site.dcvb_parameters_reference }}barcode-reader-task-settings/index.html) objects. `BarcodeReaderTaskSetting` configures the settings for barcode reading tasks performed on images in DCV. |
 | `LabelRecognizerTaskSettingOptions` | Array of [LabelRecognizerTaskSetting]({{ site.dcvb_parameters_reference }}label-recognizer-task-settings/index.html) objects. `LabelRecognizerTaskSetting` configures the settings for label recognition tasks performed on images in DCV.|
 | `DocumentNormalizerTaskSettingOptions` | Array of [DocumentNormalizerTaskSetting]({{ site.dcvb_parameters_reference }}document-normalizer-task-settings/index.html) objects. `DocumentNormalizerTaskSetting` configures the settings for the document detection or normalization process of an image in DCV. |
-| `CodeParserTaskSettingOptions` | Array of [CodeParserTaskSetting]({{ site.dcvb_parameters_reference }}code-parser-task-settings/index.html) objects. `CodeParserTaskSetting` configures the code parsing tasks such as passport MRZ, driving license and other user specific tasks in DCV etc.|
+| `CodeParserTaskSettingOptions` | Array of [CodeParserTaskSetting]({{ site.dcvb_parameters_reference }}code-parser-task-settings/index.html) objects. `CodeParserTaskSetting` configures the code parsing tasks such as passport MRZ, driving license, and other user-specific tasks in DCV.|
 | `OutputTaskSettingOptions` | Array of [OutputTaskSetting]({{ site.dcvb_parameters_reference }}output-task-setting/index.html) objects. `OutputTaskSetting` configures how to output the expected results of the ancestor `TargetROIDef` by filtering the results of the descendant `TargetROIDef` object. |
 | `ImageParameterOptions` | Array of [ImageParameter]({{ site.dcvb_parameters_reference }}image-parameter/index.html) objects. `ImageParameter` provides various image-processing features to adjust and enhance the input image for better recognition results.|
-| `BarcodeFormatSpecificationOptions` | Array of [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}capture-vision-model/index.html) objects. `BarcodeFormatSpecification` sets configurations for specified barcode formats.|
+| `BarcodeFormatSpecificationOptions` | Array of [BarcodeFormatSpecification]({{ site.dcvb_parameters_reference }}barcode-format-specification/index.html) objects. `BarcodeFormatSpecification` sets configurations for specified barcode formats.|
 | `TextLineSpecificationOptions` | Array of [TextLineSpecification]({{ site.dcvb_parameters_reference }}text-line-specification/index.html) objects. `TextLineSpecification` defines configurations for the specified text lines.|
-| `CaptureVisionModelOptions` | Array of [CaptureVisionModel]({{ site.dcvb_parameters_reference }}capture-vision-model/index.html) objects. `CaptureVisionModel` defines how the library find Convolutional Neural Networks (CNN) model files.|
+| `CaptureVisionModelOptions` | Array of [CaptureVisionModel]({{ site.dcvb_parameters_reference }}capture-vision-model/index.html) objects. `CaptureVisionModel` defines how the library finds Convolutional Neural Networks (CNN) model files.|
 | [GlobalParameter]({{ site.dcvb_parameters_reference }}global-parameter.html) | Defines the global parameters.|
 | `SemanticProcessingOptions` | Array of [SemanticProcessing]({{ site.dcvb_parameters_reference }}semantic-processing/index.html) objects. `SemanticProcessing` specifies one or more code parsing tasks to be performed on text/byte results to help extract human readable information. |
 
@@ -214,7 +214,7 @@ You can use it as a starting point and expand it based on your scenario.
     "CaptureVisionTemplates": [
         {
             "Name" : "CV_0",
-            "ImageROIProcessingNameArray": ["TA_0" ],
+            "ImageROIProcessingNameArray": ["TA_0" ]
         }
     ],
     "TargetROIDefOptions" : [
