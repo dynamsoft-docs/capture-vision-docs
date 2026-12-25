@@ -81,7 +81,7 @@ In order to cope with various scenarios, DLR provides a variety of processing mo
 
 For example, `BinarizationModes` provides several image binarization methods and `RegionPredetectionModes` provides different pre-detection methods to help locate the reference region. 
 
-These modes can be configured not only through API but also through a configuration template (as file, string, JSON etc.). Furthermore, the implementation of these modes can be customized according to customer scenarios to seamlessly integrate with the customer's project.
+You can configure these modes through a configuration template (a JSON file or a JSON string, or a JSON object in JavaScript). The simplified settings of the API expose only some of the modes, such as `grayscaleEnhancementModes`. Furthermore, the implementation of these modes can be customized according to customer scenarios to seamlessly integrate with the customer's project.
 
 ## Usage Scenarios
 

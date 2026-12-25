@@ -69,7 +69,7 @@ In order to cope with various scenarios, DDN provides a variety of image process
 
 For example, `BinarizationModes` provides several image binarization methods and `RegionPredetectionModes` provides different pre-detection methods to help locate the ROI.
 
-These modes can be configured not only through API but also through a configuration template (as file, string, JSON etc.). Furthermore, these modes can be customized according to customer scenarios to allow for a smoother and more seamless performance in the customer's application.
+You can configure these modes through a configuration template (a JSON file or a JSON string, or a JSON object in JavaScript). The simplified settings of the API expose only some of the modes, such as `grayscaleEnhancementModes`. Furthermore, these modes can be customized according to customer scenarios to allow for a smoother and more seamless performance in the customer's application.
 
 ## Usage Scenarios
 
