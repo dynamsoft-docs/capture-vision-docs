@@ -61,7 +61,7 @@ As CVR processes images, different types of results are generated. These results
 1. **Final results** (*Captured Results*): These are the outputs of a completed task. Read more about them [here](output.md#final-results).
 
 2. **Intermediate results**: These are results produced at various checkpoints during task execution.  
-   > These checkpoints are called *stages*. These stages are further grouped into seven categories known as *image-processing sections*. Learn more about [Image-Processing Tasks](./image-processing/index.md).
+   > These checkpoints are called *stages*. These stages are further grouped into eight categories known as *image-processing sections*. Learn more about [Image-Processing Tasks](./image-processing/index.md).
 
 The following diagram provides a simplified overview of the CVR workflow:
 
