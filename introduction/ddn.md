@@ -16,7 +16,7 @@ DDN powers your software development in the following aspects:
 - Various document normalization features such as border cropping/deskewing/perspective correction/output in multiple color modes/contrast and brightness adjustment, etc.
 - Scenario-oriented customizability such as image processing modes
 
-With DDN, you can efficiently embed the functionality of quadrilateral detection and document normalization in your mobile, desktop and server applications. DDN also provides various image processing features, allowing you to customize DDN and meet your business needs.
+With DDN, you can efficiently embed the functionality of quadrilateral detection and document normalization in your web, mobile, desktop and server applications. DDN also provides various image processing features, allowing you to customize DDN and meet your business needs.
 
 ## Key Features
 
