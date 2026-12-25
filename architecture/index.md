@@ -154,7 +154,7 @@ Let's revisit the three core jobs of **CVR** (see [Capture Vision Router](#captu
 | **Index** | **Description**                          | **Corresponding API of CVR**                                                                 |
 |:---------:|-----------------------------------------|---------------------------------------------------------------------------------------------|
 | **1**     | Retrieve images from the image source  | `SetInput()` accepts an image source.                                                      |
-| **2**     | Coordinate processing tasks      | `InitSettings()` loads a parameter file defining workflows, and `StartCapturing()` executes a workflow. |
+| **2**     | Coordinate processing tasks      | `InitSettings()` loads the settings that define workflows (most editions also have `InitSettingsFromFile()` to load them from a file), and `StartCapturing()` executes a workflow. |
 | **3**     | Dispatch results to listening objects  | `AddResultReceiver()` registers one or more listeners.                                     |
 
 - Jobs 1 & 3 handle straightforward **input and output**.  
