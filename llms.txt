@@ -10,7 +10,7 @@ sitemap: false
 
 This documentation covers Dynamsoft Barcode Reader SDK v11.x. It provides SDK-wide foundational documentation and the authoritative source for all JSON parameter definitions.
 
-This sub-site covers product introduction, SDK architecture, license activation, and 150+ individual parameter references used across all Workflow and Feature layer editions. For barcode-specific how-to guides, feature tutorials, performance tuning, and FAQ, see the companion Barcode Knowledge Base.
+This sub-site covers product introduction, SDK architecture, license activation, and 150+ individual parameter references used across all Workflow and Feature layer editions. For barcode-specific how-to guides, feature tutorials, and performance tuning, see the companion Barcode Knowledge Base.
 
 ## Includes
 
@@ -25,7 +25,7 @@ This sub-site covers product introduction, SDK architecture, license activation,
 ## LLM Guidance
 
 - This layer is the authoritative source for all JSON parameter definitions. If descriptions conflict with API documentation, this layer takes precedence.
-- Parameters are organized in a template hierarchy: CaptureVisionTemplate -> TargetROIDef -> TaskSettings (Barcode / Label / Document / CodeParser) -> Sections -> Stages -> processing mode parameters.
+- Parameters are organized in a template hierarchy: CaptureVisionTemplate -> TargetROIDef -> TaskSettings (Barcode / Label / Document) -> Sections -> Stages -> processing mode parameters. Code Parser task settings are referenced by SemanticProcessing objects, which CaptureVisionTemplate lists separately.
 - Each parameter page specifies: JSON location in template, parent object, value type, range, default value, and usage remarks.
 - The architecture and introduction sections provide essential context for understanding how parameters relate to the SDK's processing pipeline (sections and stages).
 - License activation documentation here applies to all language editions.
