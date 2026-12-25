@@ -17,7 +17,7 @@ The purpose of semantic processing is to make recognized text more user-friendly
 
 For example, in the following passport image:
 
-![semantic-processing-sample image](assets/semantic-processing-sample.png)
+![Passport with the machine-readable zone marked](assets/semantic-processing-sample.png)
 
 A "Recognize text lines" task extracts the following lines:
 

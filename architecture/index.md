@@ -97,7 +97,7 @@ Flexibility in DCV is achieved through "task coordination".
 
 Consider the following **sample image**:
 
-![sample-image](assets/sample-image-requirements.jpg)  
+![Patient registration form with the document boundary, the barcode, and the text above it marked](assets/sample-image-requirements.jpg)  
 
 The required tasks for processing this image are:  
 
@@ -107,7 +107,7 @@ The required tasks for processing this image are:
 
 Here's a simple representation of "task coordination":
 
-![CVR-Task-Coordination](assets/CVR-Tasks-Coordination.png)  
+![CVR Task Coordination](assets/CVR-Tasks-Coordination.png)  
 ***Diagram 3: CVR Task Coordination***  
 
 ---------------
@@ -122,7 +122,7 @@ Previously, we discussed how [CVR dispatches results to listening objects](#disp
 
 Here's a demonstration of **intermediate result sharing**:
 
-![Intermediate-Result-Sharing](assets/Intermediate-Result-Sharing.png)  
+![Intermediate Results Sharing](assets/Intermediate-Result-Sharing.png)  
 ***Diagram 4: Intermediate Results Sharing***  
 
 ---------------
@@ -176,7 +176,7 @@ To address this, we use a **listening object** with the [Intermediate Result Rec
 
 Here's a visual representation of how CVR dispatches intermediate results:
 
-![Intermediate-Result-Dispatch](assets/Intermediate-Result-Dispatch.png)  
+![Intermediate Results Dispatching](assets/Intermediate-Result-Dispatch.png)  
 ***Diagram 5: Intermediate Results Dispatching***  
 
 ---------------
@@ -193,5 +193,5 @@ Here's a visual representation of how CVR dispatches intermediate results:
 
 Here's a visual demonstration of this process:
 
-![Intermediate-Result-Intervention](assets/Intermediate-Result-Intervention.png)  
+![Intermediate Results Intervention](assets/Intermediate-Result-Intervention.png)  
 ***Diagram 6: Intermediate Results Intervention***  

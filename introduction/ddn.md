@@ -55,7 +55,7 @@ It is usually used to correct perspective distortion introduced by the camera's 
 Change the color space of the output normalized image. DDN supports outputting color, grayscale and binary images.
 
 <div align="center">
-   <p><img src="assets/ddn/color-mode-image.jpg" alt="Original image" width="100%" /></p>
+   <p><img src="assets/ddn/color-mode-image.jpg" alt="Original image and output color, grayscale, and binary images" width="100%" /></p>
    <p>Figure 4 – Original image and output color/grayscale/binary image</p>
 </div>
 
@@ -78,7 +78,7 @@ You can configure these modes through a configuration template (a JSON file or a
 In government or large corporations, paper documents usually need to be digitized and stored in an electronic format. We often do so by taking photos of the documents or scanning the documents. However, the captured document images can potentially not follow the same pattern. You may encounter images taken at different angles, in different lighting levels, blurriness, etc. With DDN, you can normalize or standardize the document images with ease. DDN also provides various settings so you can customize the outcome of the normalized document image to meet your needs.
 
 <div align="center">
-   <p><img src="assets/ddn/document-scanning-and-archive.jpg" alt="document-scanning-and-archive" width="60%" /></p>
+   <p><img src="assets/ddn/document-scanning-and-archive.jpg" alt="Document scanning and archiving" width="60%" /></p>
    <p>Figure 5 – Document scanning and archiving</p>
 </div>
 
@@ -87,7 +87,7 @@ In government or large corporations, paper documents usually need to be digitize
 In many scenarios, identity documents such as ID card/passport need to be quickly located and identified. However, the captured images of ID card/passport might not be uniform. You may encounter images taken with different angles, lightings, clearness, etc. With DDN, you can detect the boundaries of identity document images and normalize the region of interest (ROI) with ease. This eases the information extraction process of ID document images.
 
 <div align="center">
-   <p><img src="assets/ddn/identity-documents.jpg" alt="identity-documents" width="60%" /></p>
+   <p><img src="assets/ddn/identity-documents.jpg" alt="Identity documents" width="60%" /></p>
    <p>Figure 6 – Identity documents</p>
 </div>
 
@@ -96,7 +96,7 @@ In many scenarios, identity documents such as ID card/passport need to be quickl
 In retail, DDN can help detect the price label boundaries in images. Additionally, the extracted images can be used for recognition to extract text information.
 
 <div align="center">
-   <p><img src="assets/ddn/retail.jpg" alt="Original image" width="60%" /></p>
+   <p><img src="assets/ddn/retail.jpg" alt="Detected boundary of a price label" width="60%" /></p>
    <p>Figure 7 – Price label boundaries</p>
 </div>
 
