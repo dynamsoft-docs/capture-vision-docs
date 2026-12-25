@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Dynamsoft Capture Vision Introduction  - Main Page
+title: Dynamsoft Capture Vision Introduction - Main Page
 description: An introduction to Dynamsoft Capture Vision (DCV), explaining how it aggregates Dynamsoft Barcode Reader, Label Recognizer, Document Normalizer, Code Parser, and Camera Enhancer into a unified SDK with shared computation and flexible workflow configuration.
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -14,7 +14,7 @@ Dynamsoft Capture Vision (DCV) is an aggregating SDK of a series of specific fun
 1. With the implementation of the Image Source Adapter (ISA) interface, a seamless integration with DCV is possible, allowing easy access to various image sources.
 2. Dynamsoft Barcode Reader (DBR), Dynamsoft Document Normalizer (DDN), and Dynamsoft Label Recognizer (DLR) play crucial roles in reading barcodes, structures, and texts from images.
 3. Dynamsoft Code Parser (DCP) is utilized to extract meaningful fields from text/bytes results, ensuring optimal data parsing capabilities.
-4. To seamlessly access intermediate and final results within the DCV SDK, the Capture Result Receiver (CRR) and Intermediate Result Receiver (IRR) interfaces are provided. After users implement these interfaces and register with DCV, they can obtain the results efficiently and conveniently.
+4. To seamlessly access intermediate and final results within the DCV SDK, the Captured Result Receiver (CRR) and Intermediate Result Receiver (IRR) interfaces are provided. After users implement these interfaces and register with DCV, they can obtain the results efficiently and conveniently.
 5. To view and edit the output results, Dynamsoft Camera Enhancer (DCE) provides a suite of robust viewing and editing functions.
 
 DCV powers your software development through the following aspects:
